@@ -12,6 +12,7 @@ import {
 import { SCHOOL_TYPE_LABELS, COMPANY_TYPE_LABELS, formatDate } from "@/lib/utils";
 import { ValidationStatus, VisibilityStatus } from "@prisma/client";
 import { getTranslations } from "next-intl/server";
+import { MachineTranslationProvider, MachineTranslationButton, MachineTranslated } from "@/components/ui/MachineTranslation";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
   const profile = await prisma.organisationProfile.findUnique({
@@ -60,6 +61,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
   return (
     <>
       <Navbar />
+      <MachineTranslationProvider entityType="profile" entityId={profile.id}>
       <main>
         {/* Header */}
         <div className="bg-white border-b border-slate-200">
@@ -94,6 +96,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                   )}
                   <span>{t("memberSince", { date: formatDate(profile.user.createdAt) })}</span>
                 </div>
+                <MachineTranslationButton className="mt-3" />
               </div>
 
               {(isOwner || isAdmin) && (
@@ -112,20 +115,20 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
               {/* Description */}
               <section className="card p-6">
                 <h2 className="font-semibold text-slate-900 mb-4">{t("whoWeAre")}</h2>
-                <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.description}</p>
+                <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="description" original={profile.description} /></p>
               </section>
 
               {/* Mission */}
               <section className="card p-6">
                 <h2 className="font-semibold text-slate-900 mb-4">{t("mission")}</h2>
-                <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.mission}</p>
+                <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="mission" original={profile.mission} /></p>
               </section>
 
               {/* Dialogue Experience */}
               {profile.dialogueExperience && (
                 <section className="card p-6">
                   <h2 className="font-semibold text-slate-900 mb-4">{t("synergy")}</h2>
-                  <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.dialogueExperience}</p>
+                  <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="dialogueExperience" original={profile.dialogueExperience} /></p>
                 </section>
               )}
 
@@ -137,7 +140,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                       <span className="flex h-6 w-6 items-center justify-center rounded-full bg-accent-100 text-xs text-accent-700 font-bold">✓</span>
                       {t("offer")}
                     </h2>
-                    <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.opportunities}</p>
+                    <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="opportunities" original={profile.opportunities} /></p>
                   </section>
 
                   <section className="card p-6 border-l-4 border-l-brand-500">
@@ -145,7 +148,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                       <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-100 text-xs text-brand-700 font-bold">?</span>
                       {t("need")}
                     </h2>
-                    <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.needs}</p>
+                    <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="needs" original={profile.needs} /></p>
                   </section>
                 </>
               ) : (
@@ -265,6 +268,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
           </div>
         </div>
       </main>
+      </MachineTranslationProvider>
       <Footer />
     </>
   );

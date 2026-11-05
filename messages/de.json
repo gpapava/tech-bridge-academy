@@ -804,6 +804,14 @@
       "ctaTitle": "Interesse an einer Zusammenarbeit?",
       "ctaText": "Unser Matching-System prüft, ob Ihr Profil zu Bedarf und Möglichkeiten dieser Organisation passt.",
       "ctaButton": "Co-Design anfragen →"
+    },
+    "mt": {
+      "translateTo": "Ins {language} übersetzen",
+      "translating": "Wird übersetzt…",
+      "machineNote": "Maschinell ins {language} übersetzt – der Originaltext der Organisation kann abweichen.",
+      "showOriginal": "Original anzeigen",
+      "unavailable": "Die Übersetzung ist derzeit nicht verfügbar.",
+      "failed": "Übersetzung fehlgeschlagen. Bitte erneut versuchen."
     }
   }
 }

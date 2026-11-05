@@ -804,6 +804,14 @@
       "ctaTitle": "Máte záujem o spoluprácu?",
       "ctaText": "Náš párovací systém zistí, či váš profil zodpovedá potrebám a príležitostiam tejto organizácie.",
       "ctaButton": "Požiadať o spoločné navrhovanie →"
+    },
+    "mt": {
+      "translateTo": "Preložiť do jazyka: {language}",
+      "translating": "Prekladá sa…",
+      "machineNote": "Strojový preklad do jazyka {language} – pôvodný text organizácie sa môže líšiť.",
+      "showOriginal": "Zobraziť originál",
+      "unavailable": "Preklad momentálne nie je k dispozícii.",
+      "failed": "Preklad zlyhal. Skúste to znova."
     }
   }
 }

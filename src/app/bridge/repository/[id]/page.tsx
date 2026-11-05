@@ -7,6 +7,7 @@ import { ArrowLeft, Globe, Users, Eye, Download, BookOpen, Calendar, Mail, Exter
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
+import { MachineTranslationProvider, MachineTranslationButton, MachineTranslated } from "@/components/ui/MachineTranslation";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
   const item = await prisma.repositoryInitiative.findUnique({ where: { id: params.id }, select: { title: true } });
@@ -31,6 +32,7 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
   return (
     <>
       <Navbar />
+      <MachineTranslationProvider entityType="repository" entityId={item.id}>
       <main className="min-h-screen bg-slate-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <Link href="/bridge/repository" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
@@ -47,8 +49,9 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
             </div>
 
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">
-              {item.title}
+              <MachineTranslated field="title" original={item.title} />
             </h1>
+            <MachineTranslationButton className="mb-5" />
 
             <div className="flex flex-wrap items-center gap-4 text-sm text-slate-400 mb-8 pb-8 border-b border-slate-100">
               <span className="flex items-center gap-1.5">
@@ -66,13 +69,13 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
               {item.actors && (
                 <span className="flex items-center gap-1.5">
                   <Users className="h-4 w-4" />
-                  {item.actors}
+                  <MachineTranslated field="actors" original={item.actors} />
                 </span>
               )}
             </div>
 
             <div className="prose prose-slate max-w-none mb-8">
-              <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{item.description}</p>
+              <p className="text-slate-600 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="description" original={item.description} /></p>
             </div>
 
             {item.results && (
@@ -81,7 +84,7 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
                   <BookOpen className="h-5 w-5" />
                   {t("results")}
                 </h2>
-                <p className="text-sm text-emerald-800 leading-relaxed whitespace-pre-wrap">{item.results}</p>
+                <p className="text-sm text-emerald-800 leading-relaxed whitespace-pre-wrap"><MachineTranslated field="results" original={item.results} /></p>
               </div>
             )}
 
@@ -144,6 +147,7 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
           )}
         </div>
       </main>
+      </MachineTranslationProvider>
       <Footer />
     </>
   );

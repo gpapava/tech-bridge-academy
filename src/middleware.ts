@@ -69,6 +69,7 @@ export default withAuth(
           pathname === "/api/profiles/map" ||
           pathname === "/api/geocode" ||
           pathname === "/api/locale" ||
+          pathname === "/api/translate" ||
           pathname === "/api/translation-suggestions"
         ) {
           return true;

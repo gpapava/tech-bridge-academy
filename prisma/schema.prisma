@@ -519,3 +519,19 @@ model TranslationSuggestion {
 
   @@index([status, createdAt])
 }
+
+// Machine translations of user-written content, created on demand ("Translate" button).
+// The original text is always kept; sourceHash invalidates a cached translation when the original is edited.
+model ContentTranslation {
+  id         String   @id @default(cuid())
+  entityType String
+  entityId   String
+  field      String
+  locale     String
+  sourceHash String
+  text       String   @db.Text
+  createdAt  DateTime @default(now())
+
+  @@unique([entityType, entityId, field, locale])
+  @@index([entityType, entityId, locale])
+}

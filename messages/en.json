@@ -805,6 +805,14 @@
       "ctaTitle": "Interested in Collaboration?",
       "ctaText": "Our matching system will identify if your profile aligns with this organisation's needs and opportunities.",
       "ctaButton": "Request Co-Design →"
+    },
+    "mt": {
+      "translateTo": "Translate to {language}",
+      "translating": "Translating…",
+      "machineNote": "Machine-translated into {language} — the organisation's original text may differ.",
+      "showOriginal": "Show original",
+      "unavailable": "Translation is not available right now.",
+      "failed": "Translation failed. Please try again."
     }
   }
 }

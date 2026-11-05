@@ -804,6 +804,14 @@
       "ctaTitle": "¿Le interesa colaborar?",
       "ctaText": "Nuestro sistema de emparejamiento comprobará si su perfil se ajusta a las necesidades y oportunidades de esta organización.",
       "ctaButton": "Solicitar codiseño →"
+    },
+    "mt": {
+      "translateTo": "Traducir al {language}",
+      "translating": "Traduciendo…",
+      "machineNote": "Traducido automáticamente al {language}; el texto original de la organización puede diferir.",
+      "showOriginal": "Mostrar original",
+      "unavailable": "La traducción no está disponible en este momento.",
+      "failed": "La traducción ha fallado. Inténtelo de nuevo."
     }
   }
 }

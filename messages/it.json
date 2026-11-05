@@ -804,6 +804,14 @@
       "ctaTitle": "Interessato a collaborare?",
       "ctaText": "Il nostro sistema di matching verificherà se il tuo profilo è in linea con le esigenze e le opportunità di questa organizzazione.",
       "ctaButton": "Richiedi la co-progettazione →"
+    },
+    "mt": {
+      "translateTo": "Traduci in {language}",
+      "translating": "Traduzione in corso…",
+      "machineNote": "Tradotto automaticamente in {language}: il testo originale dell'organizzazione può differire.",
+      "showOriginal": "Mostra l'originale",
+      "unavailable": "La traduzione non è disponibile al momento.",
+      "failed": "Traduzione non riuscita. Riprova."
     }
   }
 }
