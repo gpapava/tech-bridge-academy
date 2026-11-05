@@ -489,5 +489,322 @@
     "toastUpdated": "Profile updated. Awaiting re-validation.",
     "toastFailed": "Save failed",
     "toastNetwork": "Network error — please try again"
+  },
+  "bridge": {
+    "index": {
+      "meta": "The Bridge",
+      "badge": "The Bridge Area",
+      "title": "The Bridge",
+      "intro": "The operational core of Tech Bridge Academy — the space where schools and companies find each other, share knowledge, and build lasting collaboration.",
+      "public": "Public",
+      "members": "Members",
+      "explore": "Explore",
+      "areas": {
+        "directory": {
+          "title": "Organisation Directory",
+          "desc": "Search and explore profiles of VET schools, technical colleges, and manufacturing companies. Filter by sector, region, type, and more."
+        },
+        "repository": {
+          "title": "Repository of Practices",
+          "desc": "A curated library of successful school–enterprise collaboration models, co-design initiatives, and good practices from across Europe."
+        },
+        "bestPractices": {
+          "title": "Best Practice Guides",
+          "desc": "In-depth, interactive walkthroughs of proven collaboration models — read the story, take the lessons for your role, check your readiness, and design your own initiative."
+        },
+        "career": {
+          "title": "Career Guidance",
+          "desc": "Videos, interviews, and content for students and families discovering career opportunities in mechanical engineering and manufacturing."
+        },
+        "coDesign": {
+          "title": "Co-Design Service",
+          "desc": "A facilitated service for schools and companies to jointly develop training programmes, modules, and competency frameworks."
+        },
+        "eduCollab": {
+          "title": "Educational Collaboration",
+          "desc": "Templates, toolkits, and resources for challenge-based learning, project work, company workshops, and work-based learning projects."
+        },
+        "networking": {
+          "title": "Networking",
+          "desc": "A shared notice board to post announcements, look for partners, or offer collaboration opportunities across the network."
+        },
+        "map": {
+          "title": "Stakeholder Map",
+          "desc": "See validated schools, companies, and organisations plotted on an interactive map. Click a pin for a quick preview and link to the full profile."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Networking Board",
+      "badge": "Bridge Area · Networking",
+      "title": "Networking Board",
+      "intro": "A shared notice board for the Tech Bridge Academy network. Post announcements, look for partners, or offer collaboration opportunities to schools and companies across the community."
+    },
+    "map": {
+      "meta": "Stakeholder Map",
+      "badge": "Stakeholder Map",
+      "title": "Where We Are",
+      "intro": "Explore validated schools, companies, and organisations across the Tech Bridge VET network. Click a pin for a quick preview, or open the full profile for more detail.",
+      "empty": "No stakeholders with a location yet."
+    },
+    "bestPractices": {
+      "meta": "Best Practice Guides",
+      "badge": "Bridge Area · Best Practice Guides",
+      "intro": "In-depth, interactive walkthroughs of proven school–enterprise collaboration models from across Europe. Read the story, take the lessons that apply to your role, check your readiness, and design your own initiative step by step.",
+      "explore": "Explore this practice",
+      "back": "Back to Best Practice Guides",
+      "label": "Best practice · {country}",
+      "detailMeta": "{name} – Best Practice"
+    },
+    "career": {
+      "meta": "Career Guidance",
+      "badge": "Bridge Area · Career Guidance",
+      "title": "Career Guidance & Industry Branding",
+      "intro": "Videos, interviews, and content helping students and families discover the exciting career opportunities in mechanical engineering and manufacturing.",
+      "audStudents": "Students",
+      "audFamilies": "Families",
+      "audCounsellors": "Career Counsellors",
+      "empty": "Career guidance content is being curated. Check back soon.",
+      "playVideo": "Play video"
+    },
+    "eduCollab": {
+      "meta": "Educational Collaboration",
+      "badge": "Bridge Area · Educational Collaboration",
+      "title": "Educational Collaboration Resources",
+      "intro": "Ready-to-use templates, operational guides, toolkits, and case studies for challenge-based learning, project work, company workshops, and work-based learning programmes.",
+      "types": {
+        "All": "All",
+        "Template": "Template",
+        "Guide": "Guide",
+        "Toolkit": "Toolkit",
+        "Video": "Video",
+        "Webinar": "Webinar"
+      },
+      "interactive": "Interactive Guides",
+      "effort": "⏱ Estimated effort: {effort}",
+      "empty": "Resources are being added. Check back soon.",
+      "download": "Download",
+      "open": "Open",
+      "back": "Back to Educational Collaboration",
+      "detailMeta": "{name} – Educational Collaboration"
+    },
+    "coDesign": {
+      "meta": "Co-Design Service",
+      "badge": "Bridge Area · Co-Design Service",
+      "title": "Curriculum Co-Design Service",
+      "intro": "A structured facilitation service that brings schools and companies together to jointly develop training programmes aligned with real industry needs.",
+      "whatTitle": "What is Curriculum Co-Design?",
+      "what1": "Curriculum co-design is a collaborative process where vocational schools and manufacturing companies jointly develop training programmes, modules, or competency frameworks. Unlike traditional curriculum development — which happens entirely within schools — co-design brings company knowledge into the classroom from the start.",
+      "what2": "The result is a training pathway that reflects real workplace requirements, uses industry-relevant materials and contexts, and produces graduates who are genuinely work-ready.",
+      "forSchools": "For Schools",
+      "forCompanies": "For Companies",
+      "schoolBenefits": {
+        "0": "Access to real industry knowledge and equipment",
+        "1": "Higher employability rates for graduates",
+        "2": "Stronger company relationships for WBL placements",
+        "3": "Curriculum validated by sector experts"
+      },
+      "companyBenefits": {
+        "0": "Shape the skills of future recruits",
+        "1": "Reduce onboarding time and cost",
+        "2": "Access to student talent for projects and internships",
+        "3": "Fulfil CSR and apprenticeship obligations"
+      },
+      "howTitle": "How It Works",
+      "phases": {
+        "0": {
+          "title": "Expression of Interest",
+          "desc": "Submit your co-design request via the platform. Clearly outline your school's educational offer or your company's technical skill needs to kickstart the collaborative curriculum design process."
+        },
+        "1": {
+          "title": "Tailored Skill Matching",
+          "desc": "Our dedicated team acts as a premium curation service. We actively review your request and customize the matching process to align mechanical SMEs and VET schools with maximum precision."
+        },
+        "2": {
+          "title": "Guided Partnership Introduction",
+          "desc": "To build a strong foundation for co-design, both parties receive a curated introduction report. Our consortium directly facilitates your first exploratory meeting, guiding you smoothly into active cooperation."
+        },
+        "3": {
+          "title": "Co-Design Workshop",
+          "desc": "Partners participate in facilitated workshops to map current curricula, identify gaps, and co-create training objectives."
+        },
+        "4": {
+          "title": "Programme Development",
+          "desc": "A joint working group develops the curriculum unit, including assessments, learning outcomes, and company tutor guidance."
+        },
+        "5": {
+          "title": "Pilot & Validation",
+          "desc": "The co-designed programme is piloted with a student cohort and evaluated jointly by school and company representatives."
+        }
+      },
+      "form": {
+        "title": "Request Co-Design Support",
+        "intro": "Submit a request and our consortium team will contact you to discuss next steps.",
+        "signInTitle": "Sign in to submit a request",
+        "signInText": "You need a registered organisation profile to request co-design support.",
+        "signIn": "Sign In",
+        "register": "Register Free",
+        "doneTitle": "Request Submitted!",
+        "doneText": "Thank you for your interest. Our consortium team will review your request and contact you within 5 business days to discuss the next steps.",
+        "back": "Back to Dashboard",
+        "titleLabel": "Request Title *",
+        "titlePh": "e.g. Co-design of a CNC programming module for 3rd-year students",
+        "descLabel": "Description of your needs / proposal *",
+        "descPh": "Describe what training gap or curriculum area you would like to address through co-design, what outcomes you expect, and the type of partner you are looking for.",
+        "notesLabel": "Notes on ideal partner (optional)",
+        "notesPh": "e.g. Sector, region, company size, type of school, specific expertise required",
+        "submitting": "Submitting…",
+        "submit": "Submit Co-Design Request"
+      },
+      "toast": {
+        "signIn": "Please sign in to submit a co-design request",
+        "success": "Co-design request submitted successfully!",
+        "failed": "Submission failed",
+        "network": "Network error — please try again"
+      }
+    },
+    "repo": {
+      "meta": "Repository of Good Practices",
+      "badge": "Bridge Area · Repository",
+      "title": "Repository of Skill Match Initiatives",
+      "intro": "A curated collection of proven school–enterprise collaboration models, co-design initiatives, and good practices from across Europe in the mechanical engineering sector.",
+      "statCases": "Published Cases",
+      "statViews": "Total Views",
+      "statDownloads": "Downloads",
+      "shareTitle": "Share Your Good Practice",
+      "shareText": "Have you implemented a successful school–enterprise collaboration? Submit it to the repository to share with the network.",
+      "shareButton": "Submit a Case →",
+      "guidesTitle": "Looking for something more in-depth?",
+      "guidesText": "Explore our interactive Best Practice Guides — step-by-step walkthroughs with lessons for your role and a tool to design your own initiative.",
+      "guidesButton": "View Best Practice Guides →",
+      "back": "Back to Repository",
+      "views": "{count} views",
+      "downloads": "{count} downloads",
+      "results": "Results & Outcomes",
+      "contact": "Contact & Web Links",
+      "annexes": "Annexes",
+      "download": "Download",
+      "types": {
+        "WORK_BASED_LEARNING": "Work-based learning",
+        "CURRICULUM_INNOVATION": "Curriculum innovation",
+        "PARTNERSHIP": "Partnership",
+        "MOBILITY": "Mobility",
+        "INTERNATIONAL_TRAINING_ACTIVITIES": "International training activities",
+        "OTHER": "Other"
+      }
+    },
+    "repoUi": {
+      "submit": {
+        "title": "Submit a Good Practice",
+        "intro": "Share an initiative, partnership model, or innovation to contribute to the repository. Submissions are reviewed by the platform team before publication.",
+        "fTitle": "Title",
+        "fTitlePh": "e.g. Dual Apprenticeship Programme with Local SMEs",
+        "fType": "Initiative Type",
+        "fDesc": "Description",
+        "fDescPh": "Describe the initiative, its context, objectives, and approach...",
+        "fCountry": "Country",
+        "fCountryPh": "e.g. Italy",
+        "fRegion": "Region",
+        "selectRegion": "Select region",
+        "fActors": "Actors Involved",
+        "fActorsPh": "e.g. 3 VET schools, 5 manufacturing SMEs, Regional Authority",
+        "fResults": "Results & Outcomes",
+        "fResultsPh": "What results or impact did this initiative achieve?",
+        "fSector": "Sector",
+        "selectSector": "Select sector",
+        "fTags": "Tags",
+        "fTagsPh": "Comma-separated, e.g. WBL, dual system, apprenticeship",
+        "fEmail": "Contact Email",
+        "fLinks": "Web Links",
+        "fLinksPh": "Comma-separated — institutional website, LinkedIn profile, or other social/professional links",
+        "fAnnexes": "Annexes",
+        "annexHelp": "Link to downloadable materials such as corporate brochures, school presentations, or other supporting documents.",
+        "annexNamePh": "Document name, e.g. Programme Brochure",
+        "removeAnnex": "Remove annex",
+        "addAnnex": "Add another annex",
+        "submitting": "Submitting…",
+        "submit": "Submit for Review",
+        "note": "Your submission will be reviewed by the platform team before appearing in the repository.",
+        "success": "Initiative submitted for review!",
+        "failed": "Submission failed"
+      },
+      "filter": {
+        "search": "Search good practices by title, description, actors…",
+        "allSectors": "All Sectors",
+        "allRegions": "All Regions",
+        "clear": "Clear",
+        "found": "{count, plural, one {# practice found} other {# practices found}}",
+        "tags": "Tags"
+      },
+      "browser": {
+        "loadFailed": "Failed to load repository",
+        "emptyTitle": "No initiatives found",
+        "emptyText": "Try adjusting your search, sector, region, or tag filters.",
+        "prev": "← Previous",
+        "next": "Next →",
+        "page": "Page {page} of {total}"
+      },
+      "card": {
+        "video": "Video",
+        "actors": "Key actors:"
+      }
+    },
+    "net": {
+      "typeAnnouncement": "Announcement",
+      "typeRequest": "Request",
+      "typeOffer": "Offer",
+      "filterAll": "All Posts",
+      "filterAnnouncements": "Announcements",
+      "filterRequests": "Requests",
+      "filterOffers": "Offers",
+      "loadFailed": "Failed to load the networking board",
+      "postFailed": "Failed to post",
+      "posted": "Posted to the networking board!",
+      "deleteFailed": "Failed to delete post",
+      "removed": "Post removed",
+      "signInPrompt": "Sign in to post an announcement, request, or partnership offer.",
+      "signIn": "Sign In",
+      "register": "Register Free",
+      "newPost": "Post to the Networking Board",
+      "fTitle": "Title",
+      "fTitlePh": "e.g. Looking for a CNC machining partner in Lombardy",
+      "fMessage": "Message",
+      "fMessagePh": "Share the details of your announcement, request, or offer...",
+      "posting": "Posting…",
+      "post": "Post",
+      "cancel": "Cancel",
+      "count": "{count, plural, one {# post} other {# posts}}",
+      "emptyTitle": "No posts yet",
+      "emptyText": "Be the first to share an announcement, request, or offer.",
+      "member": "Member",
+      "remove": "Remove",
+      "prev": "← Previous",
+      "next": "Next →",
+      "page": "Page {page} of {total}"
+    },
+    "pd": {
+      "meta": "Organisation Profile",
+      "back": "Back to Directory",
+      "memberSince": "Member since {date}",
+      "edit": "Edit Profile",
+      "whoWeAre": "Who We Are",
+      "mission": "Our Mission",
+      "synergy": "School-Enterprise Synergy",
+      "offer": "What We Offer",
+      "need": "What We Need",
+      "lockedTitle": "Full Profile — Members Only",
+      "lockedText": "Sign in or register to view this organisation's full offerings, needs, and contact details.",
+      "signIn": "Sign In",
+      "register": "Register Free",
+      "documents": "Documents & Materials",
+      "sectors": "Sectors",
+      "regions": "Regions",
+      "keywords": "Keywords",
+      "contact": "Contact Information",
+      "noContact": "No contact information provided.",
+      "ctaTitle": "Interested in Collaboration?",
+      "ctaText": "Our matching system will identify if your profile aligns with this organisation's needs and opportunities.",
+      "ctaButton": "Request Co-Design →"
+    }
   }
 }

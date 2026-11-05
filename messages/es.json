@@ -488,5 +488,322 @@
     "toastUpdated": "Perfil actualizado. Pendiente de nueva validación.",
     "toastFailed": "Error al guardar",
     "toastNetwork": "Error de red — inténtalo de nuevo"
+  },
+  "bridge": {
+    "index": {
+      "meta": "El Puente",
+      "badge": "El área Puente",
+      "title": "El Puente",
+      "intro": "El núcleo operativo de Tech Bridge Academy: el espacio donde centros educativos y empresas se encuentran, comparten conocimiento y construyen una colaboración duradera.",
+      "public": "Público",
+      "members": "Miembros",
+      "explore": "Explorar",
+      "areas": {
+        "directory": {
+          "title": "Directorio de organizaciones",
+          "desc": "Busque y explore perfiles de centros de FP, escuelas técnicas y empresas industriales. Filtre por sector, región, tipo y más."
+        },
+        "repository": {
+          "title": "Repositorio de prácticas",
+          "desc": "Una biblioteca seleccionada de modelos de colaboración centro–empresa, iniciativas de codiseño y buenas prácticas de toda Europa."
+        },
+        "bestPractices": {
+          "title": "Guías de buenas prácticas",
+          "desc": "Recorridos interactivos y detallados de modelos de colaboración probados: lea la historia, extraiga las lecciones para su rol, compruebe su preparación y diseñe su propia iniciativa."
+        },
+        "career": {
+          "title": "Orientación profesional",
+          "desc": "Vídeos, entrevistas y contenidos para estudiantes y familias que descubren oportunidades profesionales en ingeniería mecánica y fabricación."
+        },
+        "coDesign": {
+          "title": "Servicio de codiseño",
+          "desc": "Un servicio facilitado para que centros y empresas desarrollen conjuntamente programas formativos, módulos y marcos de competencias."
+        },
+        "eduCollab": {
+          "title": "Colaboración educativa",
+          "desc": "Plantillas, kits de herramientas y recursos para el aprendizaje basado en retos, el trabajo por proyectos, los talleres en empresas y los proyectos de aprendizaje en el trabajo."
+        },
+        "networking": {
+          "title": "Networking",
+          "desc": "Un tablón compartido para publicar anuncios, buscar socios u ofrecer oportunidades de colaboración en toda la red."
+        },
+        "map": {
+          "title": "Mapa de actores",
+          "desc": "Vea en un mapa interactivo los centros, empresas y organizaciones validados. Haga clic en un marcador para una vista previa y el enlace al perfil completo."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Tablón de networking",
+      "badge": "Área Puente · Networking",
+      "title": "Tablón de networking",
+      "intro": "Un tablón compartido para la red de Tech Bridge Academy. Publique anuncios, busque socios u ofrezca oportunidades de colaboración a centros y empresas de la comunidad."
+    },
+    "map": {
+      "meta": "Mapa de actores",
+      "badge": "Mapa de actores",
+      "title": "Dónde estamos",
+      "intro": "Explore los centros, empresas y organizaciones validados de la red Tech Bridge VET. Haga clic en un marcador para una vista previa rápida o abra el perfil completo para más detalle.",
+      "empty": "Aún no hay actores con ubicación."
+    },
+    "bestPractices": {
+      "meta": "Guías de buenas prácticas",
+      "badge": "Área Puente · Guías de buenas prácticas",
+      "intro": "Recorridos interactivos y detallados de modelos probados de colaboración centro–empresa de toda Europa. Lea la historia, extraiga las lecciones de su rol, compruebe su preparación y diseñe paso a paso su propia iniciativa.",
+      "explore": "Explorar esta práctica",
+      "back": "Volver a las guías de buenas prácticas",
+      "label": "Buena práctica · {country}",
+      "detailMeta": "{name} – Buena práctica"
+    },
+    "career": {
+      "meta": "Orientación profesional",
+      "badge": "Área Puente · Orientación profesional",
+      "title": "Orientación profesional e imagen del sector",
+      "intro": "Vídeos, entrevistas y contenidos que ayudan a estudiantes y familias a descubrir las apasionantes oportunidades profesionales en ingeniería mecánica y fabricación.",
+      "audStudents": "Estudiantes",
+      "audFamilies": "Familias",
+      "audCounsellors": "Orientadores profesionales",
+      "empty": "Los contenidos de orientación profesional se están preparando. Vuelva pronto.",
+      "playVideo": "Reproducir vídeo"
+    },
+    "eduCollab": {
+      "meta": "Colaboración educativa",
+      "badge": "Área Puente · Colaboración educativa",
+      "title": "Recursos de colaboración educativa",
+      "intro": "Plantillas listas para usar, guías operativas, kits de herramientas y casos prácticos para el aprendizaje basado en retos, el trabajo por proyectos, los talleres en empresas y los programas de aprendizaje en el trabajo.",
+      "types": {
+        "All": "Todos",
+        "Template": "Plantilla",
+        "Guide": "Guía",
+        "Toolkit": "Kit de herramientas",
+        "Video": "Vídeo",
+        "Webinar": "Seminario web"
+      },
+      "interactive": "Guías interactivas",
+      "effort": "⏱ Esfuerzo estimado: {effort}",
+      "empty": "Se están añadiendo recursos. Vuelva pronto.",
+      "download": "Descargar",
+      "open": "Abrir",
+      "back": "Volver a Colaboración educativa",
+      "detailMeta": "{name} – Colaboración educativa"
+    },
+    "coDesign": {
+      "meta": "Servicio de codiseño",
+      "badge": "Área Puente · Servicio de codiseño",
+      "title": "Servicio de codiseño curricular",
+      "intro": "Un servicio estructurado de facilitación que reúne a centros educativos y empresas para desarrollar conjuntamente programas formativos alineados con las necesidades reales del sector.",
+      "whatTitle": "¿Qué es el codiseño curricular?",
+      "what1": "El codiseño curricular es un proceso colaborativo en el que centros de formación profesional y empresas industriales desarrollan conjuntamente programas formativos, módulos o marcos de competencias. A diferencia del desarrollo curricular tradicional, que se hace íntegramente dentro de los centros, el codiseño lleva el conocimiento de las empresas al aula desde el principio.",
+      "what2": "El resultado es un itinerario formativo que refleja los requisitos reales del puesto de trabajo, utiliza materiales y contextos relevantes para la industria y forma a titulados realmente preparados para trabajar.",
+      "forSchools": "Para los centros educativos",
+      "forCompanies": "Para las empresas",
+      "schoolBenefits": {
+        "0": "Acceso a conocimiento y equipamiento reales de la industria",
+        "1": "Mayor empleabilidad de los titulados",
+        "2": "Relaciones más sólidas con las empresas para las prácticas de aprendizaje en el trabajo",
+        "3": "Currículo validado por expertos del sector"
+      },
+      "companyBenefits": {
+        "0": "Dar forma a las competencias de las futuras incorporaciones",
+        "1": "Reducir el tiempo y el coste de incorporación",
+        "2": "Acceso al talento estudiantil para proyectos y prácticas",
+        "3": "Cumplir las obligaciones de RSC y de aprendizaje"
+      },
+      "howTitle": "Cómo funciona",
+      "phases": {
+        "0": {
+          "title": "Manifestación de interés",
+          "desc": "Envíe su solicitud de codiseño a través de la plataforma. Describa claramente la oferta educativa de su centro o las necesidades de competencias técnicas de su empresa para poner en marcha el proceso de diseño curricular colaborativo."
+        },
+        "1": {
+          "title": "Emparejamiento de competencias a medida",
+          "desc": "Nuestro equipo dedicado actúa como un servicio de curación de primer nivel. Revisamos activamente su solicitud y personalizamos el proceso de emparejamiento para alinear con la máxima precisión a las pymes del sector mecánico y a los centros de FP."
+        },
+        "2": {
+          "title": "Presentación guiada de la alianza",
+          "desc": "Para sentar una base sólida para el codiseño, ambas partes reciben un informe de presentación elaborado a medida. Nuestro consorcio facilita directamente su primera reunión exploratoria y le guía con fluidez hacia una cooperación activa."
+        },
+        "3": {
+          "title": "Taller de codiseño",
+          "desc": "Los socios participan en talleres facilitados para mapear los currículos actuales, identificar carencias y crear conjuntamente los objetivos formativos."
+        },
+        "4": {
+          "title": "Desarrollo del programa",
+          "desc": "Un grupo de trabajo conjunto desarrolla la unidad curricular, incluidas las evaluaciones, los resultados de aprendizaje y la orientación para el tutor de empresa."
+        },
+        "5": {
+          "title": "Piloto y validación",
+          "desc": "El programa codiseñado se pone a prueba con un grupo de estudiantes y es evaluado conjuntamente por representantes del centro y de la empresa."
+        }
+      },
+      "form": {
+        "title": "Solicitar apoyo de codiseño",
+        "intro": "Envíe una solicitud y el equipo del consorcio se pondrá en contacto con usted para hablar de los siguientes pasos.",
+        "signInTitle": "Inicie sesión para enviar una solicitud",
+        "signInText": "Necesita un perfil de organización registrado para solicitar apoyo de codiseño.",
+        "signIn": "Iniciar sesión",
+        "register": "Registrarse gratis",
+        "doneTitle": "¡Solicitud enviada!",
+        "doneText": "Gracias por su interés. El equipo del consorcio revisará su solicitud y se pondrá en contacto con usted en un plazo de 5 días laborables para hablar de los siguientes pasos.",
+        "back": "Volver al panel",
+        "titleLabel": "Título de la solicitud *",
+        "titlePh": "p. ej. Codiseño de un módulo de programación CNC para estudiantes de tercer curso",
+        "descLabel": "Descripción de sus necesidades / propuesta *",
+        "descPh": "Describa qué carencia formativa o área curricular desea abordar mediante el codiseño, qué resultados espera y qué tipo de socio busca.",
+        "notesLabel": "Notas sobre el socio ideal (opcional)",
+        "notesPh": "p. ej. sector, región, tamaño de la empresa, tipo de centro, experiencia específica requerida",
+        "submitting": "Enviando…",
+        "submit": "Enviar solicitud de codiseño"
+      },
+      "toast": {
+        "signIn": "Inicie sesión para enviar una solicitud de codiseño",
+        "success": "¡Solicitud de codiseño enviada con éxito!",
+        "failed": "Error al enviar",
+        "network": "Error de red: inténtelo de nuevo"
+      }
+    },
+    "repo": {
+      "meta": "Repositorio de buenas prácticas",
+      "badge": "Área Puente · Repositorio",
+      "title": "Repositorio de iniciativas de Skill Match",
+      "intro": "Una colección seleccionada de modelos probados de colaboración centro–empresa, iniciativas de codiseño y buenas prácticas de toda Europa en el sector de la ingeniería mecánica.",
+      "statCases": "Casos publicados",
+      "statViews": "Visualizaciones totales",
+      "statDownloads": "Descargas",
+      "shareTitle": "Comparta su buena práctica",
+      "shareText": "¿Ha puesto en marcha una colaboración centro–empresa de éxito? Envíela al repositorio para compartirla con la red.",
+      "shareButton": "Enviar un caso →",
+      "guidesTitle": "¿Busca algo más detallado?",
+      "guidesText": "Explore nuestras guías interactivas de buenas prácticas: recorridos paso a paso con lecciones para su rol y una herramienta para diseñar su propia iniciativa.",
+      "guidesButton": "Ver las guías de buenas prácticas →",
+      "back": "Volver al repositorio",
+      "views": "{count} visualizaciones",
+      "downloads": "{count} descargas",
+      "results": "Resultados e impacto",
+      "contact": "Contacto y enlaces web",
+      "annexes": "Anexos",
+      "download": "Descargar",
+      "types": {
+        "WORK_BASED_LEARNING": "Aprendizaje en el trabajo",
+        "CURRICULUM_INNOVATION": "Innovación curricular",
+        "PARTNERSHIP": "Alianza",
+        "MOBILITY": "Movilidad",
+        "INTERNATIONAL_TRAINING_ACTIVITIES": "Actividades formativas internacionales",
+        "OTHER": "Otro"
+      }
+    },
+    "repoUi": {
+      "submit": {
+        "title": "Enviar una buena práctica",
+        "intro": "Comparta una iniciativa, un modelo de alianza o una innovación para contribuir al repositorio. Las propuestas son revisadas por el equipo de la plataforma antes de su publicación.",
+        "fTitle": "Título",
+        "fTitlePh": "p. ej. Programa de formación dual con pymes locales",
+        "fType": "Tipo de iniciativa",
+        "fDesc": "Descripción",
+        "fDescPh": "Describa la iniciativa, su contexto, objetivos y enfoque...",
+        "fCountry": "País",
+        "fCountryPh": "p. ej. Italia",
+        "fRegion": "Región",
+        "selectRegion": "Seleccione la región",
+        "fActors": "Actores implicados",
+        "fActorsPh": "p. ej. 3 centros de FP, 5 pymes industriales, administración regional",
+        "fResults": "Resultados e impacto",
+        "fResultsPh": "¿Qué resultados o impacto logró esta iniciativa?",
+        "fSector": "Sector",
+        "selectSector": "Seleccione el sector",
+        "fTags": "Etiquetas",
+        "fTagsPh": "Separadas por comas, p. ej. WBL, sistema dual, aprendizaje",
+        "fEmail": "Correo de contacto",
+        "fLinks": "Enlaces web",
+        "fLinksPh": "Separados por comas: sitio web institucional, perfil de LinkedIn u otros enlaces sociales/profesionales",
+        "fAnnexes": "Anexos",
+        "annexHelp": "Enlace a materiales descargables, como folletos corporativos, presentaciones del centro u otros documentos de apoyo.",
+        "annexNamePh": "Nombre del documento, p. ej. Folleto del programa",
+        "removeAnnex": "Quitar anexo",
+        "addAnnex": "Añadir otro anexo",
+        "submitting": "Enviando…",
+        "submit": "Enviar para revisión",
+        "note": "Su propuesta será revisada por el equipo de la plataforma antes de aparecer en el repositorio.",
+        "success": "¡Iniciativa enviada para revisión!",
+        "failed": "Error al enviar"
+      },
+      "filter": {
+        "search": "Buscar buenas prácticas por título, descripción, actores…",
+        "allSectors": "Todos los sectores",
+        "allRegions": "Todas las regiones",
+        "clear": "Borrar",
+        "found": "{count, plural, one {# práctica encontrada} other {# prácticas encontradas}}",
+        "tags": "Etiquetas"
+      },
+      "browser": {
+        "loadFailed": "No se pudo cargar el repositorio",
+        "emptyTitle": "No se encontraron iniciativas",
+        "emptyText": "Pruebe a ajustar la búsqueda o los filtros de sector, región o etiqueta.",
+        "prev": "← Anterior",
+        "next": "Siguiente →",
+        "page": "Página {page} de {total}"
+      },
+      "card": {
+        "video": "Vídeo",
+        "actors": "Actores clave:"
+      }
+    },
+    "net": {
+      "typeAnnouncement": "Anuncio",
+      "typeRequest": "Solicitud",
+      "typeOffer": "Oferta",
+      "filterAll": "Todas las publicaciones",
+      "filterAnnouncements": "Anuncios",
+      "filterRequests": "Solicitudes",
+      "filterOffers": "Ofertas",
+      "loadFailed": "No se pudo cargar el tablón",
+      "postFailed": "Error al publicar",
+      "posted": "¡Publicado en el tablón!",
+      "deleteFailed": "No se pudo eliminar la publicación",
+      "removed": "Publicación eliminada",
+      "signInPrompt": "Inicie sesión para publicar un anuncio, una solicitud o una oferta de colaboración.",
+      "signIn": "Iniciar sesión",
+      "register": "Registrarse gratis",
+      "newPost": "Publicar en el tablón de networking",
+      "fTitle": "Título",
+      "fTitlePh": "p. ej. Buscamos un socio de mecanizado CNC en Lombardía",
+      "fMessage": "Mensaje",
+      "fMessagePh": "Comparta los detalles de su anuncio, solicitud u oferta...",
+      "posting": "Publicando…",
+      "post": "Publicar",
+      "cancel": "Cancelar",
+      "count": "{count, plural, one {# publicación} other {# publicaciones}}",
+      "emptyTitle": "Aún no hay publicaciones",
+      "emptyText": "Sea el primero en compartir un anuncio, una solicitud o una oferta.",
+      "member": "Miembro",
+      "remove": "Eliminar",
+      "prev": "← Anterior",
+      "next": "Siguiente →",
+      "page": "Página {page} de {total}"
+    },
+    "pd": {
+      "meta": "Perfil de la organización",
+      "back": "Volver al directorio",
+      "memberSince": "Miembro desde {date}",
+      "edit": "Editar perfil",
+      "whoWeAre": "Quiénes somos",
+      "mission": "Nuestra misión",
+      "synergy": "Sinergia centro–empresa",
+      "offer": "Qué ofrecemos",
+      "need": "Qué necesitamos",
+      "lockedTitle": "Perfil completo: solo para miembros",
+      "lockedText": "Inicie sesión o regístrese para ver la oferta completa, las necesidades y los datos de contacto de esta organización.",
+      "signIn": "Iniciar sesión",
+      "register": "Registrarse gratis",
+      "documents": "Documentos y materiales",
+      "sectors": "Sectores",
+      "regions": "Regiones",
+      "keywords": "Palabras clave",
+      "contact": "Información de contacto",
+      "noContact": "No se han facilitado datos de contacto.",
+      "ctaTitle": "¿Le interesa colaborar?",
+      "ctaText": "Nuestro sistema de emparejamiento comprobará si su perfil se ajusta a las necesidades y oportunidades de esta organización.",
+      "ctaButton": "Solicitar codiseño →"
+    }
   }
 }

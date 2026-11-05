@@ -8,6 +8,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
 import { SECTORS, REGIONS } from "@/lib/utils";
+import { useTranslations } from "next-intl";
+import { useOptionLabels } from "@/i18n/labels";
 
 const INITIATIVE_TYPES = [
   "WORK_BASED_LEARNING",
@@ -25,6 +27,9 @@ interface AnnexRow {
 
 export default function SubmitInitiativePage() {
   const router = useRouter();
+  const t = useTranslations("bridge.repoUi.submit");
+  const tt = useTranslations("bridge.repo.types");
+  const labels = useOptionLabels();
   const [loading, setLoading] = useState(false);
   const [form, setForm] = useState({
     title: "",
@@ -59,7 +64,7 @@ export default function SubmitInitiativePage() {
     try {
       const body = {
         ...form,
-        tags: form.tags.split(",").map((t) => t.trim()).filter(Boolean),
+        tags: form.tags.split(",").map((x) => x.trim()).filter(Boolean),
         externalLinks: form.externalLinks.split(",").map((l) => l.trim()).filter(Boolean),
         documents: annexes.filter((a) => a.name.trim() && a.url.trim()),
       };
@@ -69,8 +74,8 @@ export default function SubmitInitiativePage() {
         body: JSON.stringify(body),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error ?? "Submission failed");
-      toast.success("Initiative submitted for review!");
+      if (!res.ok) throw new Error(data.error ?? t("failed"));
+      toast.success(t("success"));
       router.push("/bridge/repository");
     } catch (err: any) {
       toast.error(err.message);
@@ -86,122 +91,122 @@ export default function SubmitInitiativePage() {
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <Link href="/bridge/repository" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
             <ArrowLeft className="h-4 w-4" />
-            Back to Repository
+            {useTranslations("bridge.repo")("back")}
           </Link>
 
           <div className="card p-8">
-            <h1 className="text-2xl font-bold text-slate-900 mb-2">Submit a Good Practice</h1>
+            <h1 className="text-2xl font-bold text-slate-900 mb-2">{t("title")}</h1>
             <p className="text-slate-500 text-sm mb-8">
-              Share an initiative, partnership model, or innovation to contribute to the repository. Submissions are reviewed by the platform team before publication.
+              {t("intro")}
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label className="label">Title <span className="text-red-500">*</span></label>
+                <label className="label">{t("fTitle")} <span className="text-red-500">*</span></label>
                 <input
                   className="input"
                   required
                   value={form.title}
                   onChange={(e) => setForm({ ...form, title: e.target.value })}
-                  placeholder="e.g. Dual Apprenticeship Programme with Local SMEs"
+                  placeholder={t("fTitlePh")}
                 />
               </div>
 
               <div>
-                <label className="label">Initiative Type <span className="text-red-500">*</span></label>
+                <label className="label">{t("fType")} <span className="text-red-500">*</span></label>
                 <select
                   className="input"
                   value={form.initiativeType}
                   onChange={(e) => setForm({ ...form, initiativeType: e.target.value })}
                 >
-                  {INITIATIVE_TYPES.map((t) => (
-                    <option key={t} value={t}>{t.replace(/_/g, " ")}</option>
+                  {INITIATIVE_TYPES.map((type) => (
+                    <option key={type} value={type}>{tt(type)}</option>
                   ))}
                 </select>
               </div>
 
               <div>
-                <label className="label">Description <span className="text-red-500">*</span></label>
+                <label className="label">{t("fDesc")} <span className="text-red-500">*</span></label>
                 <textarea
                   className="input min-h-[120px] resize-y"
                   required
                   value={form.description}
                   onChange={(e) => setForm({ ...form, description: e.target.value })}
-                  placeholder="Describe the initiative, its context, objectives, and approach..."
+                  placeholder={t("fDescPh")}
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="label">Country</label>
+                  <label className="label">{t("fCountry")}</label>
                   <input
                     className="input"
                     value={form.country}
                     onChange={(e) => setForm({ ...form, country: e.target.value })}
-                    placeholder="e.g. Italy"
+                    placeholder={t("fCountryPh")}
                   />
                 </div>
                 <div>
-                  <label className="label">Region</label>
+                  <label className="label">{t("fRegion")}</label>
                   <select
                     className="input"
                     value={form.region}
                     onChange={(e) => setForm({ ...form, region: e.target.value })}
                   >
-                    <option value="">Select region</option>
-                    {REGIONS.map((r) => <option key={r} value={r}>{r}</option>)}
+                    <option value="">{t("selectRegion")}</option>
+                    {REGIONS.map((r) => <option key={r} value={r}>{labels.region(r)}</option>)}
                   </select>
                 </div>
               </div>
 
               <div>
-                <label className="label">Actors Involved</label>
+                <label className="label">{t("fActors")}</label>
                 <input
                   className="input"
                   required
                   value={form.actors}
                   onChange={(e) => setForm({ ...form, actors: e.target.value })}
-                  placeholder="e.g. 3 VET schools, 5 manufacturing SMEs, Regional Authority"
+                  placeholder={t("fActorsPh")}
                 />
               </div>
 
               <div>
-                <label className="label">Results &amp; Outcomes <span className="text-red-500">*</span></label>
+                <label className="label">{t("fResults")} <span className="text-red-500">*</span></label>
                 <textarea
                   className="input min-h-[100px] resize-y"
                   required
                   value={form.results}
                   onChange={(e) => setForm({ ...form, results: e.target.value })}
-                  placeholder="What results or impact did this initiative achieve?"
+                  placeholder={t("fResultsPh")}
                 />
               </div>
 
               <div>
-                <label className="label">Sector</label>
+                <label className="label">{t("fSector")}</label>
                 <select
                   className="input"
                   value={form.sector}
                   onChange={(e) => setForm({ ...form, sector: e.target.value })}
                 >
-                  <option value="">Select sector</option>
-                  {SECTORS.map((s) => <option key={s} value={s}>{s}</option>)}
+                  <option value="">{t("selectSector")}</option>
+                  {SECTORS.map((s) => <option key={s} value={s}>{labels.sector(s)}</option>)}
                 </select>
               </div>
 
               <div>
-                <label className="label">Tags</label>
+                <label className="label">{t("fTags")}</label>
                 <input
                   className="input"
                   value={form.tags}
                   onChange={(e) => setForm({ ...form, tags: e.target.value })}
-                  placeholder="Comma-separated, e.g. WBL, dual system, apprenticeship"
+                  placeholder={t("fTagsPh")}
                 />
               </div>
 
               {/* Contact & Web Links */}
               <div className="border-t border-slate-100 pt-6 space-y-6">
                 <div>
-                  <label className="label">Contact Email</label>
+                  <label className="label">{t("fEmail")}</label>
                   <input
                     type="email"
                     className="input"
@@ -212,21 +217,21 @@ export default function SubmitInitiativePage() {
                 </div>
 
                 <div>
-                  <label className="label">Web Links</label>
+                  <label className="label">{t("fLinks")}</label>
                   <input
                     className="input"
                     value={form.externalLinks}
                     onChange={(e) => setForm({ ...form, externalLinks: e.target.value })}
-                    placeholder="Comma-separated — institutional website, LinkedIn profile, or other social/professional links"
+                    placeholder={t("fLinksPh")}
                   />
                 </div>
               </div>
 
               {/* Annexes */}
               <div className="border-t border-slate-100 pt-6">
-                <label className="label">Annexes</label>
+                <label className="label">{t("fAnnexes")}</label>
                 <p className="text-xs text-slate-400 mb-3">
-                  Link to downloadable materials such as corporate brochures, school presentations, or other supporting documents.
+                  {t("annexHelp")}
                 </p>
                 <div className="space-y-3">
                   {annexes.map((annex, i) => (
@@ -235,7 +240,7 @@ export default function SubmitInitiativePage() {
                         className="input flex-1"
                         value={annex.name}
                         onChange={(e) => updateAnnex(i, "name", e.target.value)}
-                        placeholder="Document name, e.g. Programme Brochure"
+                        placeholder={t("annexNamePh")}
                       />
                       <input
                         className="input flex-1"
@@ -248,7 +253,7 @@ export default function SubmitInitiativePage() {
                           type="button"
                           onClick={() => removeAnnex(i)}
                           className="flex-shrink-0 rounded-lg border border-slate-200 p-2.5 text-slate-400 hover:text-red-500 hover:border-red-200 transition-colors"
-                          aria-label="Remove annex"
+                          aria-label={t("removeAnnex")}
                         >
                           <X className="h-4 w-4" />
                         </button>
@@ -262,21 +267,21 @@ export default function SubmitInitiativePage() {
                   className="mt-3 flex items-center gap-1.5 text-sm font-medium text-target-smes hover:opacity-80 transition-opacity"
                 >
                   <Plus className="h-4 w-4" />
-                  Add another annex
+                  {t("addAnnex")}
                 </button>
               </div>
 
               <div className="pt-4 border-t border-slate-100">
                 <button type="submit" disabled={loading} className="btn-primary w-full justify-center">
-                  {loading ? "Submitting…" : (
+                  {loading ? t("submitting") : (
                     <>
                       <Send className="h-4 w-4" />
-                      Submit for Review
+                      {t("submit")}
                     </>
                   )}
                 </button>
                 <p className="text-xs text-slate-400 text-center mt-3">
-                  Your submission will be reviewed by the platform team before appearing in the repository.
+                  {t("note")}
                 </p>
               </div>
             </form>

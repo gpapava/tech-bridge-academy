@@ -5,17 +5,20 @@ import { Footer } from "@/components/layout/Footer";
 import { ArrowLeft } from "lucide-react";
 import { eduWidgets, getEduWidget } from "@/data/edu-widgets";
 import { WidgetFrame } from "@/components/widgets/WidgetFrame";
+import { getTranslations } from "next-intl/server";
 
 export function generateStaticParams() {
   return eduWidgets.map((w) => ({ slug: w.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
+export async function generateMetadata({ params }: { params: { slug: string } }) {
+  const t = await getTranslations("bridge.eduCollab");
   const w = getEduWidget(params.slug);
-  return { title: w ? `${w.title} – Educational Collaboration` : "Educational Collaboration" };
+  return { title: w ? t("detailMeta", { name: w.title }) : t("meta") };
 }
 
-export default function EduWidgetPage({ params }: { params: { slug: string } }) {
+export default async function EduWidgetPage({ params }: { params: { slug: string } }) {
+  const t = await getTranslations("bridge.eduCollab");
   const w = getEduWidget(params.slug);
   if (!w) notFound();
 
@@ -29,7 +32,7 @@ export default function EduWidgetPage({ params }: { params: { slug: string } }) 
             className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-6 transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Educational Collaboration
+            {t("back")}
           </Link>
           <WidgetFrame src={`/widgets/${w.file}`} title={w.title} />
         </div>

@@ -1,10 +1,15 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { prisma } from "@/lib/prisma";
+import { getTranslations } from "next-intl/server";
 import { Play, User, Briefcase, TrendingUp, Star } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
+import type { Metadata } from "next";
 
-export const metadata = { title: "Career Guidance" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("bridge.career");
+  return { title: t("meta") };
+}
 export const revalidate = 3600;
 
 const CATEGORY_CONFIG: Record<string, { icon: typeof Play; color: string }> = {
@@ -16,6 +21,7 @@ const CATEGORY_CONFIG: Record<string, { icon: typeof Play; color: string }> = {
 };
 
 export default async function CareerGuidancePage() {
+  const t = await getTranslations("bridge.career");
   const content = await prisma.careerContent.findMany({
     where: { isPublished: true },
     orderBy: [{ category: "asc" }, { createdAt: "desc" }],
@@ -33,15 +39,15 @@ export default async function CareerGuidancePage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-teal-200 mb-6">
                 <Play className="h-4 w-4" />
-                Bridge Area · Career Guidance
+                {t("badge")}
               </div>
-              <h1 className="text-3xl sm:text-4xl font-bold text-white mb-4">Career Guidance &amp; Industry Branding</h1>
+              <h1 className="text-3xl sm:text-4xl font-bold text-white mb-4">{t("title")}</h1>
               <p className="text-teal-100 text-lg leading-relaxed">
-                Videos, interviews, and content helping students and families discover the exciting career opportunities in mechanical engineering and manufacturing.
+                {t("intro")}
               </p>
               <div className="flex flex-wrap gap-2 mt-6">
-                {["Students", "Families", "Career Counsellors"].map((a) => (
-                  <div key={a} className="rounded-full bg-white/10 px-3 py-1 text-sm text-teal-200">{a}</div>
+                {(["audStudents", "audFamilies", "audCounsellors"] as const).map((a) => (
+                  <div key={a} className="rounded-full bg-white/10 px-3 py-1 text-sm text-teal-200">{t(a)}</div>
                 ))}
               </div>
             </div>
@@ -52,7 +58,7 @@ export default async function CareerGuidancePage() {
           {content.length === 0 ? (
             <div className="text-center py-24 text-slate-400">
               <Play className="h-12 w-12 mx-auto mb-4 text-slate-200" />
-              <p>Career guidance content is being curated. Check back soon.</p>
+              <p>{t("empty")}</p>
             </div>
           ) : (
             categories.map((cat) => {
@@ -76,7 +82,7 @@ export default async function CareerGuidancePage() {
                             <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/20 group-hover:bg-white/30 transition-colors">
                               <Play className="h-6 w-6 text-white ml-1" />
                             </div>
-                            <a href={item.videoUrl} target="_blank" rel="noopener noreferrer" className="absolute inset-0" aria-label="Play video" />
+                            <a href={item.videoUrl} target="_blank" rel="noopener noreferrer" className="absolute inset-0" aria-label={t("playVideo")} />
                           </div>
                         ) : item.imageUrl ? (
                           <div className="aspect-video bg-slate-100 overflow-hidden">

@@ -2,6 +2,8 @@ import Link from "next/link";
 import { MapPin, Eye, Download, Tag, ExternalLink, Film } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { truncate, formatDate } from "@/lib/utils";
+import { useTranslations } from "next-intl";
+import { useOptionLabels } from "@/i18n/labels";
 
 interface InitiativeCardProps {
   id: string;
@@ -26,6 +28,8 @@ export function InitiativeCard({
   sector, tags, viewCount, downloadCount, hasVideo, createdAt, href,
   onTagClick, onSectorClick,
 }: InitiativeCardProps) {
+  const t = useTranslations("bridge.repoUi.card");
+  const labels = useOptionLabels();
   const cardHref = href ?? `/bridge/repository/${id}`;
 
   return (
@@ -43,13 +47,13 @@ export function InitiativeCard({
                 onSectorClick(sector);
               }}
             >
-              <Badge variant="bridge">{sector}</Badge>
+              <Badge variant="bridge">{labels.sector(sector)}</Badge>
             </button>
           )}
           {hasVideo && (
             <Badge variant="purple">
               <Film className="h-3 w-3 mr-1" />
-              Video
+              {t("video")}
             </Badge>
           )}
         </div>
@@ -66,7 +70,7 @@ export function InitiativeCard({
 
         {/* Actors */}
         <p className="mt-3 text-xs text-slate-400 line-clamp-1">
-          <span className="font-medium text-slate-500">Key actors:</span>{" "}
+          <span className="font-medium text-slate-500">{t("actors")}</span>{" "}
           {truncate(actors, 100)}
         </p>
 
@@ -74,7 +78,7 @@ export function InitiativeCard({
         {(country || region) && (
           <div className="mt-3 flex items-center gap-1.5 text-xs text-slate-400">
             <MapPin className="h-3.5 w-3.5 text-slate-300 flex-shrink-0" />
-            <span>{[region, country].filter(Boolean).join(", ")}</span>
+            <span>{[region ? labels.region(region) : null, country].filter(Boolean).join(", ")}</span>
           </div>
         )}
 

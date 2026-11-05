@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { BookOpen } from "lucide-react";
 import toast from "react-hot-toast";
+import { useTranslations } from "next-intl";
 import { InlineLoader } from "@/components/ui/LoadingSpinner";
 import { InitiativeCard } from "@/components/repository/InitiativeCard";
 import { RepositoryFilter, type RepositoryFilters } from "@/components/repository/RepositoryFilter";
@@ -25,6 +26,7 @@ interface Initiative {
 const emptyFilters: RepositoryFilters = { search: "", sector: "", region: "", tag: "" };
 
 export function RepositoryBrowser() {
+  const t = useTranslations("bridge.repoUi.browser");
   const [initiatives, setInitiatives] = useState<Initiative[]>([]);
   const [total, setTotal] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
@@ -49,11 +51,11 @@ export function RepositoryBrowser() {
       setTotal(data.total ?? 0);
       setTotalPages(data.totalPages ?? 1);
     } catch {
-      toast.error("Failed to load repository");
+      toast.error(t("loadFailed"));
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [t]);
 
   useEffect(() => {
     fetchInitiatives(filters, page);
@@ -75,8 +77,8 @@ export function RepositoryBrowser() {
       ) : initiatives.length === 0 ? (
         <div className="text-center py-24">
           <BookOpen className="h-12 w-12 text-slate-200 mx-auto mb-4" />
-          <h3 className="text-lg font-semibold text-slate-700">No initiatives found</h3>
-          <p className="text-slate-400 mt-2">Try adjusting your search, sector, region, or tag filters.</p>
+          <h3 className="text-lg font-semibold text-slate-700">{t("emptyTitle")}</h3>
+          <p className="text-slate-400 mt-2">{t("emptyText")}</p>
         </div>
       ) : (
         <>
@@ -109,17 +111,17 @@ export function RepositoryBrowser() {
                 disabled={page === 1}
                 className="btn-secondary px-4 py-2 disabled:opacity-40"
               >
-                ← Previous
+                {t("prev")}
               </button>
               <span className="text-sm text-slate-500 px-4">
-                Page {page} of {totalPages}
+                {t("page", { page, total: totalPages })}
               </span>
               <button
                 onClick={() => setPage(Math.min(totalPages, page + 1))}
                 disabled={page === totalPages}
                 className="btn-secondary px-4 py-2 disabled:opacity-40"
               >
-                Next →
+                {t("next")}
               </button>
             </div>
           )}

@@ -488,5 +488,322 @@
     "toastUpdated": "Profil aktualisiert. Wartet auf erneute Validierung.",
     "toastFailed": "Speichern fehlgeschlagen",
     "toastNetwork": "Netzwerkfehler — bitte erneut versuchen"
+  },
+  "bridge": {
+    "index": {
+      "meta": "Die Brücke",
+      "badge": "Der Brückenbereich",
+      "title": "Die Brücke",
+      "intro": "Das operative Herzstück der Tech Bridge Academy – der Raum, in dem Schulen und Unternehmen zueinanderfinden, Wissen teilen und dauerhafte Zusammenarbeit aufbauen.",
+      "public": "Öffentlich",
+      "members": "Mitglieder",
+      "explore": "Entdecken",
+      "areas": {
+        "directory": {
+          "title": "Organisationsverzeichnis",
+          "desc": "Durchsuchen Sie Profile von Berufsschulen, technischen Hochschulen und Fertigungsunternehmen. Filtern Sie nach Branche, Region, Typ und mehr."
+        },
+        "repository": {
+          "title": "Praxis-Repositorium",
+          "desc": "Eine kuratierte Sammlung erfolgreicher Kooperationsmodelle zwischen Schule und Wirtschaft, Co-Design-Initiativen und guter Praxis aus ganz Europa."
+        },
+        "bestPractices": {
+          "title": "Leitfäden zur guten Praxis",
+          "desc": "Ausführliche, interaktive Rundgänge durch bewährte Kooperationsmodelle – lesen Sie die Geschichte, nehmen Sie die Lehren für Ihre Rolle mit, prüfen Sie Ihre Bereitschaft und entwerfen Sie Ihre eigene Initiative."
+        },
+        "career": {
+          "title": "Berufsorientierung",
+          "desc": "Videos, Interviews und Inhalte für Lernende und Familien, die Karrieremöglichkeiten im Maschinenbau und in der Fertigung entdecken."
+        },
+        "coDesign": {
+          "title": "Co-Design-Service",
+          "desc": "Ein begleiteter Service, in dem Schulen und Unternehmen gemeinsam Ausbildungsprogramme, Module und Kompetenzrahmen entwickeln."
+        },
+        "eduCollab": {
+          "title": "Bildungskooperation",
+          "desc": "Vorlagen, Toolkits und Materialien für herausforderungsbasiertes Lernen, Projektarbeit, Unternehmens-Workshops und arbeitsplatzbasierte Lernprojekte."
+        },
+        "networking": {
+          "title": "Networking",
+          "desc": "Ein gemeinsames Schwarzes Brett, um Ankündigungen zu veröffentlichen, Partner zu suchen oder Kooperationsmöglichkeiten im gesamten Netzwerk anzubieten."
+        },
+        "map": {
+          "title": "Stakeholder-Karte",
+          "desc": "Sehen Sie validierte Schulen, Unternehmen und Organisationen auf einer interaktiven Karte. Ein Klick auf eine Markierung zeigt eine Vorschau und den Link zum vollständigen Profil."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Networking-Board",
+      "badge": "Brückenbereich · Networking",
+      "title": "Networking-Board",
+      "intro": "Ein gemeinsames Schwarzes Brett für das Netzwerk der Tech Bridge Academy. Veröffentlichen Sie Ankündigungen, suchen Sie Partner oder bieten Sie Schulen und Unternehmen der Community Kooperationsmöglichkeiten an."
+    },
+    "map": {
+      "meta": "Stakeholder-Karte",
+      "badge": "Stakeholder-Karte",
+      "title": "Wo wir sind",
+      "intro": "Entdecken Sie validierte Schulen, Unternehmen und Organisationen im Tech-Bridge-VET-Netzwerk. Ein Klick auf eine Markierung zeigt eine Kurzvorschau, das vollständige Profil bietet mehr Details.",
+      "empty": "Noch keine Stakeholder mit Standort."
+    },
+    "bestPractices": {
+      "meta": "Leitfäden zur guten Praxis",
+      "badge": "Brückenbereich · Leitfäden zur guten Praxis",
+      "intro": "Ausführliche, interaktive Rundgänge durch bewährte Kooperationsmodelle zwischen Schule und Wirtschaft aus ganz Europa. Lesen Sie die Geschichte, nehmen Sie die Lehren für Ihre Rolle mit, prüfen Sie Ihre Bereitschaft und entwerfen Sie Schritt für Schritt Ihre eigene Initiative.",
+      "explore": "Diese Praxis entdecken",
+      "back": "Zurück zu den Leitfäden zur guten Praxis",
+      "label": "Gute Praxis · {country}",
+      "detailMeta": "{name} – Gute Praxis"
+    },
+    "career": {
+      "meta": "Berufsorientierung",
+      "badge": "Brückenbereich · Berufsorientierung",
+      "title": "Berufsorientierung & Branchenimage",
+      "intro": "Videos, Interviews und Inhalte, die Lernenden und Familien helfen, die spannenden Karrieremöglichkeiten im Maschinenbau und in der Fertigung zu entdecken.",
+      "audStudents": "Lernende",
+      "audFamilies": "Familien",
+      "audCounsellors": "Berufsberater",
+      "empty": "Die Inhalte zur Berufsorientierung werden gerade zusammengestellt. Schauen Sie bald wieder vorbei.",
+      "playVideo": "Video abspielen"
+    },
+    "eduCollab": {
+      "meta": "Bildungskooperation",
+      "badge": "Brückenbereich · Bildungskooperation",
+      "title": "Materialien zur Bildungskooperation",
+      "intro": "Sofort einsetzbare Vorlagen, praktische Leitfäden, Toolkits und Fallstudien für herausforderungsbasiertes Lernen, Projektarbeit, Unternehmens-Workshops und arbeitsplatzbasierte Lernprogramme.",
+      "types": {
+        "All": "Alle",
+        "Template": "Vorlage",
+        "Guide": "Leitfaden",
+        "Toolkit": "Toolkit",
+        "Video": "Video",
+        "Webinar": "Webinar"
+      },
+      "interactive": "Interaktive Leitfäden",
+      "effort": "⏱ Geschätzter Aufwand: {effort}",
+      "empty": "Es werden gerade Materialien hinzugefügt. Schauen Sie bald wieder vorbei.",
+      "download": "Herunterladen",
+      "open": "Öffnen",
+      "back": "Zurück zur Bildungskooperation",
+      "detailMeta": "{name} – Bildungskooperation"
+    },
+    "coDesign": {
+      "meta": "Co-Design-Service",
+      "badge": "Brückenbereich · Co-Design-Service",
+      "title": "Curriculum-Co-Design-Service",
+      "intro": "Ein strukturierter Begleitservice, der Schulen und Unternehmen zusammenbringt, um gemeinsam Ausbildungsprogramme zu entwickeln, die den realen Anforderungen der Branche entsprechen.",
+      "whatTitle": "Was ist Curriculum-Co-Design?",
+      "what1": "Curriculum-Co-Design ist ein kooperativer Prozess, in dem Berufsschulen und Fertigungsunternehmen gemeinsam Ausbildungsprogramme, Module oder Kompetenzrahmen entwickeln. Anders als die klassische Curriculumentwicklung, die ausschließlich in den Schulen stattfindet, bringt Co-Design das Wissen der Unternehmen von Anfang an in den Unterricht.",
+      "what2": "Das Ergebnis ist ein Ausbildungsweg, der die realen Anforderungen der Arbeitswelt widerspiegelt, branchenrelevante Materialien und Kontexte nutzt und Absolventinnen und Absolventen hervorbringt, die wirklich berufsreif sind.",
+      "forSchools": "Für Schulen",
+      "forCompanies": "Für Unternehmen",
+      "schoolBenefits": {
+        "0": "Zugang zu echtem Branchenwissen und echter Ausstattung",
+        "1": "Höhere Beschäftigungsfähigkeit der Absolventen",
+        "2": "Stärkere Beziehungen zu Unternehmen für Praxisplätze im arbeitsplatzbasierten Lernen",
+        "3": "Von Branchenexperten validiertes Curriculum"
+      },
+      "companyBenefits": {
+        "0": "Die Fähigkeiten künftiger Mitarbeitender mitgestalten",
+        "1": "Einarbeitungszeit und -kosten senken",
+        "2": "Zugang zu Nachwuchstalenten für Projekte und Praktika",
+        "3": "CSR- und Ausbildungsverpflichtungen erfüllen"
+      },
+      "howTitle": "So funktioniert es",
+      "phases": {
+        "0": {
+          "title": "Interessenbekundung",
+          "desc": "Reichen Sie Ihre Co-Design-Anfrage über die Plattform ein. Beschreiben Sie klar das Bildungsangebot Ihrer Schule oder den Bedarf Ihres Unternehmens an technischen Kompetenzen, um den gemeinsamen Curriculum-Designprozess in Gang zu setzen."
+        },
+        "1": {
+          "title": "Maßgeschneidertes Skill-Matching",
+          "desc": "Unser engagiertes Team fungiert als Premium-Kuratierungsservice. Wir prüfen Ihre Anfrage aktiv und passen den Matching-Prozess an, um Maschinenbau-KMU und Berufsschulen mit größtmöglicher Präzision zusammenzubringen."
+        },
+        "2": {
+          "title": "Begleitete Vorstellung der Partner",
+          "desc": "Als solide Grundlage für das Co-Design erhalten beide Seiten einen kuratierten Einführungsbericht. Unser Konsortium begleitet Ihr erstes Sondierungsgespräch direkt und führt Sie sicher in die aktive Zusammenarbeit."
+        },
+        "3": {
+          "title": "Co-Design-Workshop",
+          "desc": "Die Partner nehmen an begleiteten Workshops teil, um bestehende Curricula zu erfassen, Lücken zu identifizieren und gemeinsam Ausbildungsziele zu entwickeln."
+        },
+        "4": {
+          "title": "Programmentwicklung",
+          "desc": "Eine gemeinsame Arbeitsgruppe entwickelt die Curriculumeinheit, einschließlich Leistungsbewertungen, Lernergebnissen und Anleitung für die betrieblichen Ausbilder."
+        },
+        "5": {
+          "title": "Pilotierung & Validierung",
+          "desc": "Das gemeinsam gestaltete Programm wird mit einer Lernendengruppe pilotiert und von Vertretern der Schule und des Unternehmens gemeinsam evaluiert."
+        }
+      },
+      "form": {
+        "title": "Co-Design-Unterstützung anfragen",
+        "intro": "Senden Sie eine Anfrage, und unser Konsortiumsteam meldet sich bei Ihnen, um die nächsten Schritte zu besprechen.",
+        "signInTitle": "Melden Sie sich an, um eine Anfrage zu senden",
+        "signInText": "Für eine Co-Design-Anfrage benötigen Sie ein registriertes Organisationsprofil.",
+        "signIn": "Anmelden",
+        "register": "Kostenlos registrieren",
+        "doneTitle": "Anfrage gesendet!",
+        "doneText": "Vielen Dank für Ihr Interesse. Unser Konsortiumsteam prüft Ihre Anfrage und meldet sich innerhalb von 5 Werktagen bei Ihnen, um die nächsten Schritte zu besprechen.",
+        "back": "Zurück zum Dashboard",
+        "titleLabel": "Titel der Anfrage *",
+        "titlePh": "z. B. Co-Design eines CNC-Programmiermoduls für Lernende im 3. Jahr",
+        "descLabel": "Beschreibung Ihres Bedarfs / Vorschlags *",
+        "descPh": "Beschreiben Sie, welche Ausbildungslücke oder welchen Curriculumbereich Sie durch Co-Design angehen möchten, welche Ergebnisse Sie erwarten und welche Art von Partner Sie suchen.",
+        "notesLabel": "Hinweise zum idealen Partner (optional)",
+        "notesPh": "z. B. Branche, Region, Unternehmensgröße, Schultyp, erforderliche Fachkenntnisse",
+        "submitting": "Wird gesendet…",
+        "submit": "Co-Design-Anfrage senden"
+      },
+      "toast": {
+        "signIn": "Bitte melden Sie sich an, um eine Co-Design-Anfrage zu senden",
+        "success": "Co-Design-Anfrage erfolgreich gesendet!",
+        "failed": "Senden fehlgeschlagen",
+        "network": "Netzwerkfehler – bitte erneut versuchen"
+      }
+    },
+    "repo": {
+      "meta": "Repositorium guter Praxis",
+      "badge": "Brückenbereich · Repositorium",
+      "title": "Repositorium der Skill-Match-Initiativen",
+      "intro": "Eine kuratierte Sammlung bewährter Kooperationsmodelle zwischen Schule und Wirtschaft, Co-Design-Initiativen und guter Praxis aus ganz Europa im Bereich Maschinenbau.",
+      "statCases": "Veröffentlichte Fälle",
+      "statViews": "Aufrufe gesamt",
+      "statDownloads": "Downloads",
+      "shareTitle": "Teilen Sie Ihre gute Praxis",
+      "shareText": "Haben Sie eine erfolgreiche Kooperation zwischen Schule und Wirtschaft umgesetzt? Reichen Sie sie im Repositorium ein, um sie mit dem Netzwerk zu teilen.",
+      "shareButton": "Fall einreichen →",
+      "guidesTitle": "Suchen Sie etwas Ausführlicheres?",
+      "guidesText": "Entdecken Sie unsere interaktiven Leitfäden zur guten Praxis – Schritt-für-Schritt-Rundgänge mit Lehren für Ihre Rolle und einem Werkzeug zum Entwerfen Ihrer eigenen Initiative.",
+      "guidesButton": "Leitfäden zur guten Praxis ansehen →",
+      "back": "Zurück zum Repositorium",
+      "views": "{count} Aufrufe",
+      "downloads": "{count} Downloads",
+      "results": "Ergebnisse & Wirkung",
+      "contact": "Kontakt & Weblinks",
+      "annexes": "Anhänge",
+      "download": "Herunterladen",
+      "types": {
+        "WORK_BASED_LEARNING": "Arbeitsplatzbasiertes Lernen",
+        "CURRICULUM_INNOVATION": "Curriculum-Innovation",
+        "PARTNERSHIP": "Partnerschaft",
+        "MOBILITY": "Mobilität",
+        "INTERNATIONAL_TRAINING_ACTIVITIES": "Internationale Ausbildungsaktivitäten",
+        "OTHER": "Sonstiges"
+      }
+    },
+    "repoUi": {
+      "submit": {
+        "title": "Gute Praxis einreichen",
+        "intro": "Teilen Sie eine Initiative, ein Partnerschaftsmodell oder eine Innovation, um zum Repositorium beizutragen. Einreichungen werden vor der Veröffentlichung vom Plattformteam geprüft.",
+        "fTitle": "Titel",
+        "fTitlePh": "z. B. Duales Ausbildungsprogramm mit lokalen KMU",
+        "fType": "Art der Initiative",
+        "fDesc": "Beschreibung",
+        "fDescPh": "Beschreiben Sie die Initiative, ihren Kontext, ihre Ziele und ihren Ansatz...",
+        "fCountry": "Land",
+        "fCountryPh": "z. B. Italien",
+        "fRegion": "Region",
+        "selectRegion": "Region auswählen",
+        "fActors": "Beteiligte Akteure",
+        "fActorsPh": "z. B. 3 Berufsschulen, 5 Fertigungs-KMU, Regionalbehörde",
+        "fResults": "Ergebnisse & Wirkung",
+        "fResultsPh": "Welche Ergebnisse oder Wirkung hat diese Initiative erzielt?",
+        "fSector": "Branche",
+        "selectSector": "Branche auswählen",
+        "fTags": "Tags",
+        "fTagsPh": "Durch Kommas getrennt, z. B. WBL, duales System, Ausbildung",
+        "fEmail": "Kontakt-E-Mail",
+        "fLinks": "Weblinks",
+        "fLinksPh": "Durch Kommas getrennt – Website der Einrichtung, LinkedIn-Profil oder andere Social-Media-/Berufslinks",
+        "fAnnexes": "Anhänge",
+        "annexHelp": "Link zu herunterladbaren Materialien wie Unternehmensbroschüren, Schulpräsentationen oder anderen Begleitdokumenten.",
+        "annexNamePh": "Dokumentname, z. B. Programmbroschüre",
+        "removeAnnex": "Anhang entfernen",
+        "addAnnex": "Weiteren Anhang hinzufügen",
+        "submitting": "Wird gesendet…",
+        "submit": "Zur Prüfung einreichen",
+        "note": "Ihre Einreichung wird vom Plattformteam geprüft, bevor sie im Repositorium erscheint.",
+        "success": "Initiative zur Prüfung eingereicht!",
+        "failed": "Senden fehlgeschlagen"
+      },
+      "filter": {
+        "search": "Gute Praxis nach Titel, Beschreibung, Akteuren suchen…",
+        "allSectors": "Alle Branchen",
+        "allRegions": "Alle Regionen",
+        "clear": "Zurücksetzen",
+        "found": "{count, plural, one {# Praxis gefunden} other {# Praktiken gefunden}}",
+        "tags": "Tags"
+      },
+      "browser": {
+        "loadFailed": "Repositorium konnte nicht geladen werden",
+        "emptyTitle": "Keine Initiativen gefunden",
+        "emptyText": "Passen Sie Ihre Suche oder die Filter für Branche, Region oder Tag an.",
+        "prev": "← Zurück",
+        "next": "Weiter →",
+        "page": "Seite {page} von {total}"
+      },
+      "card": {
+        "video": "Video",
+        "actors": "Zentrale Akteure:"
+      }
+    },
+    "net": {
+      "typeAnnouncement": "Ankündigung",
+      "typeRequest": "Gesuch",
+      "typeOffer": "Angebot",
+      "filterAll": "Alle Beiträge",
+      "filterAnnouncements": "Ankündigungen",
+      "filterRequests": "Gesuche",
+      "filterOffers": "Angebote",
+      "loadFailed": "Das Board konnte nicht geladen werden",
+      "postFailed": "Veröffentlichung fehlgeschlagen",
+      "posted": "Auf dem Networking-Board veröffentlicht!",
+      "deleteFailed": "Beitrag konnte nicht gelöscht werden",
+      "removed": "Beitrag entfernt",
+      "signInPrompt": "Melden Sie sich an, um eine Ankündigung, ein Gesuch oder ein Partnerschaftsangebot zu veröffentlichen.",
+      "signIn": "Anmelden",
+      "register": "Kostenlos registrieren",
+      "newPost": "Auf dem Networking-Board veröffentlichen",
+      "fTitle": "Titel",
+      "fTitlePh": "z. B. Wir suchen einen Partner für CNC-Bearbeitung in der Lombardei",
+      "fMessage": "Nachricht",
+      "fMessagePh": "Teilen Sie die Details Ihrer Ankündigung, Ihres Gesuchs oder Angebots...",
+      "posting": "Wird veröffentlicht…",
+      "post": "Veröffentlichen",
+      "cancel": "Abbrechen",
+      "count": "{count, plural, one {# Beitrag} other {# Beiträge}}",
+      "emptyTitle": "Noch keine Beiträge",
+      "emptyText": "Teilen Sie als Erste oder Erster eine Ankündigung, ein Gesuch oder ein Angebot.",
+      "member": "Mitglied",
+      "remove": "Entfernen",
+      "prev": "← Zurück",
+      "next": "Weiter →",
+      "page": "Seite {page} von {total}"
+    },
+    "pd": {
+      "meta": "Organisationsprofil",
+      "back": "Zurück zum Verzeichnis",
+      "memberSince": "Mitglied seit {date}",
+      "edit": "Profil bearbeiten",
+      "whoWeAre": "Wer wir sind",
+      "mission": "Unsere Mission",
+      "synergy": "Synergie Schule–Unternehmen",
+      "offer": "Was wir anbieten",
+      "need": "Was wir benötigen",
+      "lockedTitle": "Vollständiges Profil – nur für Mitglieder",
+      "lockedText": "Melden Sie sich an oder registrieren Sie sich, um das vollständige Angebot, den Bedarf und die Kontaktdaten dieser Organisation zu sehen.",
+      "signIn": "Anmelden",
+      "register": "Kostenlos registrieren",
+      "documents": "Dokumente & Materialien",
+      "sectors": "Branchen",
+      "regions": "Regionen",
+      "keywords": "Schlagwörter",
+      "contact": "Kontaktinformationen",
+      "noContact": "Keine Kontaktinformationen angegeben.",
+      "ctaTitle": "Interesse an einer Zusammenarbeit?",
+      "ctaText": "Unser Matching-System prüft, ob Ihr Profil zu Bedarf und Möglichkeiten dieser Organisation passt.",
+      "ctaButton": "Co-Design anfragen →"
+    }
   }
 }

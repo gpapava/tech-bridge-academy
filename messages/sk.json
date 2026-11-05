@@ -488,5 +488,322 @@
     "toastUpdated": "Profil bol aktualizovaný. Čaká na opätovné overenie.",
     "toastFailed": "Uloženie zlyhalo",
     "toastNetwork": "Chyba siete — skúste to znova"
+  },
+  "bridge": {
+    "index": {
+      "meta": "Most",
+      "badge": "Oblasť Most",
+      "title": "Most",
+      "intro": "Operačné jadro Tech Bridge Academy – priestor, kde sa školy a firmy nachádzajú, zdieľajú poznatky a budujú dlhodobú spoluprácu.",
+      "public": "Verejné",
+      "members": "Členovia",
+      "explore": "Preskúmať",
+      "areas": {
+        "directory": {
+          "title": "Adresár organizácií",
+          "desc": "Vyhľadávajte a prezerajte profily odborných škôl, technických škôl a výrobných firiem. Filtrujte podľa odvetvia, regiónu, typu a ďalších kritérií."
+        },
+        "repository": {
+          "title": "Úložisko praxe",
+          "desc": "Kurátorská knižnica úspešných modelov spolupráce škôl a firiem, iniciatív spoločného navrhovania a osvedčených postupov z celej Európy."
+        },
+        "bestPractices": {
+          "title": "Sprievodcovia osvedčenými postupmi",
+          "desc": "Podrobné interaktívne prehliadky osvedčených modelov spolupráce – prečítajte si príbeh, osvojte si poznatky pre svoju rolu, overte svoju pripravenosť a navrhnite vlastnú iniciatívu."
+        },
+        "career": {
+          "title": "Kariérne poradenstvo",
+          "desc": "Videá, rozhovory a obsah pre študentov a rodiny, ktorí objavujú kariérne príležitosti v strojárstve a výrobe."
+        },
+        "coDesign": {
+          "title": "Služba spoločného navrhovania",
+          "desc": "Moderovaná služba, v ktorej školy a firmy spoločne vytvárajú vzdelávacie programy, moduly a rámce kompetencií."
+        },
+        "eduCollab": {
+          "title": "Vzdelávacia spolupráca",
+          "desc": "Šablóny, súpravy nástrojov a zdroje pre učenie založené na výzvach, projektovú prácu, firemné workshopy a projekty učenia sa prácou."
+        },
+        "networking": {
+          "title": "Networking",
+          "desc": "Spoločná nástenka na zverejňovanie oznamov, hľadanie partnerov alebo ponúkanie príležitostí na spoluprácu v celej sieti."
+        },
+        "map": {
+          "title": "Mapa partnerov",
+          "desc": "Pozrite si overené školy, firmy a organizácie na interaktívnej mape. Kliknutím na značku zobrazíte rýchly náhľad a odkaz na celý profil."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Networkingová nástenka",
+      "badge": "Oblasť Most · Networking",
+      "title": "Networkingová nástenka",
+      "intro": "Spoločná nástenka pre sieť Tech Bridge Academy. Zverejňujte oznamy, hľadajte partnerov alebo ponúkajte príležitosti na spoluprácu školám a firmám v komunite."
+    },
+    "map": {
+      "meta": "Mapa partnerov",
+      "badge": "Mapa partnerov",
+      "title": "Kde sme",
+      "intro": "Preskúmajte overené školy, firmy a organizácie v sieti Tech Bridge VET. Kliknutím na značku zobrazíte rýchly náhľad alebo otvorte celý profil pre viac podrobností.",
+      "empty": "Zatiaľ žiadni partneri s polohou."
+    },
+    "bestPractices": {
+      "meta": "Sprievodcovia osvedčenými postupmi",
+      "badge": "Oblasť Most · Sprievodcovia osvedčenými postupmi",
+      "intro": "Podrobné interaktívne prehliadky osvedčených modelov spolupráce škôl a firiem z celej Európy. Prečítajte si príbeh, osvojte si poznatky pre svoju rolu, overte svoju pripravenosť a krok za krokom navrhnite vlastnú iniciatívu.",
+      "explore": "Preskúmať tento postup",
+      "back": "Späť na sprievodcov osvedčenými postupmi",
+      "label": "Osvedčený postup · {country}",
+      "detailMeta": "{name} – Osvedčený postup"
+    },
+    "career": {
+      "meta": "Kariérne poradenstvo",
+      "badge": "Oblasť Most · Kariérne poradenstvo",
+      "title": "Kariérne poradenstvo a propagácia odvetvia",
+      "intro": "Videá, rozhovory a obsah, ktoré pomáhajú študentom a rodinám objaviť vzrušujúce kariérne príležitosti v strojárstve a výrobe.",
+      "audStudents": "Študenti",
+      "audFamilies": "Rodiny",
+      "audCounsellors": "Kariérni poradcovia",
+      "empty": "Obsah kariérneho poradenstva sa pripravuje. Skúste to čoskoro znova.",
+      "playVideo": "Prehrať video"
+    },
+    "eduCollab": {
+      "meta": "Vzdelávacia spolupráca",
+      "badge": "Oblasť Most · Vzdelávacia spolupráca",
+      "title": "Zdroje vzdelávacej spolupráce",
+      "intro": "Hotové šablóny, praktické príručky, súpravy nástrojov a prípadové štúdie pre učenie založené na výzvach, projektovú prácu, firemné workshopy a programy učenia sa prácou.",
+      "types": {
+        "All": "Všetko",
+        "Template": "Šablóna",
+        "Guide": "Príručka",
+        "Toolkit": "Súprava nástrojov",
+        "Video": "Video",
+        "Webinar": "Webinár"
+      },
+      "interactive": "Interaktívni sprievodcovia",
+      "effort": "⏱ Odhadovaná náročnosť: {effort}",
+      "empty": "Zdroje sa pridávajú. Skúste to čoskoro znova.",
+      "download": "Stiahnuť",
+      "open": "Otvoriť",
+      "back": "Späť na Vzdelávaciu spoluprácu",
+      "detailMeta": "{name} – Vzdelávacia spolupráca"
+    },
+    "coDesign": {
+      "meta": "Služba spoločného navrhovania",
+      "badge": "Oblasť Most · Služba spoločného navrhovania",
+      "title": "Služba spoločného navrhovania učebných osnov",
+      "intro": "Štruktúrovaná moderovaná služba, ktorá spája školy a firmy pri spoločnom vytváraní vzdelávacích programov zodpovedajúcich skutočným potrebám odvetvia.",
+      "whatTitle": "Čo je spoločné navrhovanie učebných osnov?",
+      "what1": "Spoločné navrhovanie učebných osnov je spolupracujúci proces, v ktorom odborné školy a výrobné firmy spoločne vytvárajú vzdelávacie programy, moduly alebo rámce kompetencií. Na rozdiel od tradičného vývoja učebných osnov, ktorý prebieha výlučne v školách, prináša spoločné navrhovanie znalosti firiem do triedy od samého začiatku.",
+      "what2": "Výsledkom je vzdelávacia dráha, ktorá odráža skutočné požiadavky pracoviska, využíva materiály a kontexty relevantné pre odvetvie a pripravuje absolventov, ktorí sú naozaj pripravení na prácu.",
+      "forSchools": "Pre školy",
+      "forCompanies": "Pre firmy",
+      "schoolBenefits": {
+        "0": "Prístup k reálnym znalostiam a vybaveniu z praxe",
+        "1": "Vyššia zamestnateľnosť absolventov",
+        "2": "Silnejšie vzťahy s firmami pre umiestnenia v rámci učenia sa prácou",
+        "3": "Učebné osnovy overené odborníkmi z odvetvia"
+      },
+      "companyBenefits": {
+        "0": "Formovať zručnosti budúcich zamestnancov",
+        "1": "Skrátiť čas a znížiť náklady na zaškolenie",
+        "2": "Prístup k talentom študentov pre projekty a stáže",
+        "3": "Splniť záväzky v oblasti spoločenskej zodpovednosti a učňovského vzdelávania"
+      },
+      "howTitle": "Ako to funguje",
+      "phases": {
+        "0": {
+          "title": "Prejav záujmu",
+          "desc": "Odošlite svoju žiadosť o spoločné navrhovanie cez platformu. Jasne opíšte vzdelávaciu ponuku svojej školy alebo potreby technických zručností vašej firmy, čím sa rozbehne proces spoločného navrhovania učebných osnov."
+        },
+        "1": {
+          "title": "Prispôsobené párovanie zručností",
+          "desc": "Náš odborný tím funguje ako prémiová kurátorská služba. Aktívne posudzujeme vašu žiadosť a prispôsobujeme proces párovania tak, aby sme s maximálnou presnosťou spojili strojárske MSP a odborné školy."
+        },
+        "2": {
+          "title": "Moderované zoznámenie partnerov",
+          "desc": "Aby sa vytvoril pevný základ pre spoločné navrhovanie, obe strany dostanú vypracovanú úvodnú správu. Naše konzorcium priamo moderuje vaše prvé zoznamovacie stretnutie a plynulo vás privedie k aktívnej spolupráci."
+        },
+        "3": {
+          "title": "Workshop spoločného navrhovania",
+          "desc": "Partneri sa zúčastňujú moderovaných workshopov, na ktorých zmapujú súčasné učebné osnovy, identifikujú medzery a spoločne vytvoria vzdelávacie ciele."
+        },
+        "4": {
+          "title": "Vývoj programu",
+          "desc": "Spoločná pracovná skupina vypracuje vzdelávaciu jednotku vrátane hodnotenia, výstupov učenia a pokynov pre firemného tútora."
+        },
+        "5": {
+          "title": "Pilotné overenie a validácia",
+          "desc": "Spoločne navrhnutý program sa pilotne overí na skupine študentov a spoločne ho vyhodnotia zástupcovia školy a firmy."
+        }
+      },
+      "form": {
+        "title": "Požiadať o podporu pri spoločnom navrhovaní",
+        "intro": "Odošlite žiadosť a tím nášho konzorcia vás bude kontaktovať, aby ste prediskutovali ďalšie kroky.",
+        "signInTitle": "Prihláste sa a odošlite žiadosť",
+        "signInText": "Na vyžiadanie podpory pri spoločnom navrhovaní potrebujete zaregistrovaný profil organizácie.",
+        "signIn": "Prihlásiť sa",
+        "register": "Registrovať zdarma",
+        "doneTitle": "Žiadosť bola odoslaná!",
+        "doneText": "Ďakujeme za váš záujem. Tím nášho konzorcia posúdi vašu žiadosť a do 5 pracovných dní vás bude kontaktovať, aby ste prediskutovali ďalšie kroky.",
+        "back": "Späť na nástenku",
+        "titleLabel": "Názov žiadosti *",
+        "titlePh": "napr. Spoločné navrhnutie modulu programovania CNC pre študentov 3. ročníka",
+        "descLabel": "Opis vašich potrieb / návrhu *",
+        "descPh": "Opíšte, akú vzdelávaciu medzeru alebo oblasť učebných osnov chcete riešiť spoločným navrhovaním, aké výsledky očakávate a akého partnera hľadáte.",
+        "notesLabel": "Poznámky k ideálnemu partnerovi (nepovinné)",
+        "notesPh": "napr. odvetvie, región, veľkosť firmy, typ školy, požadovaná odbornosť",
+        "submitting": "Odosielanie…",
+        "submit": "Odoslať žiadosť o spoločné navrhovanie"
+      },
+      "toast": {
+        "signIn": "Na odoslanie žiadosti o spoločné navrhovanie sa prihláste",
+        "success": "Žiadosť o spoločné navrhovanie bola úspešne odoslaná!",
+        "failed": "Odoslanie zlyhalo",
+        "network": "Chyba siete – skúste to znova"
+      }
+    },
+    "repo": {
+      "meta": "Úložisko osvedčených postupov",
+      "badge": "Oblasť Most · Úložisko",
+      "title": "Úložisko iniciatív párovania zručností",
+      "intro": "Kurátorská zbierka osvedčených modelov spolupráce škôl a firiem, iniciatív spoločného navrhovania a osvedčených postupov z celej Európy v odbore strojárstva.",
+      "statCases": "Zverejnené prípady",
+      "statViews": "Celkový počet zobrazení",
+      "statDownloads": "Stiahnutia",
+      "shareTitle": "Zdieľajte svoj osvedčený postup",
+      "shareText": "Zrealizovali ste úspešnú spoluprácu školy a firmy? Pošlite ju do úložiska a zdieľajte ju so sieťou.",
+      "shareButton": "Odoslať prípad →",
+      "guidesTitle": "Hľadáte niečo podrobnejšie?",
+      "guidesText": "Preskúmajte našich interaktívnych sprievodcov osvedčenými postupmi – prehliadky krok za krokom s poznatkami pre vašu rolu a nástrojom na navrhnutie vlastnej iniciatívy.",
+      "guidesButton": "Zobraziť sprievodcov osvedčenými postupmi →",
+      "back": "Späť do úložiska",
+      "views": "{count} zobrazení",
+      "downloads": "{count} stiahnutí",
+      "results": "Výsledky a prínosy",
+      "contact": "Kontakt a webové odkazy",
+      "annexes": "Prílohy",
+      "download": "Stiahnuť",
+      "types": {
+        "WORK_BASED_LEARNING": "Učenie sa prácou",
+        "CURRICULUM_INNOVATION": "Inovácia učebných osnov",
+        "PARTNERSHIP": "Partnerstvo",
+        "MOBILITY": "Mobilita",
+        "INTERNATIONAL_TRAINING_ACTIVITIES": "Medzinárodné vzdelávacie aktivity",
+        "OTHER": "Iné"
+      }
+    },
+    "repoUi": {
+      "submit": {
+        "title": "Odoslať osvedčený postup",
+        "intro": "Zdieľajte iniciatívu, model partnerstva alebo inováciu a prispejte do úložiska. Príspevky pred zverejnením posudzuje tím platformy.",
+        "fTitle": "Názov",
+        "fTitlePh": "napr. Program duálneho učňovského vzdelávania s miestnymi MSP",
+        "fType": "Typ iniciatívy",
+        "fDesc": "Popis",
+        "fDescPh": "Opíšte iniciatívu, jej kontext, ciele a prístup...",
+        "fCountry": "Krajina",
+        "fCountryPh": "napr. Taliansko",
+        "fRegion": "Región",
+        "selectRegion": "Vyberte región",
+        "fActors": "Zapojené subjekty",
+        "fActorsPh": "napr. 3 odborné školy, 5 výrobných MSP, regionálny úrad",
+        "fResults": "Výsledky a prínosy",
+        "fResultsPh": "Aké výsledky alebo dopad táto iniciatíva dosiahla?",
+        "fSector": "Odvetvie",
+        "selectSector": "Vyberte odvetvie",
+        "fTags": "Štítky",
+        "fTagsPh": "Oddelené čiarkou, napr. WBL, duálny systém, učňovstvo",
+        "fEmail": "Kontaktný e-mail",
+        "fLinks": "Webové odkazy",
+        "fLinksPh": "Oddelené čiarkou – webová stránka inštitúcie, profil na LinkedIn alebo iné sociálne/profesijné odkazy",
+        "fAnnexes": "Prílohy",
+        "annexHelp": "Odkaz na materiály na stiahnutie, napríklad firemné brožúry, prezentácie škôl alebo iné podporné dokumenty.",
+        "annexNamePh": "Názov dokumentu, napr. Brožúra programu",
+        "removeAnnex": "Odstrániť prílohu",
+        "addAnnex": "Pridať ďalšiu prílohu",
+        "submitting": "Odosielanie…",
+        "submit": "Odoslať na posúdenie",
+        "note": "Váš príspevok posúdi tím platformy skôr, než sa objaví v úložisku.",
+        "success": "Iniciatíva bola odoslaná na posúdenie!",
+        "failed": "Odoslanie zlyhalo"
+      },
+      "filter": {
+        "search": "Hľadať osvedčené postupy podľa názvu, popisu, subjektov…",
+        "allSectors": "Všetky odvetvia",
+        "allRegions": "Všetky regióny",
+        "clear": "Vymazať",
+        "found": "{count, plural, one {Nájdený # postup} few {Nájdené # postupy} many {Nájdených # postupov} other {Nájdených # postupov}}",
+        "tags": "Štítky"
+      },
+      "browser": {
+        "loadFailed": "Úložisko sa nepodarilo načítať",
+        "emptyTitle": "Nenašli sa žiadne iniciatívy",
+        "emptyText": "Skúste upraviť vyhľadávanie alebo filtre odvetvia, regiónu či štítku.",
+        "prev": "← Predchádzajúca",
+        "next": "Ďalšia →",
+        "page": "Strana {page} z {total}"
+      },
+      "card": {
+        "video": "Video",
+        "actors": "Kľúčové subjekty:"
+      }
+    },
+    "net": {
+      "typeAnnouncement": "Oznam",
+      "typeRequest": "Požiadavka",
+      "typeOffer": "Ponuka",
+      "filterAll": "Všetky príspevky",
+      "filterAnnouncements": "Oznamy",
+      "filterRequests": "Požiadavky",
+      "filterOffers": "Ponuky",
+      "loadFailed": "Nástenku sa nepodarilo načítať",
+      "postFailed": "Zverejnenie zlyhalo",
+      "posted": "Zverejnené na nástenke!",
+      "deleteFailed": "Príspevok sa nepodarilo odstrániť",
+      "removed": "Príspevok bol odstránený",
+      "signInPrompt": "Prihláste sa a zverejnite oznam, požiadavku alebo ponuku partnerstva.",
+      "signIn": "Prihlásiť sa",
+      "register": "Registrovať zdarma",
+      "newPost": "Pridať príspevok na nástenku",
+      "fTitle": "Názov",
+      "fTitlePh": "napr. Hľadáme partnera pre CNC obrábanie v Lombardsku",
+      "fMessage": "Správa",
+      "fMessagePh": "Uveďte podrobnosti svojho oznamu, požiadavky alebo ponuky...",
+      "posting": "Zverejňovanie…",
+      "post": "Zverejniť",
+      "cancel": "Zrušiť",
+      "count": "{count, plural, one {# príspevok} few {# príspevky} many {# príspevkov} other {# príspevkov}}",
+      "emptyTitle": "Zatiaľ žiadne príspevky",
+      "emptyText": "Buďte prvý, kto zdieľa oznam, požiadavku alebo ponuku.",
+      "member": "Člen",
+      "remove": "Odstrániť",
+      "prev": "← Predchádzajúca",
+      "next": "Ďalšia →",
+      "page": "Strana {page} z {total}"
+    },
+    "pd": {
+      "meta": "Profil organizácie",
+      "back": "Späť do adresára",
+      "memberSince": "Členom od {date}",
+      "edit": "Upraviť profil",
+      "whoWeAre": "Kto sme",
+      "mission": "Naše poslanie",
+      "synergy": "Synergia škola–podnik",
+      "offer": "Čo ponúkame",
+      "need": "Čo potrebujeme",
+      "lockedTitle": "Úplný profil – iba pre členov",
+      "lockedText": "Prihláste sa alebo sa zaregistrujte a zobrazte si úplnú ponuku, potreby a kontaktné údaje tejto organizácie.",
+      "signIn": "Prihlásiť sa",
+      "register": "Registrovať zdarma",
+      "documents": "Dokumenty a materiály",
+      "sectors": "Odvetvia",
+      "regions": "Regióny",
+      "keywords": "Kľúčové slová",
+      "contact": "Kontaktné údaje",
+      "noContact": "Nie sú uvedené žiadne kontaktné údaje.",
+      "ctaTitle": "Máte záujem o spoluprácu?",
+      "ctaText": "Náš párovací systém zistí, či váš profil zodpovedá potrebám a príležitostiam tejto organizácie.",
+      "ctaButton": "Požiadať o spoločné navrhovanie →"
+    }
   }
 }

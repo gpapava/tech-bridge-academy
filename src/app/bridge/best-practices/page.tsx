@@ -5,9 +5,17 @@ import { Badge } from "@/components/ui/Badge";
 import { Sparkles, Globe, ArrowRight } from "lucide-react";
 import { bestPractices } from "@/data/best-practices";
 
-export const metadata = { title: "Best Practice Guides" };
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("bridge.bestPractices");
+  return { title: t("meta") };
+}
+import { useTranslations } from "next-intl";
 
 export default function BestPracticesPage() {
+  const t = useTranslations("bridge.bestPractices");
   return (
     <>
       <Navbar />
@@ -17,13 +25,11 @@ export default function BestPracticesPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-brand-200 mb-6">
                 <Sparkles className="h-4 w-4" />
-                Bridge Area · Best Practice Guides
+                {t("badge")}
               </div>
-              <h1 className="text-3xl sm:text-4xl font-bold text-white mb-4">Best Practice Guides</h1>
+              <h1 className="text-3xl sm:text-4xl font-bold text-white mb-4">{t("meta")}</h1>
               <p className="text-brand-200 text-lg leading-relaxed">
-                In-depth, interactive walkthroughs of proven school–enterprise collaboration models from
-                across Europe. Read the story, take the lessons that apply to your role, check your
-                readiness, and design your own initiative step by step.
+                {t("intro")}
               </p>
             </div>
           </div>
@@ -49,7 +55,7 @@ export default function BestPracticesPage() {
                 </h3>
                 <p className="text-sm text-slate-500 leading-relaxed line-clamp-2 mb-4">{bp.subtitle}</p>
                 <span className="inline-flex items-center gap-1 text-sm font-medium text-brand-700">
-                  Explore this practice
+                  {t("explore")}
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 transition-transform" />
                 </span>
               </Link>

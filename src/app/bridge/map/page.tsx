@@ -2,10 +2,17 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MapLoader } from "@/components/map/MapLoader";
 import { MapPin } from "lucide-react";
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
-export const metadata = { title: "Stakeholder Map" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("bridge.map");
+  return { title: t("meta") };
+}
+import { useTranslations } from "next-intl";
 
 export default function StakeholderMapPage() {
+  const t = useTranslations("bridge.map");
   return (
     <>
       <Navbar />
@@ -15,11 +22,11 @@ export default function StakeholderMapPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-target-general mb-6">
                 <MapPin className="h-4 w-4" />
-                Stakeholder Map
+                {t("badge")}
               </div>
-              <h1 className="text-4xl font-bold text-white mb-4">Where We Are</h1>
+              <h1 className="text-4xl font-bold text-white mb-4">{t("title")}</h1>
               <p className="text-target-general text-xl leading-relaxed">
-                Explore validated schools, companies, and organisations across the Tech Bridge VET network. Click a pin for a quick preview, or open the full profile for more detail.
+                {t("intro")}
               </p>
             </div>
           </div>

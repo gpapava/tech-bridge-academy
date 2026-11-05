@@ -8,6 +8,7 @@ import { Megaphone, HandHeart, Gift, Send, Trash2, Pin } from "lucide-react";
 import { Badge, OrgTypeBadge, type BadgeVariant } from "@/components/ui/Badge";
 import { InlineLoader } from "@/components/ui/LoadingSpinner";
 import { formatRelative, cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 type PostType = "ANNOUNCEMENT" | "REQUEST" | "OFFER";
 
@@ -24,21 +25,22 @@ interface NetworkingPost {
   };
 }
 
-const TYPE_META: Record<PostType, { label: string; icon: typeof Megaphone; variant: BadgeVariant }> = {
-  ANNOUNCEMENT: { label: "Announcement", icon: Megaphone, variant: "blue" },
-  REQUEST: { label: "Request", icon: HandHeart, variant: "amber" },
-  OFFER: { label: "Offer", icon: Gift, variant: "green" },
+const TYPE_META: Record<PostType, { labelKey: string; icon: typeof Megaphone; variant: BadgeVariant }> = {
+  ANNOUNCEMENT: { labelKey: "typeAnnouncement", icon: Megaphone, variant: "blue" },
+  REQUEST: { labelKey: "typeRequest", icon: HandHeart, variant: "amber" },
+  OFFER: { labelKey: "typeOffer", icon: Gift, variant: "green" },
 };
 
-const FILTERS: { label: string; value: PostType | "" }[] = [
-  { label: "All Posts", value: "" },
-  { label: "Announcements", value: "ANNOUNCEMENT" },
-  { label: "Requests", value: "REQUEST" },
-  { label: "Offers", value: "OFFER" },
+const FILTERS: { labelKey: string; value: PostType | "" }[] = [
+  { labelKey: "filterAll", value: "" },
+  { labelKey: "filterAnnouncements", value: "ANNOUNCEMENT" },
+  { labelKey: "filterRequests", value: "REQUEST" },
+  { labelKey: "filterOffers", value: "OFFER" },
 ];
 
 export function NetworkingBoard() {
   const { data: session } = useSession();
+  const t = useTranslations("bridge.net");
   const [posts, setPosts] = useState<NetworkingPost[]>([]);
   const [total, setTotal] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
@@ -60,11 +62,11 @@ export function NetworkingBoard() {
       setTotal(data.total ?? 0);
       setTotalPages(data.totalPages ?? 1);
     } catch {
-      toast.error("Failed to load the networking board");
+      toast.error(t("loadFailed"));
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [t]);
 
   useEffect(() => {
     fetchPosts(typeFilter, page);
@@ -80,8 +82,8 @@ export function NetworkingBoard() {
         body: JSON.stringify(form),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error ?? "Failed to post");
-      toast.success("Posted to the networking board!");
+      if (!res.ok) throw new Error(data.error ?? t("postFailed"));
+      toast.success(t("posted"));
       setForm({ type: "ANNOUNCEMENT", title: "", message: "" });
       setShowForm(false);
       setPage(1);
@@ -96,11 +98,11 @@ export function NetworkingBoard() {
   async function handleDelete(id: string) {
     try {
       const res = await fetch(`/api/networking/${id}`, { method: "DELETE" });
-      if (!res.ok) throw new Error("Failed to delete post");
+      if (!res.ok) throw new Error(t("deleteFailed"));
       setPosts((p) => p.filter((post) => post.id !== id));
-      toast.success("Post removed");
+      toast.success(t("removed"));
     } catch {
-      toast.error("Failed to delete post");
+      toast.error(t("deleteFailed"));
     }
   }
 
@@ -110,66 +112,66 @@ export function NetworkingBoard() {
       <div className="card p-5 mb-8">
         {!session ? (
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p className="text-sm text-slate-500">Sign in to post an announcement, request, or partnership offer.</p>
+            <p className="text-sm text-slate-500">{t("signInPrompt")}</p>
             <div className="flex gap-3 flex-shrink-0">
-              <Link href="/auth/login" className="btn-secondary text-sm">Sign In</Link>
-              <Link href="/auth/register" className="btn-primary text-sm">Register Free</Link>
+              <Link href="/auth/login" className="btn-secondary text-sm">{t("signIn")}</Link>
+              <Link href="/auth/register" className="btn-primary text-sm">{t("register")}</Link>
             </div>
           </div>
         ) : !showForm ? (
           <button onClick={() => setShowForm(true)} className="btn-primary w-full justify-center">
             <Pin className="h-4 w-4" />
-            Post to the Networking Board
+            {t("newPost")}
           </button>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="flex flex-wrap gap-2">
-              {(Object.keys(TYPE_META) as PostType[]).map((t) => {
-                const meta = TYPE_META[t];
+              {(Object.keys(TYPE_META) as PostType[]).map((type) => {
+                const meta = TYPE_META[type];
                 return (
                   <button
-                    key={t}
+                    key={type}
                     type="button"
-                    onClick={() => setForm({ ...form, type: t })}
+                    onClick={() => setForm({ ...form, type })}
                     className={cn(
                       "flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium border transition-colors",
-                      form.type === t
+                      form.type === type
                         ? "bg-target-smes text-white border-target-smes"
                         : "bg-white text-slate-600 border-slate-200 hover:border-target-smes/50"
                     )}
                   >
                     <meta.icon className="h-3.5 w-3.5" />
-                    {meta.label}
+                    {t(meta.labelKey)}
                   </button>
                 );
               })}
             </div>
             <div>
-              <label className="label">Title <span className="text-red-500">*</span></label>
+              <label className="label">{t("fTitle")} <span className="text-red-500">*</span></label>
               <input
                 className="input"
                 required
                 value={form.title}
                 onChange={(e) => setForm({ ...form, title: e.target.value })}
-                placeholder="e.g. Looking for a CNC machining partner in Lombardy"
+                placeholder={t("fTitlePh")}
               />
             </div>
             <div>
-              <label className="label">Message <span className="text-red-500">*</span></label>
+              <label className="label">{t("fMessage")} <span className="text-red-500">*</span></label>
               <textarea
                 className="input min-h-[100px] resize-y"
                 required
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
-                placeholder="Share the details of your announcement, request, or offer..."
+                placeholder={t("fMessagePh")}
               />
             </div>
             <div className="flex gap-3">
               <button type="submit" disabled={posting} className="btn-primary">
-                {posting ? "Posting…" : (<><Send className="h-4 w-4" /> Post</>)}
+                {posting ? t("posting") : (<><Send className="h-4 w-4" /> {t("post")}</>)}
               </button>
               <button type="button" onClick={() => setShowForm(false)} className="btn-secondary">
-                Cancel
+                {t("cancel")}
               </button>
             </div>
           </form>
@@ -180,7 +182,7 @@ export function NetworkingBoard() {
       <div className="flex flex-wrap items-center gap-2 mb-6">
         {FILTERS.map((f) => (
           <button
-            key={f.label}
+            key={f.labelKey}
             onClick={() => { setTypeFilter(f.value); setPage(1); }}
             className={cn(
               "rounded-full px-4 py-2 text-sm font-medium border transition-colors",
@@ -189,10 +191,10 @@ export function NetworkingBoard() {
                 : "bg-white text-slate-600 border-slate-200 hover:border-brand-300 hover:bg-brand-50"
             )}
           >
-            {f.label}
+            {t(f.labelKey)}
           </button>
         ))}
-        <span className="ml-auto text-sm text-slate-400">{total} post{total !== 1 ? "s" : ""}</span>
+        <span className="ml-auto text-sm text-slate-400">{t("count", { count: total })}</span>
       </div>
 
       {/* Feed */}
@@ -201,8 +203,8 @@ export function NetworkingBoard() {
       ) : posts.length === 0 ? (
         <div className="text-center py-24">
           <Megaphone className="h-12 w-12 text-slate-200 mx-auto mb-4" />
-          <h3 className="text-lg font-semibold text-slate-700">No posts yet</h3>
-          <p className="text-slate-400 mt-2">Be the first to share an announcement, request, or offer.</p>
+          <h3 className="text-lg font-semibold text-slate-700">{t("emptyTitle")}</h3>
+          <p className="text-slate-400 mt-2">{t("emptyText")}</p>
         </div>
       ) : (
         <>
@@ -215,7 +217,7 @@ export function NetworkingBoard() {
                   <div className="flex items-start justify-between gap-3 mb-3">
                     <Badge variant={meta.variant} dot>
                       <meta.icon className="h-3 w-3 mr-1" />
-                      {meta.label}
+                      {t(meta.labelKey)}
                     </Badge>
                     <span className="text-xs text-slate-400 flex-shrink-0">{formatRelative(post.createdAt)}</span>
                   </div>
@@ -223,7 +225,7 @@ export function NetworkingBoard() {
                   <p className="text-sm text-slate-600 leading-relaxed whitespace-pre-wrap">{post.message}</p>
                   <div className="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-2 text-sm text-slate-500">
-                      <span className="font-medium">{post.author.profile?.name ?? post.author.name ?? "Member"}</span>
+                      <span className="font-medium">{post.author.profile?.name ?? post.author.name ?? t("member")}</span>
                       {post.author.profile && <OrgTypeBadge type={post.author.profile.orgType} />}
                     </div>
                     {isOwnerOrAdmin && (
@@ -232,7 +234,7 @@ export function NetworkingBoard() {
                         className="flex items-center gap-1 text-xs text-slate-400 hover:text-red-500 transition-colors"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
-                        Remove
+                        {t("remove")}
                       </button>
                     )}
                   </div>
@@ -244,11 +246,11 @@ export function NetworkingBoard() {
           {totalPages > 1 && (
             <div className="flex items-center justify-center gap-2 mt-10">
               <button onClick={() => setPage(Math.max(1, page - 1))} disabled={page === 1} className="btn-secondary px-4 py-2 disabled:opacity-40">
-                ← Previous
+                {t("prev")}
               </button>
-              <span className="text-sm text-slate-500 px-4">Page {page} of {totalPages}</span>
+              <span className="text-sm text-slate-500 px-4">{t("page", { page, total: totalPages })}</span>
               <button onClick={() => setPage(Math.min(totalPages, page + 1))} disabled={page === totalPages} className="btn-secondary px-4 py-2 disabled:opacity-40">
-                Next →
+                {t("next")}
               </button>
             </div>
           )}

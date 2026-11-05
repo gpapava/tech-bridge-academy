@@ -6,6 +6,7 @@ import L from "leaflet";
 import Link from "next/link";
 import { GraduationCap, Building2, Mail, Phone, ArrowRight } from "lucide-react";
 import "leaflet/dist/leaflet.css";
+import { useTranslations } from "next-intl";
 
 interface MapProfile {
   id: string;
@@ -37,6 +38,9 @@ function markerIcon(orgType: string) {
 }
 
 export function StakeholderMap() {
+  const t = useTranslations("bridge.map");
+  const tb = useTranslations("profilesUi.badges");
+  const tc = useTranslations("profilesUi.card");
   const [profiles, setProfiles] = useState<MapProfile[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -73,7 +77,7 @@ export function StakeholderMap() {
                 </div>
                 <div className="min-w-0">
                   <span className={`inline-block text-[11px] font-medium rounded-full px-2 py-0.5 mb-1 ${p.orgType === "SCHOOL" ? "bg-target-schools/10 text-target-schools" : "bg-target-smes/10 text-target-smes"}`}>
-                    {p.orgType === "SCHOOL" ? "School / VET" : "Company / SME"}
+                    {p.orgType === "SCHOOL" ? tb("school") : tb("company")}
                   </span>
                   <p className="font-semibold text-slate-900 text-sm leading-snug">{p.name}</p>
                   {(p.city || p.country) && (
@@ -98,7 +102,7 @@ export function StakeholderMap() {
               )}
 
               <Link href={`/bridge/profiles/${p.id}`} className="mt-3 flex items-center gap-1 text-xs font-medium text-brand-600 hover:text-brand-800">
-                View full profile <ArrowRight className="h-3 w-3" />
+                {tc("viewProfile")} <ArrowRight className="h-3 w-3" />
               </Link>
             </Popup>
           </Marker>
@@ -107,7 +111,7 @@ export function StakeholderMap() {
 
       {!loading && profiles.length === 0 && (
         <div className="absolute inset-0 z-[1000] flex items-center justify-center bg-white/90 pointer-events-none">
-          <p className="text-sm text-slate-500">No stakeholders with a location yet.</p>
+          <p className="text-sm text-slate-500">{t("empty")}</p>
         </div>
       )}
     </div>

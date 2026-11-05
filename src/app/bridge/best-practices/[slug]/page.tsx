@@ -5,17 +5,20 @@ import { Footer } from "@/components/layout/Footer";
 import { ArrowLeft } from "lucide-react";
 import { bestPractices, getBestPractice } from "@/data/best-practices";
 import { BestPracticeWidget } from "@/components/best-practices/BestPracticeWidget";
+import { getTranslations } from "next-intl/server";
 
 export function generateStaticParams() {
   return bestPractices.map((bp) => ({ slug: bp.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
+export async function generateMetadata({ params }: { params: { slug: string } }) {
+  const t = await getTranslations("bridge.bestPractices");
   const bp = getBestPractice(params.slug);
-  return { title: bp ? `${bp.shortName} – Best Practice` : "Best Practice" };
+  return { title: bp ? t("detailMeta", { name: bp.shortName }) : t("meta") };
 }
 
-export default function BestPracticeDetailPage({ params }: { params: { slug: string } }) {
+export default async function BestPracticeDetailPage({ params }: { params: { slug: string } }) {
+  const t = await getTranslations("bridge.bestPractices");
   const bp = getBestPractice(params.slug);
   if (!bp) notFound();
 
@@ -29,12 +32,12 @@ export default function BestPracticeDetailPage({ params }: { params: { slug: str
             className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-6 transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Best Practice Guides
+            {t("back")}
           </Link>
 
           <div className="rounded-r-xl border-l-[3px] border-brand-700 bg-white shadow-card p-6 mb-6">
             <div className="text-[11px] font-medium uppercase tracking-wide text-brand-700 mb-1.5">
-              Best practice · {bp.country}
+              {t("label", { country: bp.country })}
             </div>
             <h1 className="text-[22px] font-semibold text-slate-900 leading-snug mb-1.5">{bp.title}</h1>
             <p className="text-sm text-slate-500 mb-4">{bp.subtitle}</p>

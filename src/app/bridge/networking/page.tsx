@@ -2,10 +2,17 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { NetworkingBoard } from "@/components/networking/NetworkingBoard";
 import { Megaphone } from "lucide-react";
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
-export const metadata = { title: "Networking Board" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("bridge.networking");
+  return { title: t("meta") };
+}
+import { useTranslations } from "next-intl";
 
 export default function NetworkingPage() {
+  const t = useTranslations("bridge.networking");
   return (
     <>
       <Navbar />
@@ -16,13 +23,13 @@ export default function NetworkingPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-brand-200 mb-6">
                 <Megaphone className="h-4 w-4" />
-                Bridge Area · Networking
+                {t("badge")}
               </div>
               <h1 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-                Networking Board
+                {t("title")}
               </h1>
               <p className="text-brand-200 text-lg leading-relaxed">
-                A shared notice board for the Tech Bridge Academy network. Post announcements, look for partners, or offer collaboration opportunities to schools and companies across the community.
+                {t("intro")}
               </p>
             </div>
           </div>

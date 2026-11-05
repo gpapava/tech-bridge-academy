@@ -11,18 +11,24 @@ import {
 } from "lucide-react";
 import { SCHOOL_TYPE_LABELS, COMPANY_TYPE_LABELS, formatDate } from "@/lib/utils";
 import { ValidationStatus, VisibilityStatus } from "@prisma/client";
+import { getTranslations } from "next-intl/server";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
   const profile = await prisma.organisationProfile.findUnique({
     where: { id: params.id },
     select: { name: true },
   });
-  return { title: profile?.name ?? "Organisation Profile" };
+  const t = await getTranslations("bridge.pd");
+  return { title: profile?.name ?? t("meta") };
 }
 
 export default async function ProfileDetailPage({ params }: { params: { id: string } }) {
   const session = await getSession();
   const { id } = params;
+  const t = await getTranslations("bridge.pd");
+  const to = await getTranslations("options");
+  const opt = (group: string, key: string, fallback: string) => (to.has(`${group}.${key}`) ? to(`${group}.${key}`) : fallback);
+  const slug = (v: string) => v.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
 
   const profile = await prisma.organisationProfile.findUnique({
     where: { id },
@@ -48,8 +54,8 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
     (isAuthenticated && profile.visibilityStatus !== VisibilityStatus.PRIVATE);
 
   const subTypeLabel = profile.orgType === "SCHOOL"
-    ? (profile.schoolType ? SCHOOL_TYPE_LABELS[profile.schoolType] : null)
-    : (profile.companyType ? COMPANY_TYPE_LABELS[profile.companyType] : null);
+    ? (profile.schoolType ? opt("schoolTypes", profile.schoolType, SCHOOL_TYPE_LABELS[profile.schoolType]) : null)
+    : (profile.companyType ? opt("companyTypes", profile.companyType, COMPANY_TYPE_LABELS[profile.companyType]) : null);
 
   return (
     <>
@@ -60,7 +66,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <Link href="/bridge/profiles" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-6 transition-colors">
               <ArrowLeft className="h-4 w-4" />
-              Back to Directory
+              {t("back")}
             </Link>
 
             <div className="flex items-start gap-5">
@@ -83,16 +89,16 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                   {profile.regions.length > 0 && (
                     <span className="flex items-center gap-1">
                       <MapPin className="h-3.5 w-3.5" />
-                      {profile.regions.join(" · ")}
+                      {profile.regions.map((r) => opt("regions", slug(r), r)).join(" · ")}
                     </span>
                   )}
-                  <span>Member since {formatDate(profile.user.createdAt)}</span>
+                  <span>{t("memberSince", { date: formatDate(profile.user.createdAt) })}</span>
                 </div>
               </div>
 
               {(isOwner || isAdmin) && (
                 <Link href="/profile" className="btn-secondary flex-shrink-0">
-                  Edit Profile
+                  {t("edit")}
                 </Link>
               )}
             </div>
@@ -105,20 +111,20 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
             <div className="lg:col-span-2 space-y-8">
               {/* Description */}
               <section className="card p-6">
-                <h2 className="font-semibold text-slate-900 mb-4">Who We Are</h2>
+                <h2 className="font-semibold text-slate-900 mb-4">{t("whoWeAre")}</h2>
                 <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.description}</p>
               </section>
 
               {/* Mission */}
               <section className="card p-6">
-                <h2 className="font-semibold text-slate-900 mb-4">Our Mission</h2>
+                <h2 className="font-semibold text-slate-900 mb-4">{t("mission")}</h2>
                 <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.mission}</p>
               </section>
 
               {/* Dialogue Experience */}
               {profile.dialogueExperience && (
                 <section className="card p-6">
-                  <h2 className="font-semibold text-slate-900 mb-4">School-Enterprise Synergy</h2>
+                  <h2 className="font-semibold text-slate-900 mb-4">{t("synergy")}</h2>
                   <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.dialogueExperience}</p>
                 </section>
               )}
@@ -129,7 +135,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                   <section className="card p-6 border-l-4 border-l-accent-500">
                     <h2 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                       <span className="flex h-6 w-6 items-center justify-center rounded-full bg-accent-100 text-xs text-accent-700 font-bold">✓</span>
-                      What We Offer
+                      {t("offer")}
                     </h2>
                     <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.opportunities}</p>
                   </section>
@@ -137,7 +143,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                   <section className="card p-6 border-l-4 border-l-brand-500">
                     <h2 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                       <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-100 text-xs text-brand-700 font-bold">?</span>
-                      What We Need
+                      {t("need")}
                     </h2>
                     <p className="text-slate-600 leading-relaxed whitespace-pre-wrap">{profile.needs}</p>
                   </section>
@@ -145,13 +151,13 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
               ) : (
                 <div className="card p-8 text-center border-2 border-dashed border-slate-200">
                   <Lock className="h-10 w-10 text-slate-300 mx-auto mb-3" />
-                  <h3 className="font-semibold text-slate-700">Full Profile — Members Only</h3>
+                  <h3 className="font-semibold text-slate-700">{t("lockedTitle")}</h3>
                   <p className="text-sm text-slate-400 mt-2 max-w-sm mx-auto">
-                    Sign in or register to view this organisation&apos;s full offerings, needs, and contact details.
+                    {t("lockedText")}
                   </p>
                   <div className="flex justify-center gap-3 mt-5">
-                    <Link href="/auth/login" className="btn-primary">Sign In</Link>
-                    <Link href="/auth/register" className="btn-secondary">Register Free</Link>
+                    <Link href="/auth/login" className="btn-primary">{t("signIn")}</Link>
+                    <Link href="/auth/register" className="btn-secondary">{t("register")}</Link>
                   </div>
                 </div>
               )}
@@ -161,7 +167,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                 <section className="card p-6">
                   <h2 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                     <FileText className="h-5 w-5 text-slate-400" />
-                    Documents &amp; Materials
+                    {t("documents")}
                   </h2>
                   <div className="space-y-2">
                     {profile.documents.map((doc) => (
@@ -181,9 +187,9 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
             <div className="space-y-5">
               {/* Sectors */}
               <div className="card p-5">
-                <h3 className="text-sm font-semibold text-slate-700 mb-3">Sectors</h3>
+                <h3 className="text-sm font-semibold text-slate-700 mb-3">{t("sectors")}</h3>
                 <div className="flex flex-wrap gap-1.5">
-                  {profile.sectors.map((s) => <Badge key={s} variant="blue">{s}</Badge>)}
+                  {profile.sectors.map((s) => <Badge key={s} variant="blue">{opt("sectors", slug(s), s)}</Badge>)}
                 </div>
               </div>
 
@@ -191,10 +197,10 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
               <div className="card p-5">
                 <h3 className="text-sm font-semibold text-slate-700 mb-3 flex items-center gap-1.5">
                   <MapPin className="h-4 w-4 text-slate-400" />
-                  Regions
+                  {t("regions")}
                 </h3>
                 <div className="flex flex-wrap gap-1.5">
-                  {profile.regions.map((r) => <Badge key={r} variant="slate">{r}</Badge>)}
+                  {profile.regions.map((r) => <Badge key={r} variant="slate">{opt("regions", slug(r), r)}</Badge>)}
                 </div>
               </div>
 
@@ -203,10 +209,10 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                 <div className="card p-5">
                   <h3 className="text-sm font-semibold text-slate-700 mb-3 flex items-center gap-1.5">
                     <Tag className="h-4 w-4 text-slate-400" />
-                    Keywords
+                    {t("keywords")}
                   </h3>
                   <div className="flex flex-wrap gap-1.5">
-                    {profile.tags.map((t) => <Badge key={t} variant="slate">{t}</Badge>)}
+                    {profile.tags.map((tag) => <Badge key={tag} variant="slate">{tag}</Badge>)}
                   </div>
                 </div>
               )}
@@ -214,7 +220,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
               {/* Contact (full profile) */}
               {showFullProfile && (
                 <div className="card p-5">
-                  <h3 className="text-sm font-semibold text-slate-700 mb-3">Contact Information</h3>
+                  <h3 className="text-sm font-semibold text-slate-700 mb-3">{t("contact")}</h3>
                   <div className="space-y-3">
                     {profile.contactEmail && (
                       <a href={`mailto:${profile.contactEmail}`} className="flex items-center gap-2.5 text-sm text-slate-600 hover:text-brand-700 transition-colors">
@@ -236,7 +242,7 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
                       </a>
                     )}
                     {!profile.contactEmail && !profile.telephone && !profile.website && (
-                      <p className="text-xs text-slate-400">No contact information provided.</p>
+                      <p className="text-xs text-slate-400">{t("noContact")}</p>
                     )}
                   </div>
                 </div>
@@ -246,12 +252,12 @@ export default async function ProfileDetailPage({ params }: { params: { id: stri
               {session && !isOwner && (
                 <div className="card p-5 bg-gradient-to-br from-brand-50 to-accent-50 border-brand-100">
                   <GitMerge className="h-7 w-7 text-brand-600 mb-2" />
-                  <h3 className="font-semibold text-slate-900 text-sm">Interested in Collaboration?</h3>
+                  <h3 className="font-semibold text-slate-900 text-sm">{t("ctaTitle")}</h3>
                   <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                    Our matching system will identify if your profile aligns with this organisation&apos;s needs and opportunities.
+                    {t("ctaText")}
                   </p>
                   <Link href="/bridge/co-design" className="btn-primary mt-4 text-xs w-full justify-center">
-                    Request Co-Design →
+                    {t("ctaButton")}
                   </Link>
                 </div>
               )}

@@ -488,5 +488,322 @@
     "toastUpdated": "Profilo aggiornato. In attesa di nuova validazione.",
     "toastFailed": "Salvataggio non riuscito",
     "toastNetwork": "Errore di rete — riprova"
+  },
+  "bridge": {
+    "index": {
+      "meta": "Il Ponte",
+      "badge": "L'area Ponte",
+      "title": "Il Ponte",
+      "intro": "Il cuore operativo di Tech Bridge Academy: lo spazio in cui scuole e aziende si incontrano, condividono conoscenze e costruiscono collaborazioni durature.",
+      "public": "Pubblico",
+      "members": "Membri",
+      "explore": "Esplora",
+      "areas": {
+        "directory": {
+          "title": "Directory delle organizzazioni",
+          "desc": "Cerca ed esplora i profili di scuole di formazione professionale, istituti tecnici e aziende manifatturiere. Filtra per settore, regione, tipologia e altro."
+        },
+        "repository": {
+          "title": "Repository di pratiche",
+          "desc": "Una biblioteca curata di modelli di collaborazione scuola–impresa, iniziative di co-progettazione e buone pratiche da tutta Europa."
+        },
+        "bestPractices": {
+          "title": "Guide di buone pratiche",
+          "desc": "Percorsi interattivi e approfonditi su modelli di collaborazione collaudati: leggi la storia, scopri le lezioni per il tuo ruolo, verifica la tua preparazione e progetta la tua iniziativa."
+        },
+        "career": {
+          "title": "Orientamento professionale",
+          "desc": "Video, interviste e contenuti per studenti e famiglie che scoprono le opportunità di carriera nell'ingegneria meccanica e nella manifattura."
+        },
+        "coDesign": {
+          "title": "Servizio di co-progettazione",
+          "desc": "Un servizio facilitato per scuole e aziende che sviluppano insieme programmi formativi, moduli e quadri di competenze."
+        },
+        "eduCollab": {
+          "title": "Collaborazione educativa",
+          "desc": "Modelli, kit di strumenti e risorse per l'apprendimento basato su sfide, il lavoro per progetti, i laboratori aziendali e i progetti di apprendimento basato sul lavoro."
+        },
+        "networking": {
+          "title": "Networking",
+          "desc": "Una bacheca condivisa per pubblicare annunci, cercare partner o offrire opportunità di collaborazione in tutta la rete."
+        },
+        "map": {
+          "title": "Mappa degli stakeholder",
+          "desc": "Visualizza su una mappa interattiva scuole, aziende e organizzazioni validate. Clicca su un segnaposto per un'anteprima e il link al profilo completo."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Bacheca di networking",
+      "badge": "Area Ponte · Networking",
+      "title": "Bacheca di networking",
+      "intro": "Una bacheca condivisa per la rete Tech Bridge Academy. Pubblica annunci, cerca partner o offri opportunità di collaborazione a scuole e aziende della comunità."
+    },
+    "map": {
+      "meta": "Mappa degli stakeholder",
+      "badge": "Mappa degli stakeholder",
+      "title": "Dove siamo",
+      "intro": "Esplora scuole, aziende e organizzazioni validate della rete Tech Bridge VET. Clicca su un segnaposto per un'anteprima rapida o apri il profilo completo per maggiori dettagli.",
+      "empty": "Nessuno stakeholder con una posizione al momento."
+    },
+    "bestPractices": {
+      "meta": "Guide di buone pratiche",
+      "badge": "Area Ponte · Guide di buone pratiche",
+      "intro": "Percorsi interattivi e approfonditi su modelli collaudati di collaborazione scuola–impresa da tutta Europa. Leggi la storia, scopri le lezioni per il tuo ruolo, verifica la tua preparazione e progetta la tua iniziativa passo dopo passo.",
+      "explore": "Esplora questa pratica",
+      "back": "Torna alle guide di buone pratiche",
+      "label": "Buona pratica · {country}",
+      "detailMeta": "{name} – Buona pratica"
+    },
+    "career": {
+      "meta": "Orientamento professionale",
+      "badge": "Area Ponte · Orientamento professionale",
+      "title": "Orientamento professionale e immagine del settore",
+      "intro": "Video, interviste e contenuti che aiutano studenti e famiglie a scoprire le entusiasmanti opportunità di carriera nell'ingegneria meccanica e nella manifattura.",
+      "audStudents": "Studenti",
+      "audFamilies": "Famiglie",
+      "audCounsellors": "Orientatori",
+      "empty": "I contenuti di orientamento professionale sono in preparazione. Torna presto a trovarci.",
+      "playVideo": "Riproduci il video"
+    },
+    "eduCollab": {
+      "meta": "Collaborazione educativa",
+      "badge": "Area Ponte · Collaborazione educativa",
+      "title": "Risorse per la collaborazione educativa",
+      "intro": "Modelli pronti all'uso, guide operative, kit di strumenti e casi di studio per l'apprendimento basato su sfide, il lavoro per progetti, i laboratori aziendali e i programmi di apprendimento basato sul lavoro.",
+      "types": {
+        "All": "Tutti",
+        "Template": "Modello",
+        "Guide": "Guida",
+        "Toolkit": "Kit di strumenti",
+        "Video": "Video",
+        "Webinar": "Webinar"
+      },
+      "interactive": "Guide interattive",
+      "effort": "⏱ Impegno stimato: {effort}",
+      "empty": "Stiamo aggiungendo nuove risorse. Torna presto a trovarci.",
+      "download": "Scarica",
+      "open": "Apri",
+      "back": "Torna a Collaborazione educativa",
+      "detailMeta": "{name} – Collaborazione educativa"
+    },
+    "coDesign": {
+      "meta": "Servizio di co-progettazione",
+      "badge": "Area Ponte · Servizio di co-progettazione",
+      "title": "Servizio di co-progettazione curricolare",
+      "intro": "Un servizio strutturato di facilitazione che riunisce scuole e aziende per sviluppare insieme programmi formativi allineati alle reali esigenze del settore.",
+      "whatTitle": "Cos'è la co-progettazione curricolare?",
+      "what1": "La co-progettazione curricolare è un processo collaborativo in cui scuole professionali e aziende manifatturiere sviluppano insieme programmi formativi, moduli o quadri di competenze. A differenza dello sviluppo curricolare tradizionale, che avviene interamente all'interno delle scuole, la co-progettazione porta fin dall'inizio le conoscenze delle aziende in aula.",
+      "what2": "Il risultato è un percorso formativo che riflette le reali esigenze del mondo del lavoro, utilizza materiali e contesti rilevanti per il settore e forma diplomati realmente pronti al lavoro.",
+      "forSchools": "Per le scuole",
+      "forCompanies": "Per le aziende",
+      "schoolBenefits": {
+        "0": "Accesso a conoscenze e attrezzature reali del settore",
+        "1": "Tassi di occupabilità più alti per i diplomati",
+        "2": "Rapporti più solidi con le aziende per i tirocini di apprendimento basato sul lavoro",
+        "3": "Curricolo validato da esperti del settore"
+      },
+      "companyBenefits": {
+        "0": "Contribuire a formare le competenze dei futuri assunti",
+        "1": "Ridurre tempi e costi di inserimento",
+        "2": "Accesso ai talenti degli studenti per progetti e tirocini",
+        "3": "Adempiere agli obblighi di CSR e di apprendistato"
+      },
+      "howTitle": "Come funziona",
+      "phases": {
+        "0": {
+          "title": "Manifestazione di interesse",
+          "desc": "Invia la tua richiesta di co-progettazione tramite la piattaforma. Descrivi chiaramente l'offerta formativa della tua scuola o le esigenze di competenze tecniche della tua azienda per avviare il processo di progettazione curricolare condivisa."
+        },
+        "1": {
+          "title": "Abbinamento personalizzato delle competenze",
+          "desc": "Il nostro team dedicato opera come un servizio di curatela d'eccellenza. Esaminiamo attivamente la tua richiesta e personalizziamo il processo di abbinamento per allineare con la massima precisione PMI meccaniche e scuole di formazione professionale."
+        },
+        "2": {
+          "title": "Presentazione guidata della partnership",
+          "desc": "Per costruire solide basi per la co-progettazione, entrambe le parti ricevono un rapporto di presentazione curato. Il nostro consorzio facilita direttamente il primo incontro esplorativo, accompagnandovi con fluidità verso una cooperazione attiva."
+        },
+        "3": {
+          "title": "Workshop di co-progettazione",
+          "desc": "I partner partecipano a workshop facilitati per mappare i curricoli attuali, individuare le lacune e definire insieme gli obiettivi formativi."
+        },
+        "4": {
+          "title": "Sviluppo del programma",
+          "desc": "Un gruppo di lavoro congiunto sviluppa l'unità curricolare, comprese le valutazioni, i risultati di apprendimento e le indicazioni per il tutor aziendale."
+        },
+        "5": {
+          "title": "Sperimentazione e validazione",
+          "desc": "Il programma co-progettato viene sperimentato con un gruppo di studenti e valutato congiuntamente da rappresentanti della scuola e dell'azienda."
+        }
+      },
+      "form": {
+        "title": "Richiedi supporto per la co-progettazione",
+        "intro": "Invia una richiesta e il team del consorzio ti contatterà per discutere i prossimi passi.",
+        "signInTitle": "Accedi per inviare una richiesta",
+        "signInText": "Per richiedere supporto alla co-progettazione è necessario un profilo di organizzazione registrato.",
+        "signIn": "Accedi",
+        "register": "Registrati gratis",
+        "doneTitle": "Richiesta inviata!",
+        "doneText": "Grazie per l'interesse. Il team del consorzio esaminerà la tua richiesta e ti contatterà entro 5 giorni lavorativi per discutere i prossimi passi.",
+        "back": "Torna alla dashboard",
+        "titleLabel": "Titolo della richiesta *",
+        "titlePh": "es. Co-progettazione di un modulo di programmazione CNC per studenti del terzo anno",
+        "descLabel": "Descrizione delle tue esigenze / proposta *",
+        "descPh": "Descrivi quale lacuna formativa o area curricolare vorresti affrontare con la co-progettazione, quali risultati ti aspetti e che tipo di partner cerchi.",
+        "notesLabel": "Note sul partner ideale (facoltativo)",
+        "notesPh": "es. Settore, regione, dimensione dell'azienda, tipo di scuola, competenze specifiche richieste",
+        "submitting": "Invio in corso…",
+        "submit": "Invia la richiesta di co-progettazione"
+      },
+      "toast": {
+        "signIn": "Accedi per inviare una richiesta di co-progettazione",
+        "success": "Richiesta di co-progettazione inviata con successo!",
+        "failed": "Invio non riuscito",
+        "network": "Errore di rete: riprova"
+      }
+    },
+    "repo": {
+      "meta": "Repository di buone pratiche",
+      "badge": "Area Ponte · Repository",
+      "title": "Repository di iniziative di Skill Match",
+      "intro": "Una raccolta curata di modelli collaudati di collaborazione scuola–impresa, iniziative di co-progettazione e buone pratiche da tutta Europa nel settore dell'ingegneria meccanica.",
+      "statCases": "Casi pubblicati",
+      "statViews": "Visualizzazioni totali",
+      "statDownloads": "Download",
+      "shareTitle": "Condividi la tua buona pratica",
+      "shareText": "Hai realizzato una collaborazione scuola–impresa di successo? Inviala al repository per condividerla con la rete.",
+      "shareButton": "Invia un caso →",
+      "guidesTitle": "Cerchi qualcosa di più approfondito?",
+      "guidesText": "Esplora le nostre guide interattive di buone pratiche: percorsi passo dopo passo con lezioni per il tuo ruolo e uno strumento per progettare la tua iniziativa.",
+      "guidesButton": "Vedi le guide di buone pratiche →",
+      "back": "Torna al repository",
+      "views": "{count} visualizzazioni",
+      "downloads": "{count} download",
+      "results": "Risultati ed esiti",
+      "contact": "Contatti e link web",
+      "annexes": "Allegati",
+      "download": "Scarica",
+      "types": {
+        "WORK_BASED_LEARNING": "Apprendimento basato sul lavoro",
+        "CURRICULUM_INNOVATION": "Innovazione curricolare",
+        "PARTNERSHIP": "Partenariato",
+        "MOBILITY": "Mobilità",
+        "INTERNATIONAL_TRAINING_ACTIVITIES": "Attività formative internazionali",
+        "OTHER": "Altro"
+      }
+    },
+    "repoUi": {
+      "submit": {
+        "title": "Invia una buona pratica",
+        "intro": "Condividi un'iniziativa, un modello di partenariato o un'innovazione per contribuire al repository. Le proposte vengono esaminate dal team della piattaforma prima della pubblicazione.",
+        "fTitle": "Titolo",
+        "fTitlePh": "es. Programma di apprendistato duale con PMI locali",
+        "fType": "Tipo di iniziativa",
+        "fDesc": "Descrizione",
+        "fDescPh": "Descrivi l'iniziativa, il contesto, gli obiettivi e l'approccio...",
+        "fCountry": "Paese",
+        "fCountryPh": "es. Italia",
+        "fRegion": "Regione",
+        "selectRegion": "Seleziona la regione",
+        "fActors": "Attori coinvolti",
+        "fActorsPh": "es. 3 scuole di formazione professionale, 5 PMI manifatturiere, autorità regionale",
+        "fResults": "Risultati ed esiti",
+        "fResultsPh": "Quali risultati o impatto ha ottenuto questa iniziativa?",
+        "fSector": "Settore",
+        "selectSector": "Seleziona il settore",
+        "fTags": "Tag",
+        "fTagsPh": "Separati da virgole, es. WBL, sistema duale, apprendistato",
+        "fEmail": "Email di contatto",
+        "fLinks": "Link web",
+        "fLinksPh": "Separati da virgole: sito istituzionale, profilo LinkedIn o altri link social/professionali",
+        "fAnnexes": "Allegati",
+        "annexHelp": "Link a materiali scaricabili come brochure aziendali, presentazioni della scuola o altri documenti di supporto.",
+        "annexNamePh": "Nome del documento, es. Brochure del programma",
+        "removeAnnex": "Rimuovi allegato",
+        "addAnnex": "Aggiungi un altro allegato",
+        "submitting": "Invio in corso…",
+        "submit": "Invia per la revisione",
+        "note": "La tua proposta sarà esaminata dal team della piattaforma prima di comparire nel repository.",
+        "success": "Iniziativa inviata per la revisione!",
+        "failed": "Invio non riuscito"
+      },
+      "filter": {
+        "search": "Cerca buone pratiche per titolo, descrizione, attori…",
+        "allSectors": "Tutti i settori",
+        "allRegions": "Tutte le regioni",
+        "clear": "Azzera",
+        "found": "{count, plural, one {# pratica trovata} other {# pratiche trovate}}",
+        "tags": "Tag"
+      },
+      "browser": {
+        "loadFailed": "Impossibile caricare il repository",
+        "emptyTitle": "Nessuna iniziativa trovata",
+        "emptyText": "Prova a modificare la ricerca o i filtri di settore, regione o tag.",
+        "prev": "← Precedente",
+        "next": "Successiva →",
+        "page": "Pagina {page} di {total}"
+      },
+      "card": {
+        "video": "Video",
+        "actors": "Attori principali:"
+      }
+    },
+    "net": {
+      "typeAnnouncement": "Annuncio",
+      "typeRequest": "Richiesta",
+      "typeOffer": "Offerta",
+      "filterAll": "Tutti i post",
+      "filterAnnouncements": "Annunci",
+      "filterRequests": "Richieste",
+      "filterOffers": "Offerte",
+      "loadFailed": "Impossibile caricare la bacheca",
+      "postFailed": "Pubblicazione non riuscita",
+      "posted": "Pubblicato sulla bacheca!",
+      "deleteFailed": "Impossibile eliminare il post",
+      "removed": "Post rimosso",
+      "signInPrompt": "Accedi per pubblicare un annuncio, una richiesta o un'offerta di partenariato.",
+      "signIn": "Accedi",
+      "register": "Registrati gratis",
+      "newPost": "Pubblica sulla bacheca",
+      "fTitle": "Titolo",
+      "fTitlePh": "es. Cerchiamo un partner per lavorazioni CNC in Lombardia",
+      "fMessage": "Messaggio",
+      "fMessagePh": "Condividi i dettagli del tuo annuncio, della tua richiesta o offerta...",
+      "posting": "Pubblicazione…",
+      "post": "Pubblica",
+      "cancel": "Annulla",
+      "count": "{count, plural, one {# post} other {# post}}",
+      "emptyTitle": "Ancora nessun post",
+      "emptyText": "Sii il primo a condividere un annuncio, una richiesta o un'offerta.",
+      "member": "Membro",
+      "remove": "Rimuovi",
+      "prev": "← Precedente",
+      "next": "Successiva →",
+      "page": "Pagina {page} di {total}"
+    },
+    "pd": {
+      "meta": "Profilo dell'organizzazione",
+      "back": "Torna al directory",
+      "memberSince": "Membro dal {date}",
+      "edit": "Modifica profilo",
+      "whoWeAre": "Chi siamo",
+      "mission": "La nostra missione",
+      "synergy": "Sinergia scuola-impresa",
+      "offer": "Cosa offriamo",
+      "need": "Di cosa abbiamo bisogno",
+      "lockedTitle": "Profilo completo: solo per i membri",
+      "lockedText": "Accedi o registrati per vedere l'offerta, le esigenze e i contatti completi di questa organizzazione.",
+      "signIn": "Accedi",
+      "register": "Registrati gratis",
+      "documents": "Documenti e materiali",
+      "sectors": "Settori",
+      "regions": "Regioni",
+      "keywords": "Parole chiave",
+      "contact": "Informazioni di contatto",
+      "noContact": "Nessuna informazione di contatto fornita.",
+      "ctaTitle": "Interessato a collaborare?",
+      "ctaText": "Il nostro sistema di matching verificherà se il tuo profilo è in linea con le esigenze e le opportunità di questa organizzazione.",
+      "ctaButton": "Richiedi la co-progettazione →"
+    }
   }
 }
