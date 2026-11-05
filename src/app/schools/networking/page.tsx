@@ -8,9 +8,16 @@ import { GraduationCap, Calendar } from "lucide-react";
 import Link from "next/link";
 import { formatDateTime } from "@/lib/utils";
 
-export const metadata = { title: "School Networking" };
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("schoolsArea.networking");
+  return { title: t("meta") };
+}
 
 export default async function SchoolNetworkingPage() {
+  const t = await getTranslations("schoolsArea.networking");
   const session = await getSession();
   if (!session) redirect("/auth/login?callbackUrl=/schools/networking");
 
@@ -30,11 +37,11 @@ export default async function SchoolNetworkingPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-blue-200 mb-6">
                 <GraduationCap className="h-4 w-4" />
-                Schools Area · Networking
+                {t("badge")}
               </div>
-              <h1 className="text-3xl font-bold text-white mb-3">School Networking</h1>
+              <h1 className="text-3xl font-bold text-white mb-3">{t("title")}</h1>
               <p className="text-blue-100 leading-relaxed">
-                Connect with VET schools and technical institutions across Italy and Europe. Explore the school directory, exchange best practices, and join collaborative events.
+                {t("intro")}
               </p>
             </div>
           </div>
@@ -43,10 +50,10 @@ export default async function SchoolNetworkingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
-              <h2 className="text-xl font-bold text-slate-900 mb-6">School Directory</h2>
+              <h2 className="text-xl font-bold text-slate-900 mb-6">{t("directory")}</h2>
               <DirectoryBrowser orgType="SCHOOL" />
               <Link href="/bridge/profiles?orgType=SCHOOL" className="btn-secondary mt-6 inline-flex">
-                View Full Directory →
+                {t("viewFull")}
               </Link>
             </div>
 
@@ -54,10 +61,10 @@ export default async function SchoolNetworkingPage() {
               <div className="card p-5">
                 <h3 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                   <Calendar className="h-5 w-5 text-blue-600" />
-                  Upcoming School Events
+                  {t("eventsTitle")}
                 </h3>
                 {events.length === 0 ? (
-                  <p className="text-sm text-slate-400">No events scheduled.</p>
+                  <p className="text-sm text-slate-400">{t("noEvents")}</p>
                 ) : (
                   <div className="space-y-3">
                     {events.map((ev) => (
@@ -65,18 +72,18 @@ export default async function SchoolNetworkingPage() {
                         <p className="text-sm font-medium text-slate-900">{ev.title}</p>
                         <p className="text-xs text-slate-500 mt-1">{formatDateTime(ev.startDate)}</p>
                         <p className="text-xs text-slate-400 mt-0.5">
-                          {ev.isVirtual ? "Online" : ev.location}
-                          {" · "}{ev._count.registrations} registered
+                          {ev.isVirtual ? t("online") : ev.location}
+                          {" · "}{t("registered", { count: ev._count.registrations })}
                         </p>
                         <Link href={`/events/${ev.id}`} className="text-xs text-blue-700 font-medium mt-2 inline-block">
-                          View Details →
+                          {t("viewDetails")}
                         </Link>
                       </div>
                     ))}
                   </div>
                 )}
                 <Link href="/events" className="btn-secondary mt-4 w-full justify-center text-sm">
-                  All Events →
+                  {t("allEvents")}
                 </Link>
               </div>
             </div>

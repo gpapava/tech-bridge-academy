@@ -813,5 +813,210 @@
       "unavailable": "La traducción no está disponible en este momento.",
       "failed": "La traducción ha fallado. Inténtelo de nuevo."
     }
+  },
+  "schoolsArea": {
+    "index": {
+      "meta": "Servicios para centros educativos",
+      "badge": "Área de centros educativos",
+      "title": "Servicios para centros educativos y proveedores de FP",
+      "intro": "Un espacio dedicado a centros de FP, escuelas técnicas y centros de formación para crear red con sus homólogos, acceder a recursos de desarrollo profesional y mantenerse al día de las tendencias curriculares.",
+      "registerCta": "Registrarse como centro educativo",
+      "signIn": "¿Ya está registrado? Inicie sesión",
+      "access": "Acceder al servicio",
+      "registerToAccess": "Regístrese como centro educativo para acceder",
+      "s": {
+        "networking": {
+          "title": "Red de centros educativos",
+          "desc": "Conecte con otros centros, centros de FP y docentes. Comparta prácticas, explore colaboraciones y construya una red de intercambio profesional."
+        },
+        "staff": {
+          "title": "Desarrollo del profesorado y del personal",
+          "desc": "Recursos, seminarios web, oportunidades de visitas a empresas y formación en metodología de orientación para el personal de los centros que participa en el aprendizaje en el trabajo y en el diálogo centro–empresa."
+        },
+        "observatory": {
+          "title": "Observatorio educativo curricular",
+          "desc": "Siga las buenas prácticas nacionales e internacionales, las innovaciones curriculares y los nuevos modelos de competencias. Acceda a informes periódicos y kits de herramientas para la innovación."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Red de centros educativos",
+      "badge": "Área de centros · Networking",
+      "title": "Red de centros educativos",
+      "intro": "Conecte con centros de FP e instituciones técnicas de Italia y Europa. Explore el directorio de centros, intercambie buenas prácticas y participe en eventos colaborativos.",
+      "directory": "Directorio de centros",
+      "viewFull": "Ver el directorio completo →",
+      "eventsTitle": "Próximos eventos para centros",
+      "noEvents": "No hay eventos programados.",
+      "online": "En línea",
+      "registered": "{count} inscritos",
+      "viewDetails": "Ver detalles →",
+      "allEvents": "Todos los eventos →"
+    },
+    "observatory": {
+      "meta": "Observatorio educativo curricular",
+      "badge": "Área de centros · Observatorio",
+      "title": "Observatorio educativo curricular",
+      "intro": "Siga las buenas prácticas nacionales e internacionales, las innovaciones docentes, los nuevos modelos de competencias y las tendencias curriculares en ingeniería mecánica y fabricación.",
+      "pillars": {
+        "0": {
+          "title": "Seguimiento internacional",
+          "desc": "Siga la evolución de los currículos y de las políticas de FP en los países socios de la UE y fuera de ella."
+        },
+        "1": {
+          "title": "Prospectiva de competencias",
+          "desc": "Alerta temprana sobre las nuevas demandas de competencias a partir de encuestas sectoriales e inteligencia de mercado."
+        },
+        "2": {
+          "title": "Kit de herramientas de innovación",
+          "desc": "Herramientas y metodologías listas para usar en la innovación curricular y el codiseño."
+        }
+      },
+      "cats": {
+        "0": "Buenas prácticas nacionales",
+        "1": "Referencias internacionales",
+        "2": "Nuevos modelos de competencias"
+      },
+      "items": {
+        "0": {
+          "title": "El modelo ITS italiano: formación técnica postsecundaria",
+          "tags": {
+            "0": "ITS",
+            "1": "postsecundaria",
+            "2": "mecánica"
+          }
+        },
+        "1": {
+          "title": "Marco de prácticas curriculares: directrices actualizadas",
+          "tags": {
+            "0": "Prácticas curriculares",
+            "1": "WBL",
+            "2": "FP"
+          }
+        },
+        "2": {
+          "title": "El sistema alemán de formación dual: indicadores clave 2024",
+          "tags": {
+            "0": "sistema dual",
+            "1": "aprendizaje",
+            "2": "referencia"
+          }
+        },
+        "3": {
+          "title": "El marco suizo de calidad de la FP: lecciones para los socios de la UE",
+          "tags": {
+            "0": "calidad",
+            "1": "FP",
+            "2": "referencia"
+          }
+        },
+        "4": {
+          "title": "Competencias de Industria 4.0 para titulados de FP",
+          "tags": {
+            "0": "Industria 4.0",
+            "1": "competencias digitales",
+            "2": "competencias"
+          }
+        },
+        "5": {
+          "title": "Marco de competencias para la fabricación verde",
+          "tags": {
+            "0": "competencias verdes",
+            "1": "sostenibilidad",
+            "2": "fabricación"
+          }
+        }
+      },
+      "countries": {
+        "Italy": "Italia",
+        "Germany": "Alemania",
+        "Switzerland": "Suiza",
+        "EU": "UE"
+      },
+      "readMore": "Leer más",
+      "reportsTitle": "Informes periódicos del Observatorio",
+      "reportsText": "El Observatorio publica informes anuales que resumen las tendencias curriculares, las demandas de competencias y los indicadores de innovación. Los informes están disponibles para todos los centros miembros registrados."
+    },
+    "staff": {
+      "meta": "Desarrollo del personal",
+      "badge": "Área de centros · Desarrollo del personal",
+      "title": "Desarrollo del profesorado y del personal",
+      "intro": "Recursos, seminarios web y eventos para apoyar al personal de los centros en el desarrollo de competencias para una colaboración centro–empresa eficaz, la coordinación del aprendizaje en el trabajo y la innovación curricular.",
+      "empty": "Se están añadiendo recursos. Vuelva pronto.",
+      "eventsTitle": "Próximos eventos para centros",
+      "noEvents": "No hay eventos programados.",
+      "online": "En línea",
+      "guides": "Guías interactivas",
+      "topicsTitle": "Temas tratados",
+      "topics": {
+        "0": "Visitas a empresas",
+        "1": "Visitas virtuales",
+        "2": "Coordinación del aprendizaje en el trabajo",
+        "3": "Planificación de prácticas curriculares",
+        "4": "Conferencias de expertos invitados",
+        "5": "Tendencias tecnológicas",
+        "6": "Metodología de orientación",
+        "7": "Innovación curricular",
+        "8": "Prácticas internacionales"
+      },
+      "ctaTitle": "Listo para construir mejores alianzas",
+      "ctaText": "Complete el perfil de su organización y conecte con pymes industriales de su región para empezar a codiseñar itinerarios formativos.",
+      "browse": "Ver empresas →",
+      "coDesign": "Codiseñar un programa",
+      "noMatch": "Aún no hay recursos en esta categoría.",
+      "openResource": "Abrir recurso"
+    }
+  },
+  "smesArea": {
+    "index": {
+      "meta": "Servicios para pymes",
+      "badge": "Área de servicios para pymes",
+      "title": "Servicios para empresas y pymes",
+      "intro": "Un espacio dedicado a empresas industriales, pymes y proveedores de formación continua para crear red y desarrollar las capacidades de los Learning Experts.",
+      "registerCta": "Registrarse como empresa",
+      "signIn": "¿Ya está registrado? Inicie sesión",
+      "access": "Acceder al servicio",
+      "registerToAccess": "Regístrese como empresa para acceder",
+      "badgeMembers": "Miembros",
+      "badgeCompanies": "Solo empresas",
+      "s": {
+        "networking": {
+          "title": "Red de pymes",
+          "desc": "Conecte con otras pymes, organizaciones formativas, centros educativos y actores del sector. Explore el directorio, envíe solicitudes de colaboración y participe en eventos."
+        },
+        "coaching": {
+          "title": "Coaching de Learning Experts para la acogida de aprendices",
+          "desc": "Módulos de autoaprendizaje para el personal de empresa sobre cómo acoger eficazmente a aprendices y becarios: desde la incorporación hasta la coordinación del aprendizaje en el trabajo y la tutoría interna."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Red de pymes",
+      "badge": "Servicios para pymes · Networking",
+      "title": "Red de pymes",
+      "intro": "Conecte con empresas industriales, proveedores de formación y actores del sector. Explore el directorio de empresas, envíe solicitudes de colaboración y participe en los próximos eventos.",
+      "directory": "Directorio de empresas",
+      "viewFull": "Ver el directorio completo →",
+      "eventsTitle": "Próximos eventos de networking",
+      "noEvents": "No hay eventos programados.",
+      "online": "En línea",
+      "registered": "{count} inscritos",
+      "allEvents": "Todos los eventos →",
+      "register": "Inscribirse →"
+    },
+    "coaching": {
+      "meta": "Coaching y formación de Learning Experts",
+      "badge": "Servicios para pymes · Coaching de Learning Experts",
+      "title": "Coaching y formación de Learning Experts",
+      "intro": "Orientación práctica para pymes industriales que quieren reforzar su plantilla, crear alianzas con centros educativos y diseñar programas eficaces de aprendizaje y desarrollo del talento.",
+      "included": "Qué incluye",
+      "features": {
+        "0": "Módulos en línea a ritmo propio pensados para los Learning Experts de pymes y los propietarios-gestores",
+        "1": "Plantillas prácticas y documentos listos para usar (acuerdos, formularios de evaluación)",
+        "2": "Casos prácticos de empresas socias del consorcio de toda Europa",
+        "3": "Sesiones de preguntas y respuestas en directo con Learning Experts (trimestrales)",
+        "4": "Certificado de finalización de cada módulo"
+      }
+    }
   }
 }

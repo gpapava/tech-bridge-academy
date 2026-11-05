@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { Video, FileText, Download, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 interface Resource {
   id: string;
@@ -19,6 +20,9 @@ interface Resource {
 const RESOURCE_TYPES = ["All", "Template", "Guide", "Toolkit", "Video", "Webinar"];
 
 export function StaffResourceList({ resources }: { resources: Resource[] }) {
+  const t = useTranslations("bridge.eduCollab");
+  const ts = useTranslations("schoolsArea.staff");
+  const typeLabel = (type: string) => (t.has(`types.${type}`) ? t(`types.${type}`) : type);
   const [activeType, setActiveType] = useState("All");
 
   const filtered = useMemo(
@@ -43,7 +47,7 @@ export function StaffResourceList({ resources }: { resources: Resource[] }) {
                 : "border-slate-200 text-slate-600 hover:border-brand-300 hover:bg-brand-50"
             )}
           >
-            {type}
+            {typeLabel(type)}
           </button>
         ))}
       </div>
@@ -51,7 +55,7 @@ export function StaffResourceList({ resources }: { resources: Resource[] }) {
       {filtered.length === 0 ? (
         <div className="text-center py-16 text-slate-400">
           <FileText className="h-10 w-10 mx-auto mb-3 text-slate-200" />
-          No resources match this category yet.
+          {ts("noMatch")}
         </div>
       ) : (
         categories.map((cat) => (
@@ -76,7 +80,7 @@ export function StaffResourceList({ resources }: { resources: Resource[] }) {
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
                       <h4 className="font-medium text-slate-900">{resource.title}</h4>
-                      <Badge variant="slate">{resource.resourceType}</Badge>
+                      <Badge variant="slate">{typeLabel(resource.resourceType)}</Badge>
                     </div>
                     <p className="text-sm text-slate-500 leading-relaxed">{resource.description}</p>
                     {resource.effort && (
@@ -86,13 +90,13 @@ export function StaffResourceList({ resources }: { resources: Resource[] }) {
                       {resource.fileUrl && (
                         <a href={resource.fileUrl} download className="flex items-center gap-1.5 text-xs font-medium text-brand-600 hover:text-brand-800">
                           <Download className="h-3.5 w-3.5" />
-                          Download
+                          {t("download")}
                         </a>
                       )}
                       {resource.externalUrl && (
                         <a href={resource.externalUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs font-medium text-brand-600 hover:text-brand-800">
                           <ExternalLink className="h-3.5 w-3.5" />
-                          Open Resource
+                          {ts("openResource")}
                         </a>
                       )}
                     </div>

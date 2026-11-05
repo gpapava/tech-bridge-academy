@@ -813,5 +813,210 @@
       "unavailable": "La traduzione non è disponibile al momento.",
       "failed": "Traduzione non riuscita. Riprova."
     }
+  },
+  "schoolsArea": {
+    "index": {
+      "meta": "Servizi per le scuole",
+      "badge": "Area Scuole",
+      "title": "Servizi per scuole e enti di formazione professionale",
+      "intro": "Uno spazio dedicato a scuole di formazione professionale, istituti tecnici e centri di formazione per fare rete con i colleghi, accedere a risorse di sviluppo professionale e restare al passo con le tendenze curricolari.",
+      "registerCta": "Registrati come scuola",
+      "signIn": "Già registrato? Accedi",
+      "access": "Accedi al servizio",
+      "registerToAccess": "Registrati come scuola per accedere",
+      "s": {
+        "networking": {
+          "title": "Networking tra scuole",
+          "desc": "Entra in contatto con altre scuole, centri di formazione professionale e docenti. Condividi pratiche, esplora collaborazioni e costruisci una rete di scambio professionale."
+        },
+        "staff": {
+          "title": "Sviluppo di docenti e personale",
+          "desc": "Risorse, webinar, opportunità di visite aziendali e formazione sulla metodologia di orientamento per il personale scolastico coinvolto nell'apprendimento basato sul lavoro e nel dialogo scuola-impresa."
+        },
+        "observatory": {
+          "title": "Osservatorio educativo sui curricoli",
+          "desc": "Monitora buone pratiche nazionali e internazionali, innovazioni curricolari e modelli di competenze emergenti. Accedi a rapporti periodici e kit di strumenti per l'innovazione."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Networking tra scuole",
+      "badge": "Area Scuole · Networking",
+      "title": "Networking tra scuole",
+      "intro": "Entra in contatto con scuole di formazione professionale e istituti tecnici in Italia e in Europa. Esplora il directory delle scuole, scambia buone pratiche e partecipa a eventi collaborativi.",
+      "directory": "Directory delle scuole",
+      "viewFull": "Vedi il directory completo →",
+      "eventsTitle": "Prossimi eventi per le scuole",
+      "noEvents": "Nessun evento in programma.",
+      "online": "Online",
+      "registered": "{count} iscritti",
+      "viewDetails": "Vedi i dettagli →",
+      "allEvents": "Tutti gli eventi →"
+    },
+    "observatory": {
+      "meta": "Osservatorio educativo sui curricoli",
+      "badge": "Area Scuole · Osservatorio",
+      "title": "Osservatorio educativo sui curricoli",
+      "intro": "Monitora buone pratiche nazionali e internazionali, innovazioni didattiche, modelli di competenze emergenti e tendenze curricolari nel settore dell'ingegneria meccanica e della manifattura.",
+      "pillars": {
+        "0": {
+          "title": "Monitoraggio internazionale",
+          "desc": "Segui gli sviluppi dei curricoli e delle politiche di formazione professionale nei paesi partner dell'UE e oltre."
+        },
+        "1": {
+          "title": "Previsione delle competenze",
+          "desc": "Segnali precoci sulla domanda emergente di competenze, da indagini di settore e analisi di mercato."
+        },
+        "2": {
+          "title": "Kit di strumenti per l'innovazione",
+          "desc": "Strumenti e metodologie pronti all'uso per l'innovazione curricolare e la co-progettazione."
+        }
+      },
+      "cats": {
+        "0": "Buone pratiche nazionali",
+        "1": "Benchmark internazionali",
+        "2": "Modelli di competenze emergenti"
+      },
+      "items": {
+        "0": {
+          "title": "Il modello ITS italiano: istruzione tecnica post-diploma",
+          "tags": {
+            "0": "ITS",
+            "1": "post-diploma",
+            "2": "meccanica"
+          }
+        },
+        "1": {
+          "title": "Quadro dei tirocini curricolari: linee guida aggiornate",
+          "tags": {
+            "0": "Tirocini curricolari",
+            "1": "WBL",
+            "2": "VET"
+          }
+        },
+        "2": {
+          "title": "Il sistema tedesco di apprendistato duale: indicatori chiave 2024",
+          "tags": {
+            "0": "sistema duale",
+            "1": "apprendistato",
+            "2": "benchmark"
+          }
+        },
+        "3": {
+          "title": "Il quadro svizzero per la qualità della formazione professionale: lezioni per i partner UE",
+          "tags": {
+            "0": "qualità",
+            "1": "VET",
+            "2": "benchmark"
+          }
+        },
+        "4": {
+          "title": "Competenze Industria 4.0 per i diplomati della formazione professionale",
+          "tags": {
+            "0": "Industria 4.0",
+            "1": "competenze digitali",
+            "2": "competenze"
+          }
+        },
+        "5": {
+          "title": "Quadro delle competenze per la manifattura verde",
+          "tags": {
+            "0": "competenze verdi",
+            "1": "sostenibilità",
+            "2": "manifattura"
+          }
+        }
+      },
+      "countries": {
+        "Italy": "Italia",
+        "Germany": "Germania",
+        "Switzerland": "Svizzera",
+        "EU": "UE"
+      },
+      "readMore": "Leggi di più",
+      "reportsTitle": "Rapporti periodici dell'Osservatorio",
+      "reportsText": "L'Osservatorio pubblica rapporti annuali che riassumono le tendenze curricolari, la domanda di competenze e i benchmark di innovazione. I rapporti sono disponibili per tutte le scuole registrate."
+    },
+    "staff": {
+      "meta": "Sviluppo del personale",
+      "badge": "Area Scuole · Sviluppo del personale",
+      "title": "Sviluppo di docenti e personale",
+      "intro": "Risorse, webinar ed eventi per sostenere il personale scolastico nello sviluppo di competenze per una collaborazione scuola-impresa efficace, il coordinamento dell'apprendimento basato sul lavoro e l'innovazione curricolare.",
+      "empty": "Stiamo aggiungendo nuove risorse. Torna presto a trovarci.",
+      "eventsTitle": "Prossimi eventi per le scuole",
+      "noEvents": "Nessun evento in programma.",
+      "online": "Online",
+      "guides": "Guide interattive",
+      "topicsTitle": "Argomenti trattati",
+      "topics": {
+        "0": "Visite aziendali",
+        "1": "Visite virtuali",
+        "2": "Coordinamento WBL",
+        "3": "Pianificazione dei tirocini curricolari",
+        "4": "Lezioni di esperti ospiti",
+        "5": "Tendenze tecnologiche",
+        "6": "Metodologia di orientamento",
+        "7": "Innovazione curricolare",
+        "8": "Pratiche internazionali"
+      },
+      "ctaTitle": "Pronto a costruire partenariati migliori",
+      "ctaText": "Completa il profilo della tua organizzazione e mettiti in contatto con le PMI manifatturiere della tua regione per iniziare a co-progettare percorsi formativi.",
+      "browse": "Sfoglia le aziende →",
+      "coDesign": "Co-progetta un programma",
+      "noMatch": "Nessuna risorsa corrisponde ancora a questa categoria.",
+      "openResource": "Apri la risorsa"
+    }
+  },
+  "smesArea": {
+    "index": {
+      "meta": "Servizi per le PMI",
+      "badge": "Area Servizi PMI",
+      "title": "Servizi per aziende e PMI",
+      "intro": "Uno spazio dedicato ad aziende manifatturiere, PMI e enti di formazione continua per fare rete e sviluppare le capacità dei Learning Expert.",
+      "registerCta": "Registrati come azienda",
+      "signIn": "Già registrato? Accedi",
+      "access": "Accedi al servizio",
+      "registerToAccess": "Registrati come azienda per accedere",
+      "badgeMembers": "Membri",
+      "badgeCompanies": "Solo aziende",
+      "s": {
+        "networking": {
+          "title": "Networking tra PMI",
+          "desc": "Entra in contatto con altre PMI, organizzazioni formative, scuole e stakeholder del settore. Sfoglia il directory, invia richieste di collaborazione e partecipa agli eventi."
+        },
+        "coaching": {
+          "title": "Coaching per Learning Expert per l'accoglienza dei learner",
+          "desc": "Moduli di autoapprendimento per il personale aziendale su come accogliere efficacemente apprendisti e tirocinanti: dall'inserimento al coordinamento WBL e al tutoraggio interno."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Networking tra PMI",
+      "badge": "Servizi PMI · Networking",
+      "title": "Networking tra PMI",
+      "intro": "Entra in contatto con aziende manifatturiere, enti di formazione e stakeholder del settore. Esplora il directory delle aziende, invia richieste di collaborazione e partecipa ai prossimi eventi.",
+      "directory": "Directory delle aziende",
+      "viewFull": "Vedi il directory completo →",
+      "eventsTitle": "Prossimi eventi di networking",
+      "noEvents": "Nessun evento in programma.",
+      "online": "Online",
+      "registered": "{count} iscritti",
+      "allEvents": "Tutti gli eventi →",
+      "register": "Iscriviti →"
+    },
+    "coaching": {
+      "meta": "Coaching e formazione per Learning Expert",
+      "badge": "Servizi PMI · Coaching per Learning Expert",
+      "title": "Coaching e formazione per Learning Expert",
+      "intro": "Indicazioni pratiche per le PMI manifatturiere che vogliono rafforzare la propria forza lavoro, costruire partenariati con le scuole e progettare programmi efficaci di apprendistato e sviluppo dei talenti.",
+      "included": "Cosa è incluso",
+      "features": {
+        "0": "Moduli online a ritmo libero pensati per i Learning Expert delle PMI e per i titolari",
+        "1": "Modelli pratici e documenti pronti all'uso (accordi, schede di valutazione)",
+        "2": "Casi di studio di aziende partner del consorzio in tutta Europa",
+        "3": "Sessioni di domande e risposte dal vivo con i Learning Expert (trimestrali)",
+        "4": "Attestato di completamento per ogni modulo"
+      }
+    }
   }
 }

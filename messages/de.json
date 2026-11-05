@@ -813,5 +813,210 @@
       "unavailable": "Die Übersetzung ist derzeit nicht verfügbar.",
       "failed": "Übersetzung fehlgeschlagen. Bitte erneut versuchen."
     }
+  },
+  "schoolsArea": {
+    "index": {
+      "meta": "Angebote für Schulen",
+      "badge": "Bereich Schulen",
+      "title": "Angebote für Schulen & Berufsbildungsanbieter",
+      "intro": "Ein eigener Bereich für Berufsschulen, technische Hochschulen und Ausbildungszentren, um sich mit Fachkollegen zu vernetzen, Ressourcen zur beruflichen Weiterentwicklung zu nutzen und bei Curriculum-Trends vorn zu bleiben.",
+      "registerCta": "Als Schule registrieren",
+      "signIn": "Bereits registriert? Anmelden",
+      "access": "Zum Angebot",
+      "registerToAccess": "Zum Zugang als Schule registrieren",
+      "s": {
+        "networking": {
+          "title": "Schulnetzwerk",
+          "desc": "Vernetzen Sie sich mit anderen Schulen, Berufsbildungszentren und Lehrkräften. Teilen Sie Praxiserfahrungen, erkunden Sie Kooperationen und bauen Sie ein berufliches Austauschnetzwerk auf."
+        },
+        "staff": {
+          "title": "Fortbildung für Lehrkräfte & Personal",
+          "desc": "Ressourcen, Webinare, Möglichkeiten für Betriebsbesuche und Schulungen zur Beratungsmethodik für Schulpersonal, das im arbeitsplatzbasierten Lernen und im Dialog Schule–Unternehmen tätig ist."
+        },
+        "observatory": {
+          "title": "Curriculum-Observatorium",
+          "desc": "Verfolgen Sie nationale und internationale gute Praxis, Curriculum-Innovationen und neue Kompetenzmodelle. Nutzen Sie regelmäßige Berichte und Innovations-Toolkits."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Schulnetzwerk",
+      "badge": "Bereich Schulen · Netzwerk",
+      "title": "Schulnetzwerk",
+      "intro": "Vernetzen Sie sich mit Berufsschulen und technischen Einrichtungen in Italien und Europa. Durchsuchen Sie das Schulverzeichnis, tauschen Sie gute Praxis aus und nehmen Sie an gemeinsamen Veranstaltungen teil.",
+      "directory": "Schulverzeichnis",
+      "viewFull": "Vollständiges Verzeichnis ansehen →",
+      "eventsTitle": "Kommende Schulveranstaltungen",
+      "noEvents": "Keine Veranstaltungen geplant.",
+      "online": "Online",
+      "registered": "{count} angemeldet",
+      "viewDetails": "Details ansehen →",
+      "allEvents": "Alle Veranstaltungen →"
+    },
+    "observatory": {
+      "meta": "Curriculum-Observatorium",
+      "badge": "Bereich Schulen · Observatorium",
+      "title": "Curriculum-Observatorium",
+      "intro": "Verfolgen Sie nationale und internationale gute Praxis, didaktische Innovationen, neue Kompetenzmodelle und Curriculum-Trends im Maschinenbau und in der Fertigung.",
+      "pillars": {
+        "0": {
+          "title": "Internationales Monitoring",
+          "desc": "Verfolgen Sie Entwicklungen bei Curricula und Berufsbildungspolitik in den EU-Partnerländern und darüber hinaus."
+        },
+        "1": {
+          "title": "Kompetenz-Vorausschau",
+          "desc": "Frühwarnung vor neuem Kompetenzbedarf auf Grundlage von Branchenumfragen und Marktinformationen."
+        },
+        "2": {
+          "title": "Innovations-Toolkit",
+          "desc": "Sofort einsetzbare Werkzeuge und Methoden für Curriculum-Innovation und Co-Design."
+        }
+      },
+      "cats": {
+        "0": "Nationale gute Praxis",
+        "1": "Internationale Benchmarks",
+        "2": "Neue Kompetenzmodelle"
+      },
+      "items": {
+        "0": {
+          "title": "Das italienische ITS-Modell: Technische Ausbildung nach dem Schulabschluss",
+          "tags": {
+            "0": "ITS",
+            "1": "nach dem Schulabschluss",
+            "2": "Mechanik"
+          }
+        },
+        "1": {
+          "title": "Rahmen für curriculare Praktika: aktualisierte Leitlinien",
+          "tags": {
+            "0": "Curriculare Praktika",
+            "1": "WBL",
+            "2": "Berufsbildung"
+          }
+        },
+        "2": {
+          "title": "Das deutsche duale Ausbildungssystem: Kennzahlen 2024",
+          "tags": {
+            "0": "duales System",
+            "1": "Ausbildung",
+            "2": "Benchmark"
+          }
+        },
+        "3": {
+          "title": "Der Schweizer Qualitätsrahmen der Berufsbildung: Lehren für EU-Partner",
+          "tags": {
+            "0": "Qualität",
+            "1": "Berufsbildung",
+            "2": "Benchmark"
+          }
+        },
+        "4": {
+          "title": "Industrie-4.0-Kompetenzen für Absolventen der Berufsbildung",
+          "tags": {
+            "0": "Industrie 4.0",
+            "1": "digitale Kompetenzen",
+            "2": "Kompetenzen"
+          }
+        },
+        "5": {
+          "title": "Kompetenzrahmen für grüne Fertigung",
+          "tags": {
+            "0": "grüne Kompetenzen",
+            "1": "Nachhaltigkeit",
+            "2": "Fertigung"
+          }
+        }
+      },
+      "countries": {
+        "Italy": "Italien",
+        "Germany": "Deutschland",
+        "Switzerland": "Schweiz",
+        "EU": "EU"
+      },
+      "readMore": "Mehr lesen",
+      "reportsTitle": "Regelmäßige Berichte des Observatoriums",
+      "reportsText": "Das Observatorium veröffentlicht jährliche Berichte zu Curriculum-Trends, Kompetenzbedarf und Innovations-Benchmarks. Die Berichte stehen allen registrierten Schulmitgliedern zur Verfügung."
+    },
+    "staff": {
+      "meta": "Personalentwicklung",
+      "badge": "Bereich Schulen · Personalentwicklung",
+      "title": "Fortbildung für Lehrkräfte & Personal",
+      "intro": "Ressourcen, Webinare und Veranstaltungen, die Schulpersonal dabei unterstützen, Kompetenzen für eine wirksame Zusammenarbeit zwischen Schule und Unternehmen, die Koordination des arbeitsplatzbasierten Lernens und Curriculum-Innovation zu entwickeln.",
+      "empty": "Es werden gerade Materialien hinzugefügt. Schauen Sie bald wieder vorbei.",
+      "eventsTitle": "Kommende Veranstaltungen für Schulen",
+      "noEvents": "Keine Veranstaltungen geplant.",
+      "online": "Online",
+      "guides": "Interaktive Leitfäden",
+      "topicsTitle": "Behandelte Themen",
+      "topics": {
+        "0": "Betriebsbesuche",
+        "1": "Virtuelle Rundgänge",
+        "2": "WBL-Koordination",
+        "3": "Planung curricularer Praktika",
+        "4": "Gastvorträge von Experten",
+        "5": "Technologische Trends",
+        "6": "Beratungsmethodik",
+        "7": "Curriculum-Innovation",
+        "8": "Internationale Praxis"
+      },
+      "ctaTitle": "Bereit für bessere Partnerschaften",
+      "ctaText": "Vervollständigen Sie Ihr Organisationsprofil und vernetzen Sie sich mit Fertigungs-KMU in Ihrer Region, um gemeinsam Ausbildungswege zu entwickeln.",
+      "browse": "Unternehmen durchsuchen →",
+      "coDesign": "Programm gemeinsam gestalten",
+      "noMatch": "Für diese Kategorie gibt es noch keine Materialien.",
+      "openResource": "Ressource öffnen"
+    }
+  },
+  "smesArea": {
+    "index": {
+      "meta": "Angebote für KMU",
+      "badge": "Bereich KMU-Angebote",
+      "title": "Angebote für Unternehmen & KMU",
+      "intro": "Ein eigener Bereich für Fertigungsunternehmen, KMU und Weiterbildungsanbieter zur Vernetzung und zum Aufbau von Learning-Expert-Kompetenzen.",
+      "registerCta": "Als Unternehmen registrieren",
+      "signIn": "Bereits registriert? Anmelden",
+      "access": "Zum Angebot",
+      "registerToAccess": "Zum Zugang als Unternehmen registrieren",
+      "badgeMembers": "Mitglieder",
+      "badgeCompanies": "Nur Unternehmen",
+      "s": {
+        "networking": {
+          "title": "KMU-Netzwerk",
+          "desc": "Vernetzen Sie sich mit anderen KMU, Bildungsanbietern, Schulen und Akteuren der Branche. Durchsuchen Sie das Verzeichnis, senden Sie Kooperationsanfragen und nehmen Sie an Veranstaltungen teil."
+        },
+        "coaching": {
+          "title": "Learning-Expert-Coaching für die Aufnahme von Lernenden",
+          "desc": "Selbstlernmodule für Unternehmensmitarbeitende, wie Auszubildende und Praktikanten wirksam aufgenommen werden – von der Einarbeitung über die WBL-Koordination bis zur internen Betreuung."
+        }
+      }
+    },
+    "networking": {
+      "meta": "KMU-Netzwerk",
+      "badge": "KMU-Angebote · Netzwerk",
+      "title": "KMU-Netzwerk",
+      "intro": "Vernetzen Sie sich mit Fertigungsunternehmen, Bildungsanbietern und Akteuren der Branche. Durchsuchen Sie das Unternehmensverzeichnis, senden Sie Kooperationsanfragen und nehmen Sie an kommenden Veranstaltungen teil.",
+      "directory": "Unternehmensverzeichnis",
+      "viewFull": "Vollständiges Verzeichnis ansehen →",
+      "eventsTitle": "Kommende Networking-Veranstaltungen",
+      "noEvents": "Keine Veranstaltungen geplant.",
+      "online": "Online",
+      "registered": "{count} angemeldet",
+      "allEvents": "Alle Veranstaltungen →",
+      "register": "Anmelden →"
+    },
+    "coaching": {
+      "meta": "Learning-Expert-Coaching & Schulung",
+      "badge": "KMU-Angebote · Learning-Expert-Coaching",
+      "title": "Learning-Expert-Coaching & Schulung",
+      "intro": "Praktische Orientierung für Fertigungs-KMU, die ihre Belegschaft stärken, Schulpartnerschaften aufbauen und wirksame Ausbildungs- und Talententwicklungsprogramme gestalten wollen.",
+      "included": "Was enthalten ist",
+      "features": {
+        "0": "Online-Module im eigenen Tempo für Learning Experts in KMU und Inhaber-Unternehmer",
+        "1": "Praktische Vorlagen und sofort einsetzbare Dokumente (Vereinbarungen, Bewertungsbögen)",
+        "2": "Fallstudien von Partnerunternehmen des Konsortiums aus ganz Europa",
+        "3": "Live-Fragerunden mit Learning Experts (vierteljährlich)",
+        "4": "Teilnahmebescheinigung für jedes Modul"
+      }
+    }
   }
 }

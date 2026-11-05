@@ -813,5 +813,210 @@
       "unavailable": "Preklad momentálne nie je k dispozícii.",
       "failed": "Preklad zlyhal. Skúste to znova."
     }
+  },
+  "schoolsArea": {
+    "index": {
+      "meta": "Služby pre školy",
+      "badge": "Oblasť pre školy",
+      "title": "Služby pre školy a poskytovateľov odborného vzdelávania",
+      "intro": "Vyhradený priestor pre odborné školy, technické školy a vzdelávacie centrá, kde sa môžu spájať s kolegami, využívať zdroje na profesijný rozvoj a držať krok s trendmi v učebných osnovách.",
+      "registerCta": "Registrovať sa ako škola",
+      "signIn": "Už ste registrovaní? Prihláste sa",
+      "access": "Prejsť na službu",
+      "registerToAccess": "Pre prístup sa zaregistrujte ako škola",
+      "s": {
+        "networking": {
+          "title": "Sieťovanie škôl",
+          "desc": "Spojte sa s inými školami, centrami odborného vzdelávania a učiteľmi. Zdieľajte postupy, hľadajte spoluprácu a budujte sieť profesijnej výmeny."
+        },
+        "staff": {
+          "title": "Rozvoj učiteľov a zamestnancov",
+          "desc": "Zdroje, webináre, možnosti návštev firiem a školenia metodiky poradenstva pre zamestnancov škôl zapojených do učenia sa prácou a dialógu škola–podnik."
+        },
+        "observatory": {
+          "title": "Observatórium vzdelávacích osnov",
+          "desc": "Sledujte národné a medzinárodné osvedčené postupy, inovácie v učebných osnovách a nové modely kompetencií. Získajte prístup k pravidelným správam a súpravám nástrojov pre inovácie."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Sieťovanie škôl",
+      "badge": "Oblasť pre školy · Sieťovanie",
+      "title": "Sieťovanie škôl",
+      "intro": "Spojte sa s odbornými školami a technickými inštitúciami v Taliansku a v Európe. Prezrite si adresár škôl, vymieňajte si osvedčené postupy a zapojte sa do spoločných podujatí.",
+      "directory": "Adresár škôl",
+      "viewFull": "Zobraziť celý adresár →",
+      "eventsTitle": "Nadchádzajúce podujatia pre školy",
+      "noEvents": "Nie sú naplánované žiadne podujatia.",
+      "online": "Online",
+      "registered": "{count} registrovaných",
+      "viewDetails": "Zobraziť podrobnosti →",
+      "allEvents": "Všetky podujatia →"
+    },
+    "observatory": {
+      "meta": "Observatórium vzdelávacích osnov",
+      "badge": "Oblasť pre školy · Observatórium",
+      "title": "Observatórium vzdelávacích osnov",
+      "intro": "Sledujte národné a medzinárodné osvedčené postupy, inovácie vo vyučovaní, nové modely kompetencií a trendy v učebných osnovách v odbore strojárstva a výroby.",
+      "pillars": {
+        "0": {
+          "title": "Medzinárodné monitorovanie",
+          "desc": "Sledujte vývoj učebných osnov a politík odborného vzdelávania v partnerských krajinách EÚ i mimo nej."
+        },
+        "1": {
+          "title": "Predvídanie zručností",
+          "desc": "Včasné upozornenia na nové požiadavky na zručnosti z prieskumov v odvetví a sektorových analýz."
+        },
+        "2": {
+          "title": "Súprava nástrojov pre inovácie",
+          "desc": "Hotové nástroje a metodiky pre inováciu učebných osnov a spoločné navrhovanie."
+        }
+      },
+      "cats": {
+        "0": "Národné osvedčené postupy",
+        "1": "Medzinárodné referenčné porovnania",
+        "2": "Nové modely kompetencií"
+      },
+      "items": {
+        "0": {
+          "title": "Taliansky model ITS: technické vzdelávanie po maturite",
+          "tags": {
+            "0": "ITS",
+            "1": "po maturite",
+            "2": "strojárstvo"
+          }
+        },
+        "1": {
+          "title": "Rámec curriculárnych stáží: aktualizované usmernenia",
+          "tags": {
+            "0": "Curriculárne stáže",
+            "1": "WBL",
+            "2": "OVP"
+          }
+        },
+        "2": {
+          "title": "Nemecký systém duálneho učňovského vzdelávania: kľúčové ukazovatele 2024",
+          "tags": {
+            "0": "duálny systém",
+            "1": "učňovstvo",
+            "2": "referenčné porovnanie"
+          }
+        },
+        "3": {
+          "title": "Švajčiarsky rámec kvality odborného vzdelávania: poznatky pre partnerov z EÚ",
+          "tags": {
+            "0": "kvalita",
+            "1": "OVP",
+            "2": "referenčné porovnanie"
+          }
+        },
+        "4": {
+          "title": "Kompetencie Priemyslu 4.0 pre absolventov odborného vzdelávania",
+          "tags": {
+            "0": "Priemysel 4.0",
+            "1": "digitálne zručnosti",
+            "2": "kompetencie"
+          }
+        },
+        "5": {
+          "title": "Rámec zručností pre zelenú výrobu",
+          "tags": {
+            "0": "zelené zručnosti",
+            "1": "udržateľnosť",
+            "2": "výroba"
+          }
+        }
+      },
+      "countries": {
+        "Italy": "Taliansko",
+        "Germany": "Nemecko",
+        "Switzerland": "Švajčiarsko",
+        "EU": "EÚ"
+      },
+      "readMore": "Čítať viac",
+      "reportsTitle": "Pravidelné správy observatória",
+      "reportsText": "Observatórium zverejňuje výročné správy, ktoré zhŕňajú trendy v učebných osnovách, požiadavky na zručnosti a referenčné hodnoty inovácií. Správy sú dostupné všetkým registrovaným členom z radov škôl."
+    },
+    "staff": {
+      "meta": "Rozvoj zamestnancov",
+      "badge": "Oblasť pre školy · Rozvoj zamestnancov",
+      "title": "Rozvoj učiteľov a zamestnancov",
+      "intro": "Zdroje, webináre a podujatia, ktoré podporujú zamestnancov škôl pri rozvoji zručností pre účinnú spoluprácu školy a podniku, koordináciu učenia sa prácou a inovácie v učebných osnovách.",
+      "empty": "Zdroje sa pridávajú. Skúste to čoskoro znova.",
+      "eventsTitle": "Nadchádzajúce podujatia pre školy",
+      "noEvents": "Nie sú naplánované žiadne podujatia.",
+      "online": "Online",
+      "guides": "Interaktívni sprievodcovia",
+      "topicsTitle": "Pokryté témy",
+      "topics": {
+        "0": "Návštevy firiem",
+        "1": "Virtuálne prehliadky",
+        "2": "Koordinácia WBL",
+        "3": "Plánovanie curriculárnych stáží",
+        "4": "Prednášky hosťujúcich odborníkov",
+        "5": "Technologické trendy",
+        "6": "Metodika poradenstva",
+        "7": "Inovácia učebných osnov",
+        "8": "Medzinárodné postupy"
+      },
+      "ctaTitle": "Ste pripravení budovať lepšie partnerstvá",
+      "ctaText": "Doplňte profil svojej organizácie a spojte sa s výrobnými MSP vo svojom regióne, aby ste mohli začať spoločne navrhovať vzdelávacie dráhy.",
+      "browse": "Prehľadať firmy →",
+      "coDesign": "Spoločne navrhnúť program",
+      "noMatch": "Tejto kategórii zatiaľ nezodpovedajú žiadne zdroje.",
+      "openResource": "Otvoriť zdroj"
+    }
+  },
+  "smesArea": {
+    "index": {
+      "meta": "Služby pre MSP",
+      "badge": "Oblasť služieb pre MSP",
+      "title": "Služby pre firmy a MSP",
+      "intro": "Vyhradený priestor pre výrobné firmy, MSP a poskytovateľov ďalšieho vzdelávania, kde sa môžu spájať a rozvíjať kapacity Learning Expertov.",
+      "registerCta": "Registrovať sa ako firma",
+      "signIn": "Už ste registrovaní? Prihláste sa",
+      "access": "Prejsť na službu",
+      "registerToAccess": "Pre prístup sa zaregistrujte ako firma",
+      "badgeMembers": "Členovia",
+      "badgeCompanies": "Iba pre firmy",
+      "s": {
+        "networking": {
+          "title": "Sieťovanie MSP",
+          "desc": "Spojte sa s inými MSP, vzdelávacími organizáciami, školami a partnermi z odvetvia. Prezrite si adresár, posielajte žiadosti o spoluprácu a zapojte sa do podujatí."
+        },
+        "coaching": {
+          "title": "Koučing Learning Expertov pre prijímanie učiacich sa",
+          "desc": "Samoštúdiové moduly pre zamestnancov firiem o tom, ako účinne prijímať učňov a stážistov – od zaškolenia cez koordináciu WBL až po interné tútorstvo."
+        }
+      }
+    },
+    "networking": {
+      "meta": "Sieťovanie MSP",
+      "badge": "Služby pre MSP · Sieťovanie",
+      "title": "Sieťovanie MSP",
+      "intro": "Spojte sa s výrobnými firmami, poskytovateľmi vzdelávania a partnermi z odvetvia. Prezrite si adresár firiem, posielajte žiadosti o spoluprácu a zapojte sa do nadchádzajúcich podujatí.",
+      "directory": "Adresár firiem",
+      "viewFull": "Zobraziť celý adresár →",
+      "eventsTitle": "Nadchádzajúce networkingové podujatia",
+      "noEvents": "Nie sú naplánované žiadne podujatia.",
+      "online": "Online",
+      "registered": "{count} registrovaných",
+      "allEvents": "Všetky podujatia →",
+      "register": "Zaregistrovať sa →"
+    },
+    "coaching": {
+      "meta": "Koučing a školenia pre Learning Expertov",
+      "badge": "Služby pre MSP · Koučing Learning Expertov",
+      "title": "Koučing a školenia pre Learning Expertov",
+      "intro": "Praktické poradenstvo pre výrobné MSP, ktoré chcú posilniť svoju pracovnú silu, budovať partnerstvá so školami a navrhovať účinné programy učňovstva a rozvoja talentov.",
+      "included": "Čo je zahrnuté",
+      "features": {
+        "0": "Online moduly vo vlastnom tempe určené pre Learning Expertov MSP a majiteľov-prevádzkovateľov",
+        "1": "Praktické šablóny a hotové dokumenty (dohody, hodnotiace formuláre)",
+        "2": "Prípadové štúdie od partnerských firiem konzorcia z celej Európy",
+        "3": "Živé relácie otázok a odpovedí s Learning Expertmi (štvrťročne)",
+        "4": "Osvedčenie o absolvovaní každého modulu"
+      }
+    }
   }
 }

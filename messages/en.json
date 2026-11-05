@@ -814,5 +814,210 @@
       "unavailable": "Translation is not available right now.",
       "failed": "Translation failed. Please try again."
     }
+  },
+  "schoolsArea": {
+    "index": {
+      "meta": "School Services",
+      "badge": "Schools Area",
+      "title": "Services for Schools & VET Providers",
+      "intro": "A dedicated space for VET schools, technical colleges, and training centres to network with peers, access professional development resources, and stay ahead of curriculum trends.",
+      "registerCta": "Register as School",
+      "signIn": "Already registered? Sign in",
+      "access": "Access Service",
+      "registerToAccess": "Register as School to access",
+      "s": {
+        "networking": {
+          "title": "School Networking",
+          "desc": "Connect with other schools, VET centres, and teachers. Share practices, explore collaboration, and build a professional exchange network."
+        },
+        "staff": {
+          "title": "Teacher & Staff Development",
+          "desc": "Resources, webinars, company visit opportunities, and guidance methodology training for school staff involved in WBL and school-enterprise dialogue."
+        },
+        "observatory": {
+          "title": "Curriculum Educational Observatory",
+          "desc": "Monitor national and international best practices, curriculum innovations, and emerging competency models. Access periodic reports and innovation toolkits."
+        }
+      }
+    },
+    "networking": {
+      "meta": "School Networking",
+      "badge": "Schools Area · Networking",
+      "title": "School Networking",
+      "intro": "Connect with VET schools and technical institutions across Italy and Europe. Explore the school directory, exchange best practices, and join collaborative events.",
+      "directory": "School Directory",
+      "viewFull": "View Full Directory →",
+      "eventsTitle": "Upcoming School Events",
+      "noEvents": "No events scheduled.",
+      "online": "Online",
+      "registered": "{count} registered",
+      "viewDetails": "View Details →",
+      "allEvents": "All Events →"
+    },
+    "observatory": {
+      "meta": "Curriculum Educational Observatory",
+      "badge": "Schools Area · Observatory",
+      "title": "Curriculum Educational Observatory",
+      "intro": "Monitor national and international best practices, teaching innovations, emerging competency models, and curriculum trends in the mechanical engineering and manufacturing sector.",
+      "pillars": {
+        "0": {
+          "title": "International Monitoring",
+          "desc": "Track curriculum and VET policy developments across EU partner countries and beyond."
+        },
+        "1": {
+          "title": "Skills Foresight",
+          "desc": "Early warning on emerging skills demands from industry surveys and sector intelligence."
+        },
+        "2": {
+          "title": "Innovation Toolkit",
+          "desc": "Ready-to-use tools and methodologies for curriculum innovation and co-design."
+        }
+      },
+      "cats": {
+        "0": "National Best Practices",
+        "1": "International Benchmarks",
+        "2": "Emerging Competency Models"
+      },
+      "items": {
+        "0": {
+          "title": "Italian ITS Model: Post-Diploma Technical Education",
+          "tags": {
+            "0": "ITS",
+            "1": "post-diploma",
+            "2": "mechanics"
+          }
+        },
+        "1": {
+          "title": "Curricular Internships Work Placement Framework: Updated Guidelines",
+          "tags": {
+            "0": "Curricular Internships",
+            "1": "WBL",
+            "2": "VET"
+          }
+        },
+        "2": {
+          "title": "German Dual Apprenticeship System: Key Metrics 2024",
+          "tags": {
+            "0": "dual system",
+            "1": "apprenticeship",
+            "2": "benchmark"
+          }
+        },
+        "3": {
+          "title": "Swiss VET Quality Framework: Lessons for EU Partners",
+          "tags": {
+            "0": "quality",
+            "1": "VET",
+            "2": "benchmark"
+          }
+        },
+        "4": {
+          "title": "Industry 4.0 Competencies for VET Graduates",
+          "tags": {
+            "0": "Industry 4.0",
+            "1": "digital skills",
+            "2": "competencies"
+          }
+        },
+        "5": {
+          "title": "Green Manufacturing Skills Framework",
+          "tags": {
+            "0": "green skills",
+            "1": "sustainability",
+            "2": "manufacturing"
+          }
+        }
+      },
+      "countries": {
+        "Italy": "Italy",
+        "Germany": "Germany",
+        "Switzerland": "Switzerland",
+        "EU": "EU"
+      },
+      "readMore": "Read more",
+      "reportsTitle": "Periodic Observatory Reports",
+      "reportsText": "The observatory publishes annual reports summarising curriculum trends, skills demands, and innovation benchmarks. Reports are available to all registered school members."
+    },
+    "staff": {
+      "meta": "Staff Development",
+      "badge": "Schools Area · Staff Development",
+      "title": "Teacher & Staff Development",
+      "intro": "Resources, webinars, and events to support school staff in developing skills for effective school-enterprise collaboration, work-based learning coordination, and curriculum innovation.",
+      "empty": "Resources are being added. Check back soon.",
+      "eventsTitle": "Upcoming Events for Schools",
+      "noEvents": "No events scheduled.",
+      "online": "Online",
+      "guides": "Interactive Guides",
+      "topicsTitle": "Topics Covered",
+      "topics": {
+        "0": "Company visits",
+        "1": "Virtual tours",
+        "2": "WBL coordination",
+        "3": "Curricular Internships planning",
+        "4": "Expert guest lectures",
+        "5": "Technological trends",
+        "6": "Guidance methodology",
+        "7": "Curriculum innovation",
+        "8": "International practices"
+      },
+      "ctaTitle": "Ready to Build Better Partnership",
+      "ctaText": "Complete your organisation profile and connect with manufacturing SMEs in your region to start co-designing training pathways.",
+      "browse": "Browse Companies →",
+      "coDesign": "Co-Design a Programme",
+      "noMatch": "No resources match this category yet.",
+      "openResource": "Open Resource"
+    }
+  },
+  "smesArea": {
+    "index": {
+      "meta": "SME Services",
+      "badge": "SME Services Area",
+      "title": "Services for Companies & SMEs",
+      "intro": "A dedicated space for manufacturing companies, SMEs, and continuing education providers to network and develop Learning Expert capacities.",
+      "registerCta": "Register as Company",
+      "signIn": "Already registered? Sign in",
+      "access": "Access Service",
+      "registerToAccess": "Register as Company to access",
+      "badgeMembers": "Members",
+      "badgeCompanies": "Companies Only",
+      "s": {
+        "networking": {
+          "title": "SME Networking",
+          "desc": "Connect with other SMEs, training organisations, schools, and sector stakeholders. Browse the directory, send collaboration requests, and join events."
+        },
+        "coaching": {
+          "title": "Learning Expert Coaching for Hosting Learners",
+          "desc": "Self-learning modules for company staff on how to host apprentices and interns effectively — from onboarding to WBL coordination and internal tutoring."
+        }
+      }
+    },
+    "networking": {
+      "meta": "SME Networking",
+      "badge": "SME Services · Networking",
+      "title": "SME Networking",
+      "intro": "Connect with manufacturing companies, training providers, and sector stakeholders. Explore the company directory, send collaboration requests, and join upcoming events.",
+      "directory": "Company Directory",
+      "viewFull": "View Full Directory →",
+      "eventsTitle": "Upcoming Networking Events",
+      "noEvents": "No events scheduled.",
+      "online": "Online",
+      "registered": "{count} registered",
+      "allEvents": "All Events →",
+      "register": "Register →"
+    },
+    "coaching": {
+      "meta": "Learning Expert Coaching & Training",
+      "badge": "SME Services · Learning Expert Coaching",
+      "title": "Learning Expert Coaching & Training",
+      "intro": "Practical guidance for manufacturing SMEs looking to strengthen their workforce, build school partnerships, and design effective apprenticeship and talent development programmes.",
+      "included": "What's Included",
+      "features": {
+        "0": "Self-paced online modules designed for SME Learning Experts and owner-operators",
+        "1": "Practical templates and ready-to-use documents (agreements, evaluation forms)",
+        "2": "Case studies from consortium partner companies across Europe",
+        "3": "Live Q&A sessions with Learning Experts (quarterly)",
+        "4": "Certificate of completion for each module"
+      }
+    }
   }
 }

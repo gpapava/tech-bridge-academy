@@ -8,10 +8,18 @@ import { Badge } from "@/components/ui/Badge";
 import { StaffResourceList } from "@/components/schools/StaffResourceList";
 import Link from "next/link";
 import { eduWidgets } from "@/data/edu-widgets";
+import { getLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
-export const metadata = { title: "Staff Development" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("schoolsArea.staff");
+  return { title: t("meta") };
+}
 
 export default async function StaffDevelopmentPage() {
+  const t = await getTranslations("schoolsArea.staff");
+  const locale = await getLocale();
   const session = await getSession();
   if (!session || (session.user.role !== "SCHOOL" && session.user.role !== "ADMIN")) {
     redirect("/dashboard");
@@ -42,11 +50,11 @@ export default async function StaffDevelopmentPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm text-blue-200 mb-6">
                 <BookOpen className="h-4 w-4" />
-                Schools Area · Staff Development
+                {t("badge")}
               </div>
-              <h1 className="text-3xl font-bold text-white mb-3">Teacher &amp; Staff Development</h1>
+              <h1 className="text-3xl font-bold text-white mb-3">{t("title")}</h1>
               <p className="text-blue-100 leading-relaxed">
-                Resources, webinars, and events to support school staff in developing skills for effective school-enterprise collaboration, work-based learning coordination, and curriculum innovation.
+                {t("intro")}
               </p>
             </div>
           </div>
@@ -59,7 +67,7 @@ export default async function StaffDevelopmentPage() {
               {resources.length === 0 ? (
                 <div className="text-center py-16 text-slate-400">
                   <BookOpen className="h-10 w-10 mx-auto mb-3 text-slate-200" />
-                  Resources are being added. Check back soon.
+                  {t("empty")}
                 </div>
               ) : (
                 <StaffResourceList resources={resources} />
@@ -71,18 +79,18 @@ export default async function StaffDevelopmentPage() {
               <div className="card p-5 mb-5">
                 <h3 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                   <Calendar className="h-5 w-5 text-brand-600" />
-                  Upcoming Events for Schools
+                  {t("eventsTitle")}
                 </h3>
                 {events.length === 0 ? (
-                  <p className="text-sm text-slate-400">No events scheduled.</p>
+                  <p className="text-sm text-slate-400">{t("noEvents")}</p>
                 ) : (
                   <div className="space-y-3">
                     {events.map((ev) => (
                       <div key={ev.id} className="rounded-lg bg-slate-50 border border-slate-100 p-3">
                         <p className="text-sm font-medium text-slate-800">{ev.title}</p>
                         <p className="text-xs text-slate-400 mt-1">
-                          {new Date(ev.startDate).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}
-                          {ev.isVirtual ? " · Online" : ev.location ? ` · ${ev.location}` : ""}
+                          {new Date(ev.startDate).toLocaleDateString(locale, { day: "numeric", month: "long" })}
+                          {ev.isVirtual ? ` · ${t("online")}` : ev.location ? ` · ${ev.location}` : ""}
                         </p>
                       </div>
                     ))}
@@ -93,7 +101,7 @@ export default async function StaffDevelopmentPage() {
               <div className="card p-5 mb-5">
                 <h3 className="font-semibold text-slate-900 mb-3 flex items-center gap-2">
                   <BookOpen className="h-5 w-5 text-brand-600" />
-                  Interactive Guides
+                  {t("guides")}
                 </h3>
                 <ul className="space-y-2">
                   {eduWidgets
@@ -109,14 +117,10 @@ export default async function StaffDevelopmentPage() {
               </div>
 
               <div className="card p-5 bg-blue-50 border-blue-100">
-                <h3 className="font-semibold text-slate-900 mb-2">Topics Covered</h3>
+                <h3 className="font-semibold text-slate-900 mb-2">{t("topicsTitle")}</h3>
                 <div className="flex flex-wrap gap-2">
-                  {[
-                    "Company visits", "Virtual tours", "WBL coordination",
-                    "Curricular Internships planning", "Expert guest lectures", "Technological trends",
-                    "Guidance methodology", "Curriculum innovation", "International practices",
-                  ].map((t) => (
-                    <Badge key={t} variant="blue" className="text-xs">{t}</Badge>
+                  {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+                    <Badge key={i} variant="blue" className="text-xs">{t(`topics.${i}`)}</Badge>
                   ))}
                 </div>
               </div>
@@ -126,16 +130,16 @@ export default async function StaffDevelopmentPage() {
           {/* CTA */}
           <div className="rounded-2xl bg-gradient-to-br from-blue-800 to-blue-950 p-8 text-center mt-12">
             <Users className="h-10 w-10 text-blue-300 mx-auto mb-4" />
-            <h2 className="text-xl font-bold text-white mb-2">Ready to Build Better Partnership</h2>
+            <h2 className="text-xl font-bold text-white mb-2">{t("ctaTitle")}</h2>
             <p className="text-blue-200 text-sm max-w-lg mx-auto leading-relaxed mb-6">
-              Complete your organisation profile and connect with manufacturing SMEs in your region to start co-designing training pathways.
+              {t("ctaText")}
             </p>
             <div className="flex items-center justify-center gap-4 flex-wrap">
               <Link href="/bridge/profiles?orgType=COMPANY" className="btn-accent">
-                Browse Companies →
+                {t("browse")}
               </Link>
               <Link href="/bridge/co-design" className="btn-secondary bg-white/10 text-white border-white/20 hover:bg-white/20">
-                Co-Design a Programme
+                {t("coDesign")}
               </Link>
             </div>
           </div>
