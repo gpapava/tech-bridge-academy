@@ -6,13 +6,16 @@ import { Badge } from "@/components/ui/Badge";
 import { ArrowLeft, Calendar } from "lucide-react";
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
+import { getTranslations } from "next-intl/server";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
   const post = await prisma.newsPost.findUnique({ where: { id: params.id }, select: { title: true } });
-  return { title: post?.title ?? "News Article" };
+  const t = await getTranslations("pages.news");
+  return { title: post?.title ?? t("fallbackTitle") };
 }
 
 export default async function NewsDetailPage({ params }: { params: { id: string } }) {
+  const t = await getTranslations("pages.news");
   const post = await prisma.newsPost.findUnique({
     where: { id: params.id, isPublished: true },
   });
@@ -26,13 +29,13 @@ export default async function NewsDetailPage({ params }: { params: { id: string 
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <Link href="/news" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
             <ArrowLeft className="h-4 w-4" />
-            Back to News
+            {t("back")}
           </Link>
 
           <div className="card p-8 lg:p-10">
             {/* Tags */}
             <div className="flex flex-wrap gap-2 mb-5">
-              {post.tags.map((t) => <Badge key={t} variant="blue">{t}</Badge>)}
+              {post.tags.map((tag) => <Badge key={tag} variant="blue">{tag}</Badge>)}
             </div>
 
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">
@@ -63,7 +66,7 @@ export default async function NewsDetailPage({ params }: { params: { id: string 
 
           <div className="mt-8 text-center">
             <Link href="/news" className="btn-secondary">
-              ← All News
+              {t("allNews")}
             </Link>
           </div>
         </div>

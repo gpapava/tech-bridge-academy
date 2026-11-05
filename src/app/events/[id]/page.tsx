@@ -8,14 +8,18 @@ import { Calendar, MapPin, Video, Users, Clock, ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { formatDateTime } from "@/lib/utils";
 import EventRegisterButton from "./EventRegisterButton";
+import { getTranslations } from "next-intl/server";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
   const event = await prisma.event.findUnique({ where: { id: params.id }, select: { title: true } });
-  return { title: event?.title ?? "Event" };
+  const t = await getTranslations("pages.events");
+  return { title: event?.title ?? t("fallbackTitle") };
 }
 
 export default async function EventDetailPage({ params }: { params: { id: string } }) {
   const session = await getSession();
+  const t = await getTranslations("pages.events");
+  const typeLabel = (type: string) => (t.has(`types.${type}`) ? t(`types.${type}`) : type);
 
   const event = await prisma.event.findUnique({
     where: { id: params.id, isPublished: true },
@@ -39,17 +43,17 @@ export default async function EventDetailPage({ params }: { params: { id: string
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <Link href="/events" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
             <ArrowLeft className="h-4 w-4" />
-            Back to Events
+            {t("back")}
           </Link>
 
           <div className="card p-8">
             <div className="flex flex-wrap items-center gap-2 mb-4">
-              <Badge variant="blue">{event.eventType}</Badge>
+              <Badge variant="blue">{typeLabel(event.eventType)}</Badge>
               {event.isVirtual
-                ? <Badge variant="teal"><Video className="h-3 w-3 mr-1" />Online</Badge>
-                : <Badge variant="slate"><MapPin className="h-3 w-3 mr-1" />In-Person</Badge>
+                ? <Badge variant="teal"><Video className="h-3 w-3 mr-1" />{t("online")}</Badge>
+                : <Badge variant="slate"><MapPin className="h-3 w-3 mr-1" />{t("inPerson")}</Badge>
               }
-              {isPast && <Badge variant="slate">Past Event</Badge>}
+              {isPast && <Badge variant="slate">{t("pastBadge")}</Badge>}
             </div>
 
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">{event.title}</h1>
@@ -58,10 +62,10 @@ export default async function EventDetailPage({ params }: { params: { id: string
               <div className="flex items-start gap-3">
                 <Calendar className="h-5 w-5 text-brand-500 mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-slate-400 mb-0.5">Date &amp; Time</p>
+                  <p className="text-xs text-slate-400 mb-0.5">{t("dateTime")}</p>
                   <p className="text-sm font-medium text-slate-800">{formatDateTime(event.startDate)}</p>
                   {event.endDate && (
-                    <p className="text-xs text-slate-400">Until {formatDateTime(event.endDate)}</p>
+                    <p className="text-xs text-slate-400">{t("until", { date: formatDateTime(event.endDate) })}</p>
                   )}
                 </div>
               </div>
@@ -70,7 +74,7 @@ export default async function EventDetailPage({ params }: { params: { id: string
                 <div className="flex items-start gap-3">
                   <MapPin className="h-5 w-5 text-brand-500 mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-xs text-slate-400 mb-0.5">Location</p>
+                    <p className="text-xs text-slate-400 mb-0.5">{t("location")}</p>
                     <p className="text-sm font-medium text-slate-800">{event.location}</p>
                   </div>
                 </div>
@@ -80,10 +84,10 @@ export default async function EventDetailPage({ params }: { params: { id: string
                 <div className="flex items-start gap-3">
                   <Video className="h-5 w-5 text-brand-500 mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-xs text-slate-400 mb-0.5">Meeting Link</p>
+                    <p className="text-xs text-slate-400 mb-0.5">{t("meetingLink")}</p>
                     <a href={event.meetingUrl} target="_blank" rel="noopener noreferrer"
                       className="text-sm text-brand-600 hover:underline font-medium">
-                      Join Online
+                      {t("joinOnline")}
                     </a>
                   </div>
                 </div>
@@ -92,10 +96,10 @@ export default async function EventDetailPage({ params }: { params: { id: string
               <div className="flex items-start gap-3">
                 <Users className="h-5 w-5 text-brand-500 mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-xs text-slate-400 mb-0.5">Registrations</p>
+                  <p className="text-xs text-slate-400 mb-0.5">{t("registrations")}</p>
                   <p className="text-sm font-medium text-slate-800">
-                    {event._count.registrations} registered
-                    {event.capacity && ` / ${event.capacity} capacity`}
+                    {t("registered", { count: event._count.registrations })}
+                    {event.capacity && ` ${t("capacity", { count: event.capacity })}`}
                   </p>
                 </div>
               </div>
@@ -116,10 +120,10 @@ export default async function EventDetailPage({ params }: { params: { id: string
                 ) : (
                   <div className="flex items-center gap-3">
                     <Link href={`/auth/login?callbackUrl=/events/${event.id}`} className="btn-primary">
-                      Sign in to Register
+                      {t("signInToRegister")}
                     </Link>
                     <Link href="/auth/register" className="btn-secondary">
-                      Create Account
+                      {t("createAccount")}
                     </Link>
                   </div>
                 )}

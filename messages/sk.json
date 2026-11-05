@@ -1018,5 +1018,362 @@
         "4": "Osvedčenie o absolvovaní každého modulu"
       }
     }
+  },
+  "pages": {
+    "news": {
+      "meta": "Novinky",
+      "title": "Novinky a aktuality",
+      "intro": "Najnovšie správy z konzorcia TECH BRIDGE VET a z platformy Tech Bridge Academy",
+      "empty": "Zatiaľ neboli zverejnené žiadne články.",
+      "readMore": "Čítať viac",
+      "fallbackTitle": "Článok",
+      "back": "Späť na novinky",
+      "allNews": "← Všetky novinky"
+    },
+    "events": {
+      "meta": "Podujatia",
+      "title": "Kalendár podujatí",
+      "intro": "Webináre, workshopy, networkingové podujatia a stretnutia partnerov konzorcia TECH BRIDGE VET",
+      "upcoming": "Nadchádzajúce podujatia",
+      "past": "Minulé podujatia",
+      "noUpcoming": "Nie sú naplánované žiadne podujatia. Skúste to čoskoro znova!",
+      "online": "Online",
+      "inPerson": "Prezenčne",
+      "registered": "{count} registrovaných",
+      "capacity": "/ kapacita {count}",
+      "viewDetails": "Zobraziť podrobnosti",
+      "register": "Zaregistrovať sa →",
+      "fallbackTitle": "Podujatie",
+      "back": "Späť na podujatia",
+      "pastBadge": "Minulé podujatie",
+      "dateTime": "Dátum a čas",
+      "until": "Do {date}",
+      "location": "Miesto",
+      "meetingLink": "Odkaz na stretnutie",
+      "joinOnline": "Pripojiť sa online",
+      "registrations": "Registrácie",
+      "signInToRegister": "Prihláste sa a zaregistrujte sa",
+      "createAccount": "Vytvoriť účet",
+      "types": {
+        "Webinar": "Webinár",
+        "Workshop": "Workshop",
+        "Networking": "Networking",
+        "Partner Meeting": "Stretnutie partnerov",
+        "Conference": "Konferencia",
+        "Training": "Školenie"
+      },
+      "btn": {
+        "full": "Podujatie je obsadené",
+        "cancel": "Zaregistrovaný – Zrušiť",
+        "register": "Zaregistrovať sa na toto podujatie",
+        "youAre": "Ste zaregistrovaný",
+        "cancelled": "Registrácia bola zrušená.",
+        "success": "Teraz ste zaregistrovaný!",
+        "failed": "Požiadavka zlyhala",
+        "wrong": "Niečo sa pokazilo."
+      }
+    },
+    "authError": {
+      "title": "Chyba prihlásenia",
+      "Configuration": "Vyskytol sa problém s konfiguráciou servera.",
+      "AccessDenied": "Nemáte oprávnenie na prihlásenie.",
+      "Verification": "Odkaz na prihlásenie už nie je platný. Možno bol už použitý alebo vypršal.",
+      "Default": "Pri prihlasovaní došlo k chybe. Skúste to znova.",
+      "tryAgain": "Skúsiť znova",
+      "home": "Domov"
+    },
+    "dashboard": {
+      "meta": "Nástenka",
+      "welcome": "Vitajte späť, {name} 👋",
+      "fallbackName": "priateľ",
+      "roleSchool": "Účet školy / inštitúcie odborného vzdelávania",
+      "roleCompany": "Účet firmy / MSP",
+      "roleAdmin": "Účet správcu",
+      "createProfile": "Vytvoriť profil organizácie",
+      "editProfile": "Upraviť môj profil",
+      "adminPanel": "Administrácia",
+      "noProfileTitle": "Profil vašej organizácie ešte nie je nastavený",
+      "noProfileText": "Vytvorte si profil, aby ste sa zobrazili v adresári, dostávali návrhy na spárovanie a mali prístup ku všetkým funkciám platformy.",
+      "createNow": "Vytvoriť profil teraz",
+      "pendingTitle": "Váš profil čaká na overenie",
+      "pendingText": "Náš tím posúdi a overí profil vašej organizácie do 1–2 pracovných dní. Po schválení vás budeme informovať.",
+      "myProfile": "Profil mojej organizácie",
+      "validated": "Overený",
+      "rejected": "Zamietnutý",
+      "pending": "Čaká na posúdenie",
+      "viewPublic": "Zobraziť verejný profil",
+      "matches": "Moje návrhy na spárovanie",
+      "browseAll": "Prehľadať všetko →",
+      "view": "Zobraziť →",
+      "score": {
+        "Excellent": "Výborné",
+        "Strong": "Silné",
+        "Good": "Dobré",
+        "Potential": "Potenciálne"
+      },
+      "quick": "Rýchle akcie",
+      "q": {
+        "directory": "Prehľadať adresár organizácií",
+        "repository": "Úložisko osvedčených postupov",
+        "career": "Obsah kariérneho poradenstva",
+        "smeNet": "Sieťovanie MSP",
+        "schoolNet": "Sieťovanie škôl",
+        "staff": "Rozvoj zamestnancov"
+      },
+      "notifications": "Upozornenia",
+      "noNotifications": "Žiadne neprečítané upozornenia."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "meta": "Zásady ochrany osobných údajov",
+      "title": "Zásady ochrany osobných údajov",
+      "updated": "Posledná aktualizácia: január 2025",
+      "sections": [
+        [
+          "1. Prevádzkovateľ",
+          [
+            "Tech Bridge Academy je prevádzkovaná v rámci projektu Erasmus+ KA220-VET „TECH BRIDGE VET“. Prevádzkovateľom osobných údajov je koordinátor projektu. V prípade otázok k osobným údajom nás kontaktujte na: [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ],
+        [
+          "2. Aké údaje zhromažďujeme",
+          [
+            "Zhromažďujeme tieto kategórie osobných údajov:",
+            [
+              "**Údaje o účte:** meno, e-mailová adresa, zašifrované heslo, rola používateľa.",
+              "**Údaje v profile organizácie:** názov organizácie, popis, odvetvie, región, kontaktné údaje.",
+              "**Údaje o aktivite:** odpovede v prieskumoch, registrácie na podujatia, interakcie so spárovaniami.",
+              "**Technické údaje:** IP adresa (iba na účely bezpečnosti), typ prehliadača, tokeny relácie."
+            ]
+          ]
+        ],
+        [
+          "3. Právny základ spracúvania",
+          [
+            "Osobné údaje spracúvame na základe:",
+            [
+              "**Zmluvy:** na poskytovanie služieb platformy, na ktoré ste sa zaregistrovali.",
+              "**Oprávneného záujmu:** na párovanie organizácií, tvorbu štatistík a zlepšovanie platformy.",
+              "**Súhlasu:** pre voliteľnú komunikáciu a zdieľanie údajov s partnermi konzorcia."
+            ]
+          ]
+        ],
+        [
+          "4. Ako používame vaše údaje",
+          [
+            [
+              "Na vytvorenie a správu vášho účtu a profilu organizácie.",
+              "Na prevádzku párovacieho nástroja a navrhovanie relevantných partnerských organizácií.",
+              "Na zasielanie upozornení platformy o spárovaniach, podujatiach a prieskumoch.",
+              "Na tvorbu anonymizovaných súhrnných štatistík pre reportovanie projektu Erasmus+.",
+              "Na plnenie zákonných povinností."
+            ]
+          ]
+        ],
+        [
+          "5. Zdieľanie údajov",
+          [
+            "Profil vašej organizácie (ak je nastavená verejná viditeľnosť) vidia ostatní registrovaní členovia platformy. Osobné údaje nepredávame tretím stranám. Anonymizované súhrnné údaje môžu byť poskytnuté poskytovateľom financovania Erasmus+ na účely reportovania projektu."
+          ]
+        ],
+        [
+          "6. Uchovávanie údajov",
+          [
+            "Údaje o účte uchovávame po dobu existencie vášho účtu. Údaje z profilu organizácie môžu byť po zrušení účtu uchovávané v anonymizovanej podobe na historické účely. O vymazanie účtu a súvisiacich osobných údajov môžete požiadať kedykoľvek."
+          ]
+        ],
+        [
+          "7. Vaše práva (GDPR)",
+          [
+            "Podľa GDPR máte právo:",
+            [
+              "**Na prístup** k svojim osobným údajom.",
+              "**Na opravu** nesprávnych údajov.",
+              "**Na vymazanie** údajov („právo na zabudnutie“).",
+              "**Na obmedzenie** spracúvania za určitých okolností.",
+              "**Na prenosnosť údajov** – získať svoje údaje v strojovo čitateľnom formáte.",
+              "**Namietať** proti spracúvaniu na základe oprávnených záujmov.",
+              "**Kedykoľvek odvolať súhlas** (ak je spracúvanie založené na súhlase)."
+            ],
+            "Ak chcete tieto práva uplatniť, kontaktujte nás na [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ],
+        [
+          "8. Cookies",
+          [
+            "Používame nevyhnutné cookies na správu relácie a overovanie. Nepoužívame sledovacie cookies tretích strán. Podrobnosti nájdete v našich [Zásadách používania cookies](/cookies)."
+          ]
+        ],
+        [
+          "9. Bezpečnosť",
+          [
+            "Heslá sú ukladané pomocou hašovania bcrypt. Údaje sa prenášajú cez HTTPS. Uplatňujeme riadenie prístupu a záznamy o prístupoch na ochranu pred neoprávneným prístupom."
+          ]
+        ],
+        [
+          "10. Kontakt",
+          [
+            "S akýmikoľvek otázkami k ochrane súkromia alebo na uplatnenie svojich práv nás kontaktujte na: [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ]
+      ]
+    },
+    "terms": {
+      "meta": "Podmienky používania",
+      "title": "Podmienky používania",
+      "updated": "Posledná aktualizácia: január 2025",
+      "sections": [
+        [
+          "1. Prijatie podmienok",
+          [
+            "Registráciou účtu na Tech Bridge Academy súhlasíte s týmito Podmienkami používania. Ak nesúhlasíte, platformu, prosím, nepoužívajte."
+          ]
+        ],
+        [
+          "2. Účel platformy",
+          [
+            "Tech Bridge Academy je digitálna platforma na spoluprácu vyvinutá v rámci projektu Erasmus+ KA220-VET „TECH BRIDGE VET“. Prepája odborné školy a výrobné MSP s cieľom znížiť nesúlad zručností v strojárskom odvetví."
+          ]
+        ],
+        [
+          "3. Oprávnenie na používanie",
+          [
+            "Platforma je otvorená pre: odborné školy a inštitúcie technického vzdelávania; výrobné firmy a MSP; partnerov projektového konzorcia a oprávnených správcov. Účty na osobné použitie nie sú podporované."
+          ]
+        ],
+        [
+          "4. Povinnosti používateľov",
+          [
+            [
+              "Pri registrácii a vo svojom profile organizácie musíte uviesť presné a pravdivé informácie.",
+              "Zodpovedáte za bezpečnosť prihlasovacích údajov svojho účtu.",
+              "Platformu nesmiete používať na komerčnú reklamu, spam ani na činnosť nesúvisiacu s odborným vzdelávaním a rozvojom zručností.",
+              "Nesmiete nahrávať obsah, ktorý porušuje práva duševného vlastníctva alebo obsahuje škodlivý materiál."
+            ]
+          ]
+        ],
+        [
+          "5. Overovanie profilov",
+          [
+            "Profily organizácií podliehajú kontrole a overeniu správcami platformy. Profily s nepravdivými alebo zavádzajúcimi informáciami môžu byť zamietnuté alebo odstránené."
+          ]
+        ],
+        [
+          "6. Párovací systém",
+          [
+            "Návrhy na spárovanie sa generujú algoritmicky na základe údajov vo vašom profile. Spárovania sú orientačné a nepredstavujú odporúčanie ani záruku vhodnosti partnerstva."
+          ]
+        ],
+        [
+          "7. Obsah odoslaný do úložiska",
+          [
+            "Odoslaním obsahu do Úložiska osvedčených postupov udeľujete platforme nevýhradnú licenciu na zverejňovanie a šírenie tohto obsahu na vzdelávacie účely v rámci projektu Erasmus+."
+          ]
+        ],
+        [
+          "8. Obmedzenie zodpovednosti",
+          [
+            "Platforma sa poskytuje „tak, ako je“ na vzdelávacie a networkingové účely. Projektové konzorcium nezodpovedá za výsledok akýchkoľvek partnerstiev, spoluprác ani dohôd uzavretých prostredníctvom platformy."
+          ]
+        ],
+        [
+          "9. Ukončenie",
+          [
+            "Správcovia platformy môžu pozastaviť alebo zrušiť účty, ktoré porušujú tieto podmienky. Používatelia môžu svoj účet kedykoľvek vymazať v nastaveniach účtu alebo kontaktovaním tímu."
+          ]
+        ],
+        [
+          "10. Zmeny podmienok",
+          [
+            "Tieto podmienky sa môžu z času na čas aktualizovať. Pokračovaním v používaní platformy po zmenách vyjadrujete súhlas s aktualizovanými podmienkami."
+          ]
+        ],
+        [
+          "11. Kontakt",
+          [
+            "S otázkami k týmto podmienkam sa obráťte na: [info@techbridgeacademy.eu](mailto:info@techbridgeacademy.eu)"
+          ]
+        ]
+      ]
+    },
+    "cookies": {
+      "meta": "Zásady používania cookies",
+      "title": "Zásady používania cookies",
+      "updated": "Posledná aktualizácia: január 2025",
+      "whatTitle": "Čo sú cookies?",
+      "whatText": "Cookies sú malé textové súbory, ktoré váš prehliadač ukladá do vášho zariadenia. Pomáhajú webovým stránkam správne fungovať a pamätať si vaše preferencie.",
+      "howTitle": "Ako používame cookies",
+      "howText": "Tech Bridge Academy používa iba **nevyhnutné cookies**, ktoré sú potrebné na fungovanie platformy. Nepoužívame reklamné, analytické ani sledovacie cookies tretích strán.",
+      "tableTitle": "Cookies, ktoré nastavujeme",
+      "cols": [
+        "Názov cookie",
+        "Typ",
+        "Účel",
+        "Doba platnosti"
+      ],
+      "essential": "Nevyhnutné",
+      "rows": [
+        {
+          "purpose": "Udržiava vašu prihlasovaciu reláciu. Potrebné na overenie.",
+          "duration": "30 dní"
+        },
+        {
+          "purpose": "Ochrana CSRF pri odosielaní formulárov a volaniach API.",
+          "duration": "Relácia"
+        },
+        {
+          "purpose": "Ukladá adresu URL, na ktorú sa po prihlásení presmeruje.",
+          "duration": "Relácia"
+        }
+      ],
+      "manageTitle": "Správa cookies",
+      "manageText": "Cookies môžete spravovať alebo vymazať v nastaveniach prehliadača. Vypnutie nevyhnutných cookies vám znemožní prihlásiť sa a používať platformu. Ďalšie informácie nájdete na [aboutcookies.org](https://www.aboutcookies.org)."
+    },
+    "gdpr": {
+      "meta": "Súlad s GDPR",
+      "title": "Súlad s GDPR",
+      "subtitle": "Vaše práva týkajúce sa údajov podľa právnych predpisov EÚ",
+      "intro": "Tech Bridge Academy sa plne zaväzuje dodržiavať Všeobecné nariadenie o ochrane údajov (GDPR) (EÚ) 2016/679. Táto stránka vysvetľuje, ako chránime vaše údaje a aké práva máte ako používateľ platformy.",
+      "rightsTitle": "Vaše práva podľa GDPR",
+      "rights": [
+        [
+          "Právo na prístup",
+          "Požiadajte o kópiu všetkých osobných údajov, ktoré o vás uchovávame."
+        ],
+        [
+          "Právo na opravu",
+          "Opravte nesprávne alebo neúplné osobné údaje."
+        ],
+        [
+          "Právo na vymazanie",
+          "Požiadajte o vymazanie svojich údajov („právo na zabudnutie“)."
+        ],
+        [
+          "Právo na obmedzenie spracúvania",
+          "Požiadajte nás, aby sme v určitých prípadoch obmedzili spôsob spracúvania vašich údajov."
+        ],
+        [
+          "Právo na prenosnosť údajov",
+          "Získajte svoje údaje v štruktúrovanom, strojovo čitateľnom formáte."
+        ],
+        [
+          "Právo namietať",
+          "Namietajte proti spracúvaniu na základe oprávnených záujmov alebo priameho marketingu."
+        ]
+      ],
+      "protectTitle": "Ako chránime vaše údaje",
+      "protect": [
+        "Heslá hašované pomocou bcrypt (nikdy neukladané ako čistý text)",
+        "Všetky údaje sa prenášajú šifrovane cez HTTPS/TLS",
+        "Riadenie prístupu podľa rolí pri všetkých operáciách s údajmi",
+        "Minimálne zhromažďovanie údajov – pýtame si iba to, čo je potrebné",
+        "Údaje nikdy nepredávame tretím stranám",
+        "Nastavenia viditeľnosti vám umožňujú kontrolovať zverejnenie profilu"
+      ],
+      "exerciseTitle": "Uplatnite svoje práva",
+      "exerciseText": "Ak chcete uplatniť niektoré zo svojich práv alebo nahlásiť problém s ochranou údajov, kontaktujte našu kontaktnú osobu pre ochranu údajov:",
+      "complaint": "Máte tiež právo podať sťažnosť vášmu národnému dozornému orgánu pre ochranu údajov (napr. Úradu na ochranu osobných údajov Slovenskej republiky)."
+    }
   }
 }

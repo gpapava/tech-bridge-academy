@@ -1018,5 +1018,362 @@
         "4": "Attestato di completamento per ogni modulo"
       }
     }
+  },
+  "pages": {
+    "news": {
+      "meta": "Notizie",
+      "title": "Notizie e aggiornamenti",
+      "intro": "Ultime notizie dal consorzio TECH BRIDGE VET e dalla piattaforma Tech Bridge Academy",
+      "empty": "Nessun articolo pubblicato finora.",
+      "readMore": "Leggi di più",
+      "fallbackTitle": "Articolo",
+      "back": "Torna alle notizie",
+      "allNews": "← Tutte le notizie"
+    },
+    "events": {
+      "meta": "Eventi",
+      "title": "Calendario degli eventi",
+      "intro": "Webinar, workshop, eventi di networking e incontri tra partner del consorzio TECH BRIDGE VET",
+      "upcoming": "Prossimi eventi",
+      "past": "Eventi passati",
+      "noUpcoming": "Nessun evento in programma. Torna presto a trovarci!",
+      "online": "Online",
+      "inPerson": "In presenza",
+      "registered": "{count} iscritti",
+      "capacity": "/ {count} posti",
+      "viewDetails": "Vedi i dettagli",
+      "register": "Iscriviti →",
+      "fallbackTitle": "Evento",
+      "back": "Torna agli eventi",
+      "pastBadge": "Evento passato",
+      "dateTime": "Data e ora",
+      "until": "Fino al {date}",
+      "location": "Luogo",
+      "meetingLink": "Link della riunione",
+      "joinOnline": "Partecipa online",
+      "registrations": "Iscrizioni",
+      "signInToRegister": "Accedi per iscriverti",
+      "createAccount": "Crea un account",
+      "types": {
+        "Webinar": "Webinar",
+        "Workshop": "Workshop",
+        "Networking": "Networking",
+        "Partner Meeting": "Incontro tra partner",
+        "Conference": "Conferenza",
+        "Training": "Formazione"
+      },
+      "btn": {
+        "full": "Evento al completo",
+        "cancel": "Iscritto — Annulla",
+        "register": "Iscriviti a questo evento",
+        "youAre": "Sei iscritto",
+        "cancelled": "Iscrizione annullata.",
+        "success": "Ora sei iscritto!",
+        "failed": "Richiesta non riuscita",
+        "wrong": "Qualcosa è andato storto."
+      }
+    },
+    "authError": {
+      "title": "Errore di accesso",
+      "Configuration": "C'è un problema con la configurazione del server.",
+      "AccessDenied": "Non hai il permesso di accedere.",
+      "Verification": "Il link di accesso non è più valido. Potrebbe essere già stato usato o essere scaduto.",
+      "Default": "Si è verificato un errore durante l'accesso. Riprova.",
+      "tryAgain": "Riprova",
+      "home": "Vai alla home"
+    },
+    "dashboard": {
+      "meta": "Dashboard",
+      "welcome": "Bentornato, {name} 👋",
+      "fallbackName": "utente",
+      "roleSchool": "Account scuola / ente di formazione professionale",
+      "roleCompany": "Account azienda / PMI",
+      "roleAdmin": "Account amministratore",
+      "createProfile": "Crea il profilo dell'organizzazione",
+      "editProfile": "Modifica il mio profilo",
+      "adminPanel": "Pannello di amministrazione",
+      "noProfileTitle": "Il profilo della tua organizzazione non è ancora configurato",
+      "noProfileText": "Crea il tuo profilo per comparire nel directory, ricevere suggerimenti di abbinamento e accedere a tutte le funzioni della piattaforma.",
+      "createNow": "Crea il profilo ora",
+      "pendingTitle": "Il tuo profilo è in attesa di validazione",
+      "pendingText": "Il nostro team esaminerà e validerà il profilo della tua organizzazione entro 1-2 giorni lavorativi. Riceverai una notifica all'approvazione.",
+      "myProfile": "Il profilo della mia organizzazione",
+      "validated": "Validato",
+      "rejected": "Rifiutato",
+      "pending": "In attesa di revisione",
+      "viewPublic": "Vedi il profilo pubblico",
+      "matches": "I miei suggerimenti di abbinamento",
+      "browseAll": "Sfoglia tutti →",
+      "view": "Vedi →",
+      "score": {
+        "Excellent": "Eccellente",
+        "Strong": "Forte",
+        "Good": "Buono",
+        "Potential": "Potenziale"
+      },
+      "quick": "Azioni rapide",
+      "q": {
+        "directory": "Sfoglia il directory delle organizzazioni",
+        "repository": "Repository di buone pratiche",
+        "career": "Contenuti di orientamento professionale",
+        "smeNet": "Networking tra PMI",
+        "schoolNet": "Networking tra scuole",
+        "staff": "Sviluppo del personale"
+      },
+      "notifications": "Notifiche",
+      "noNotifications": "Nessuna notifica non letta."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "meta": "Informativa sulla privacy",
+      "title": "Informativa sulla privacy",
+      "updated": "Ultimo aggiornamento: gennaio 2025",
+      "sections": [
+        [
+          "1. Titolare del trattamento",
+          [
+            "Tech Bridge Academy è gestita nell'ambito del progetto Erasmus+ KA220-VET «TECH BRIDGE VET». Il titolare del trattamento è il coordinatore del progetto. Per richieste relative ai dati, scrivere a: [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ],
+        [
+          "2. Quali dati raccogliamo",
+          [
+            "Raccogliamo le seguenti categorie di dati personali:",
+            [
+              "**Dati dell'account:** nome, indirizzo email, password cifrata, ruolo dell'utente.",
+              "**Dati del profilo dell'organizzazione:** nome dell'organizzazione, descrizione, settore, regione, recapiti.",
+              "**Dati di attività:** risposte ai sondaggi, iscrizioni agli eventi, interazioni con gli abbinamenti.",
+              "**Dati tecnici:** indirizzo IP (solo per finalità di sicurezza), tipo di browser, token di sessione."
+            ]
+          ]
+        ],
+        [
+          "3. Base giuridica del trattamento",
+          [
+            "Trattiamo i dati personali sulla base di:",
+            [
+              "**Contratto:** per fornire i servizi della piattaforma per cui ti sei registrato.",
+              "**Legittimo interesse:** per abbinare le organizzazioni, generare statistiche e migliorare la piattaforma.",
+              "**Consenso:** per le comunicazioni facoltative e la condivisione dei dati con i partner del consorzio."
+            ]
+          ]
+        ],
+        [
+          "4. Come utilizziamo i tuoi dati",
+          [
+            [
+              "Per creare e gestire il tuo account e il profilo della tua organizzazione.",
+              "Per far funzionare il motore di abbinamento e suggerire organizzazioni partner pertinenti.",
+              "Per inviare notifiche della piattaforma relative ad abbinamenti, eventi e sondaggi.",
+              "Per generare statistiche aggregate anonimizzate per la rendicontazione del progetto Erasmus+.",
+              "Per adempiere agli obblighi di legge."
+            ]
+          ]
+        ],
+        [
+          "5. Condivisione dei dati",
+          [
+            "Il profilo della tua organizzazione (se impostato con visibilità pubblica) è visibile agli altri membri registrati della piattaforma. Non vendiamo dati personali a terzi. Dati aggregati anonimizzati possono essere condivisi con gli enti finanziatori Erasmus+ per la rendicontazione del progetto."
+          ]
+        ],
+        [
+          "6. Conservazione dei dati",
+          [
+            "I dati dell'account sono conservati per tutta la durata dell'account. I dati del profilo dell'organizzazione possono essere conservati in forma anonimizzata dopo la cancellazione dell'account a fini storici. Puoi richiedere in qualsiasi momento la cancellazione del tuo account e dei relativi dati personali."
+          ]
+        ],
+        [
+          "7. I tuoi diritti (GDPR)",
+          [
+            "Ai sensi del GDPR hai il diritto di:",
+            [
+              "**Accedere** ai tuoi dati personali.",
+              "**Rettificare** i dati inesatti.",
+              "**Cancellare** i tuoi dati («diritto all'oblio»).",
+              "**Limitare** il trattamento in determinate circostanze.",
+              "**Portabilità dei dati**: ricevere i tuoi dati in un formato leggibile da dispositivo automatico.",
+              "**Opporti** al trattamento basato sul legittimo interesse.",
+              "**Revocare il consenso** in qualsiasi momento (quando il trattamento si basa sul consenso)."
+            ],
+            "Per esercitare questi diritti, contattaci all'indirizzo [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ],
+        [
+          "8. Cookie",
+          [
+            "Utilizziamo cookie essenziali per la gestione delle sessioni e l'autenticazione. Non vengono utilizzati cookie di tracciamento di terze parti. Consulta la nostra [Informativa sui cookie](/cookies) per i dettagli."
+          ]
+        ],
+        [
+          "9. Sicurezza",
+          [
+            "Le password sono memorizzate con hashing bcrypt. I dati sono trasmessi tramite HTTPS. Applichiamo controlli di accesso e registrazione degli accessi per proteggere da accessi non autorizzati."
+          ]
+        ],
+        [
+          "10. Contatti",
+          [
+            "Per qualsiasi domanda sulla privacy o per esercitare i tuoi diritti, scrivi a: [privacy@techbridgeacademy.eu](mailto:privacy@techbridgeacademy.eu)."
+          ]
+        ]
+      ]
+    },
+    "terms": {
+      "meta": "Termini di servizio",
+      "title": "Termini di servizio",
+      "updated": "Ultimo aggiornamento: gennaio 2025",
+      "sections": [
+        [
+          "1. Accettazione dei termini",
+          [
+            "Registrando un account su Tech Bridge Academy accetti i presenti Termini di servizio. Se non li accetti, ti preghiamo di non utilizzare la piattaforma."
+          ]
+        ],
+        [
+          "2. Finalità della piattaforma",
+          [
+            "Tech Bridge Academy è una piattaforma digitale di collaborazione sviluppata nell'ambito del progetto Erasmus+ KA220-VET «TECH BRIDGE VET». Mette in contatto scuole di formazione professionale e PMI manifatturiere per ridurre il disallineamento di competenze nel settore dell'ingegneria meccanica."
+          ]
+        ],
+        [
+          "3. Requisiti di accesso",
+          [
+            "La piattaforma è aperta a: scuole di formazione professionale e istituti di istruzione tecnica; aziende manifatturiere e PMI; partner del consorzio di progetto e amministratori autorizzati. Non sono previsti account per uso personale."
+          ]
+        ],
+        [
+          "4. Responsabilità degli utenti",
+          [
+            [
+              "Devi fornire informazioni accurate e veritiere nella registrazione e nel profilo della tua organizzazione.",
+              "Sei responsabile della sicurezza delle credenziali del tuo account.",
+              "Non puoi usare la piattaforma per pubblicità commerciale, spam o attività non legate alla formazione professionale e allo sviluppo delle competenze.",
+              "Non devi caricare contenuti che violino diritti di proprietà intellettuale o contengano materiale dannoso."
+            ]
+          ]
+        ],
+        [
+          "5. Validazione dei profili",
+          [
+            "I profili delle organizzazioni sono soggetti a verifica e validazione da parte degli amministratori della piattaforma. I profili con informazioni false o fuorvianti possono essere rifiutati o rimossi."
+          ]
+        ],
+        [
+          "6. Sistema di abbinamento",
+          [
+            "I suggerimenti di abbinamento sono generati in modo algoritmico in base ai dati del tuo profilo. Gli abbinamenti hanno valore indicativo e non costituiscono raccomandazioni né garanzie dell'idoneità del partenariato."
+          ]
+        ],
+        [
+          "7. Contenuti inviati al repository",
+          [
+            "Inviando contenuti al Repository delle buone pratiche, concedi alla piattaforma una licenza non esclusiva per pubblicare e distribuire tali contenuti a fini educativi nell'ambito del progetto Erasmus+."
+          ]
+        ],
+        [
+          "8. Limitazione di responsabilità",
+          [
+            "La piattaforma è fornita «così com'è» per finalità educative e di networking. Il consorzio di progetto non risponde dell'esito di partenariati, collaborazioni o accordi stipulati tramite la piattaforma."
+          ]
+        ],
+        [
+          "9. Cessazione",
+          [
+            "Gli amministratori della piattaforma possono sospendere o chiudere gli account che violano i presenti termini. Gli utenti possono eliminare il proprio account in qualsiasi momento dalle impostazioni dell'account o contattando il team."
+          ]
+        ],
+        [
+          "10. Modifiche ai termini",
+          [
+            "I presenti termini possono essere aggiornati periodicamente. L'uso continuato della piattaforma dopo le modifiche costituisce accettazione dei termini aggiornati."
+          ]
+        ],
+        [
+          "11. Contatti",
+          [
+            "Per domande su questi termini: [info@techbridgeacademy.eu](mailto:info@techbridgeacademy.eu)"
+          ]
+        ]
+      ]
+    },
+    "cookies": {
+      "meta": "Informativa sui cookie",
+      "title": "Informativa sui cookie",
+      "updated": "Ultimo aggiornamento: gennaio 2025",
+      "whatTitle": "Cosa sono i cookie?",
+      "whatText": "I cookie sono piccoli file di testo memorizzati sul tuo dispositivo dal browser. Aiutano i siti web a funzionare correttamente e a ricordare le tue preferenze.",
+      "howTitle": "Come utilizziamo i cookie",
+      "howText": "Tech Bridge Academy utilizza solo **cookie essenziali** necessari al funzionamento della piattaforma. Non utilizziamo cookie pubblicitari, di analisi o di tracciamento di terze parti.",
+      "tableTitle": "Cookie che impostiamo",
+      "cols": [
+        "Nome del cookie",
+        "Tipo",
+        "Finalità",
+        "Durata"
+      ],
+      "essential": "Essenziale",
+      "rows": [
+        {
+          "purpose": "Mantiene la tua sessione di accesso. Necessario per l'autenticazione.",
+          "duration": "30 giorni"
+        },
+        {
+          "purpose": "Protezione CSRF per l'invio di moduli e le chiamate API.",
+          "duration": "Sessione"
+        },
+        {
+          "purpose": "Memorizza l'URL a cui reindirizzare dopo l'accesso.",
+          "duration": "Sessione"
+        }
+      ],
+      "manageTitle": "Gestione dei cookie",
+      "manageText": "Puoi controllare o eliminare i cookie dalle impostazioni del browser. Disattivare i cookie essenziali ti impedirà di accedere e di usare la piattaforma. Per maggiori informazioni visita [aboutcookies.org](https://www.aboutcookies.org)."
+    },
+    "gdpr": {
+      "meta": "Conformità al GDPR",
+      "title": "Conformità al GDPR",
+      "subtitle": "I tuoi diritti sui dati ai sensi della normativa UE",
+      "intro": "Tech Bridge Academy si impegna pienamente a rispettare il Regolamento generale sulla protezione dei dati (GDPR) (UE) 2016/679. Questa pagina spiega come proteggiamo i tuoi dati e quali diritti hai come utente della piattaforma.",
+      "rightsTitle": "I tuoi diritti ai sensi del GDPR",
+      "rights": [
+        [
+          "Diritto di accesso",
+          "Richiedi una copia di tutti i dati personali che conserviamo su di te."
+        ],
+        [
+          "Diritto di rettifica",
+          "Correggi i dati personali inesatti o incompleti."
+        ],
+        [
+          "Diritto alla cancellazione",
+          "Richiedi la cancellazione dei tuoi dati («diritto all'oblio»)."
+        ],
+        [
+          "Diritto di limitazione del trattamento",
+          "Chiedici di limitare il modo in cui trattiamo i tuoi dati in determinati casi."
+        ],
+        [
+          "Diritto alla portabilità dei dati",
+          "Ricevi i tuoi dati in un formato strutturato e leggibile da dispositivo automatico."
+        ],
+        [
+          "Diritto di opposizione",
+          "Opponiti al trattamento basato sul legittimo interesse o al marketing diretto."
+        ]
+      ],
+      "protectTitle": "Come proteggiamo i tuoi dati",
+      "protect": [
+        "Password cifrate con bcrypt (mai memorizzate in chiaro)",
+        "Tutti i dati sono trasmessi con crittografia HTTPS/TLS",
+        "Controlli di accesso basati sui ruoli per tutte le operazioni sui dati",
+        "Raccolta minima di dati: chiediamo solo ciò che serve",
+        "Nessun dato venduto a terzi, mai",
+        "Le impostazioni di visibilità ti permettono di controllare l'esposizione del profilo"
+      ],
+      "exerciseTitle": "Esercita i tuoi diritti",
+      "exerciseText": "Per esercitare uno qualsiasi dei tuoi diritti sui dati, o per segnalare un problema di protezione dei dati, contatta il nostro referente per la protezione dei dati:",
+      "complaint": "Hai inoltre il diritto di presentare reclamo all'autorità nazionale di controllo per la protezione dei dati (ad es. il Garante per la protezione dei dati personali in Italia)."
+    }
   }
 }

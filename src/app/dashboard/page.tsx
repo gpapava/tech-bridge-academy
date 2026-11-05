@@ -12,10 +12,16 @@ import {
 import Link from "next/link";
 import { MATCH_SCORE_LABEL, formatRelative } from "@/lib/utils";
 import { ValidationStatus } from "@prisma/client";
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
-export const metadata = { title: "Dashboard" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("pages.dashboard");
+  return { title: t("meta") };
+}
 
 export default async function DashboardPage() {
+  const t = await getTranslations("pages.dashboard");
   const session = await getSession();
   if (!session) redirect("/auth/login");
 
@@ -49,7 +55,7 @@ export default async function DashboardPage() {
       : Promise.resolve([]),
   ]);
 
-  const firstName = session.user.name?.split(" ")[0] ?? "there";
+  const firstName = session.user.name?.split(" ")[0] ?? t("fallbackName");
 
   return (
     <>
@@ -61,25 +67,25 @@ export default async function DashboardPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
             <div>
               <h1 className="text-2xl font-bold text-slate-900">
-                Welcome back, {firstName} 👋
+                {t("welcome", { name: firstName })}
               </h1>
               <p className="text-slate-500 mt-1">
-                {role === "SCHOOL" ? "School / VET Institution" : role === "COMPANY" ? "Company / SME" : "Administrator"} Account
+                {role === "SCHOOL" ? t("roleSchool") : role === "COMPANY" ? t("roleCompany") : t("roleAdmin")}
               </p>
             </div>
             <div className="flex items-center gap-3">
               {!profile ? (
                 <Link href="/profile" className="btn-primary">
                   <PlusCircle className="h-4 w-4" />
-                  Create Organisation Profile
+                  {t("createProfile")}
                 </Link>
               ) : (
                 <Link href="/profile" className="btn-secondary">
-                  Edit My Profile
+                  {t("editProfile")}
                 </Link>
               )}
               {role === "ADMIN" && (
-                <Link href="/admin" className="btn-accent">Admin Panel</Link>
+                <Link href="/admin" className="btn-accent">{t("adminPanel")}</Link>
               )}
             </div>
           </div>
@@ -89,12 +95,12 @@ export default async function DashboardPage() {
             <div className="rounded-xl bg-amber-50 border border-amber-200 p-5 mb-8 flex items-start gap-4">
               <AlertCircle className="h-5 w-5 text-amber-500 flex-shrink-0 mt-0.5" />
               <div>
-                <p className="font-medium text-amber-800">Your organisation profile is not set up yet</p>
+                <p className="font-medium text-amber-800">{t("noProfileTitle")}</p>
                 <p className="text-sm text-amber-700 mt-1">
-                  Create your profile to appear in the directory, receive match suggestions, and access all platform features.
+                  {t("noProfileText")}
                 </p>
                 <Link href="/profile" className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-amber-800 hover:text-amber-900">
-                  Create profile now <ArrowRight className="h-4 w-4" />
+                  {t("createNow")} <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </div>
@@ -104,9 +110,9 @@ export default async function DashboardPage() {
             <div className="rounded-xl bg-blue-50 border border-blue-200 p-5 mb-8 flex items-start gap-4">
               <Clock className="h-5 w-5 text-blue-500 flex-shrink-0 mt-0.5" />
               <div>
-                <p className="font-medium text-blue-800">Your profile is awaiting validation</p>
+                <p className="font-medium text-blue-800">{t("pendingTitle")}</p>
                 <p className="text-sm text-blue-700 mt-1">
-                  Our team will review and validate your organisation profile within 1-2 business days. You&apos;ll be notified once approved.
+                  {t("pendingText")}
                 </p>
               </div>
             </div>
@@ -121,7 +127,7 @@ export default async function DashboardPage() {
                 <section className="card p-6">
                   <h2 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
                     <Building2 className="h-5 w-5 text-brand-600" />
-                    My Organisation Profile
+                    {t("myProfile")}
                   </h2>
                   <div className="flex items-center gap-4">
                     <div className={`flex h-12 w-12 items-center justify-center rounded-xl ${profile.orgType === "SCHOOL" ? "bg-blue-50" : "bg-amber-50"}`}>
@@ -138,13 +144,13 @@ export default async function DashboardPage() {
                           profile.validationStatus === "APPROVED" ? "green" :
                           profile.validationStatus === "REJECTED" ? "red" : "amber"
                         } dot>
-                          {profile.validationStatus === "APPROVED" ? "Validated" :
-                           profile.validationStatus === "REJECTED" ? "Rejected" : "Pending Review"}
+                          {profile.validationStatus === "APPROVED" ? t("validated") :
+                           profile.validationStatus === "REJECTED" ? t("rejected") : t("pending")}
                         </Badge>
                       </div>
                     </div>
                     <Link href={`/bridge/profiles/${profile.id}`} className="btn-secondary text-xs">
-                      View Public Profile
+                      {t("viewPublic")}
                     </Link>
                   </div>
                 </section>
@@ -156,10 +162,10 @@ export default async function DashboardPage() {
                   <div className="flex items-center justify-between mb-5">
                     <h2 className="font-semibold text-slate-900 flex items-center gap-2">
                       <GitMerge className="h-5 w-5 text-accent-600" />
-                      My Match Suggestions
+                      {t("matches")}
                     </h2>
                     <Link href="/bridge/profiles" className="text-sm text-brand-600 hover:text-brand-700">
-                      Browse All →
+                      {t("browseAll")}
                     </Link>
                   </div>
                   <div className="space-y-3">
@@ -174,12 +180,12 @@ export default async function DashboardPage() {
                           <div className="flex-1 min-w-0">
                             <p className="text-sm font-medium text-slate-900 truncate">{partner.name}</p>
                             <div className="flex items-center gap-2 mt-0.5">
-                              <span className={`text-xs ${color}`}>{label}</span>
+                              <span className={`text-xs ${color}`}>{t(`score.${label}`)}</span>
                               <MatchStatusBadge status={match.status} />
                             </div>
                           </div>
                           <Link href={`/bridge/profiles/${partner.id}`} className="text-xs text-brand-600 hover:text-brand-800 flex-shrink-0">
-                            View →
+                            {t("view")}
                           </Link>
                         </div>
                       );
@@ -194,18 +200,18 @@ export default async function DashboardPage() {
             <div className="space-y-6">
               {/* Quick Actions */}
               <section className="card p-5">
-                <h3 className="text-sm font-semibold text-slate-700 mb-4">Quick Actions</h3>
+                <h3 className="text-sm font-semibold text-slate-700 mb-4">{t("quick")}</h3>
                 <div className="space-y-2">
                   {[
-                    { label: "Browse Organisation Directory", href: "/bridge/profiles", icon: Building2 },
-                    { label: "Repository of Good Practices", href: "/bridge/repository", icon: GraduationCap },
-                    { label: "Career Guidance Content", href: "/bridge/career-guidance", icon: GraduationCap },
+                    { label: t("q.directory"), href: "/bridge/profiles", icon: Building2 },
+                    { label: t("q.repository"), href: "/bridge/repository", icon: GraduationCap },
+                    { label: t("q.career"), href: "/bridge/career-guidance", icon: GraduationCap },
                     ...(role === "COMPANY" ? [
-                      { label: "SME Networking", href: "/smes/networking", icon: Building2 },
+                      { label: t("q.smeNet"), href: "/smes/networking", icon: Building2 },
                     ] : []),
                     ...(role === "SCHOOL" ? [
-                      { label: "School Networking", href: "/schools/networking", icon: GraduationCap },
-                      { label: "Staff Development", href: "/schools/staff-development", icon: GraduationCap },
+                      { label: t("q.schoolNet"), href: "/schools/networking", icon: GraduationCap },
+                      { label: t("q.staff"), href: "/schools/staff-development", icon: GraduationCap },
                     ] : []),
                   ].map(({ label, href, icon: Icon }) => (
                     <Link
@@ -224,7 +230,7 @@ export default async function DashboardPage() {
               <section className="card p-5">
                 <h3 className="text-sm font-semibold text-slate-700 mb-4 flex items-center gap-2">
                   <Bell className="h-4 w-4" />
-                  Notifications
+                  {t("notifications")}
                   {notifications.length > 0 && (
                     <span className="ml-auto flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-xs text-white">
                       {notifications.length}
@@ -232,7 +238,7 @@ export default async function DashboardPage() {
                   )}
                 </h3>
                 {notifications.length === 0 ? (
-                  <p className="text-sm text-slate-400">No unread notifications.</p>
+                  <p className="text-sm text-slate-400">{t("noNotifications")}</p>
                 ) : (
                   <div className="space-y-3">
                     {notifications.map((n) => (
