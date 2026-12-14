@@ -7,11 +7,13 @@ import { usePathname } from "next/navigation";
 import { useSession, signOut } from "next-auth/react";
 import { useTranslations } from "next-intl";
 import {
-  Menu, X, GraduationCap, Building2, GitMerge,
+  Menu, X,
   LayoutDashboard, LogOut, Shield
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { Breadcrumbs } from "./Breadcrumbs";
+import { services } from "./services";
 
 const publicNav = [
   { href: "/", key: "home" },
@@ -21,20 +23,16 @@ const publicNav = [
   { href: "/events", key: "events" },
 ] as const;
 
-const servicesNav = [
-  { href: "/schools", key: "schools", icon: GraduationCap, colorClass: "text-target-schools" },
-  { href: "/smes", key: "smes", icon: Building2, colorClass: "text-target-smes" },
-  { href: "/bridge", key: "bridge", icon: GitMerge, colorClass: "text-target-bridge" },
-] as const;
-
 export function Navbar() {
   const t = useTranslations("nav");
+  const tRoot = useTranslations();
   const { data: session } = useSession();
   const pathname = usePathname();
   const role = session?.user?.role;
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
+    <>
     <nav className="sticky top-0 z-50 bg-brand-900 shadow-md">
       {/* EU Project Strip */}
       <div className="bg-brand-950 px-4 py-1">
@@ -135,7 +133,7 @@ export function Navbar() {
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-brand-800 bg-brand-900">
+        <div className="lg:hidden border-t border-brand-800 bg-brand-900 max-h-[calc(100dvh-104px)] overflow-y-auto">
           <div className="px-4 py-4 space-y-1">
             <LanguageSwitcher className="px-3 py-2" />
             {publicNav.map((item) => (
@@ -146,11 +144,18 @@ export function Navbar() {
 
             <div className="pt-2">
               <p className="px-3 py-1 text-xs font-semibold text-brand-400 uppercase tracking-wider">{t("ourServices")}</p>
-              {servicesNav.map((item) => (
-                <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} className="flex items-center gap-2.5 rounded-md px-3 py-2 text-sm text-brand-100 hover:bg-white/10">
-                  <item.icon className={cn("h-4 w-4", item.colorClass)} />
-                  {t(item.key)}
-                </Link>
+              {services.map((item) => (
+                <div key={item.href}>
+                  <Link href={item.href} onClick={() => setMobileOpen(false)} className="flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-medium text-brand-100 hover:bg-white/10">
+                    <item.icon className={cn("h-4 w-4", item.color)} />
+                    {t(item.key)}
+                  </Link>
+                  {item.pages.map((page) => (
+                    <Link key={page.href} href={page.href} onClick={() => setMobileOpen(false)} className="block rounded-md py-1.5 pl-10 pr-3 text-sm text-brand-300 hover:bg-white/10">
+                      {tRoot(page.label)}
+                    </Link>
+                  ))}
+                </div>
               ))}
             </div>
 
@@ -174,5 +179,7 @@ export function Navbar() {
         </div>
       )}
     </nav>
+    <Breadcrumbs />
+    </>
   );
 }
