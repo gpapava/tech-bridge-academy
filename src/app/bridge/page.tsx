@@ -2,10 +2,11 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Search, BookOpen, Play, GitMerge, GraduationCap, ArrowRight, Megaphone, MapPin, Sparkles } from "lucide-react";
+import { Search, BookOpen, Play, GitMerge, GraduationCap, ArrowRight, Megaphone, MapPin } from "lucide-react";
 
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { cn } from "@/lib/utils";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("bridge.index");
@@ -25,13 +26,6 @@ const bridgeAreas = [
     key: "repository",
     icon: BookOpen,
     href: "/bridge/repository",
-    color: "accent",
-    badge: "public" as const,
-  },
-  {
-    key: "bestPractices",
-    icon: Sparkles,
-    href: "/bridge/best-practices",
     color: "accent",
     badge: "public" as const,
   },
@@ -72,6 +66,12 @@ const bridgeAreas = [
   },
 ];
 
+// Tools for reaching other organisations are kept apart from reading material.
+const bridgeGroups = [
+  { key: "groupConnect", areas: ["directory", "networking", "map", "coDesign"], cols: "lg:grid-cols-4" },
+  { key: "groupResources", areas: ["repository", "eduCollab", "career"], cols: "lg:grid-cols-3" },
+];
+
 export default function BridgePage() {
   const t = useTranslations("bridge.index");
   return (
@@ -94,25 +94,30 @@ export default function BridgePage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {bridgeAreas.map(({ key, icon: Icon, href, badge }) => (
-              <Link key={key} href={href} className="card-hover block p-6 group">
-                <div className="flex items-center justify-between mb-4">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-target-bridge/10">
-                    <Icon className="h-6 w-6 text-target-bridge" />
-                  </div>
-                  <span className={`text-xs font-medium rounded-full px-2.5 py-1 ${badge === "public" ? "bg-emerald-100 text-emerald-700" : "bg-target-bridge/10 text-target-bridge"}`}>
-                    {t(badge)}
-                  </span>
-                </div>
-                <h3 className="font-bold text-slate-900 mb-2 group-hover:text-target-bridge transition-colors">{t(`areas.${key}.title`)}</h3>
-                <p className="text-sm text-slate-500 leading-relaxed mb-4">{t(`areas.${key}.desc`)}</p>
-                <div className="flex items-center gap-1 text-sm font-medium text-target-bridge">
-                  {t("explore")} <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
-                </div>
-              </Link>
-            ))}
-          </div>
+          {bridgeGroups.map(({ key: group, areas, cols }) => (
+            <section key={group} className="mb-14 last:mb-0">
+              <h2 className="text-xl font-bold text-slate-900 mb-6 border-b border-slate-100 pb-3">{t(group)}</h2>
+              <div className={cn("grid grid-cols-1 md:grid-cols-2 gap-6", cols)}>
+                {areas.map((id) => bridgeAreas.find((area) => area.key === id)!).map(({ key, icon: Icon, href, badge }) => (
+                  <Link key={key} href={href} className="card-hover block p-6 group">
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-target-bridge/10">
+                        <Icon className="h-6 w-6 text-target-bridge" />
+                      </div>
+                      <span className={`text-xs font-medium rounded-full px-2.5 py-1 ${badge === "public" ? "bg-emerald-100 text-emerald-700" : "bg-target-bridge/10 text-target-bridge"}`}>
+                        {t(badge)}
+                      </span>
+                    </div>
+                    <h3 className="font-bold text-slate-900 mb-2 group-hover:text-target-bridge transition-colors">{t(`areas.${key}.title`)}</h3>
+                    <p className="text-sm text-slate-500 leading-relaxed mb-4">{t(`areas.${key}.desc`)}</p>
+                    <div className="flex items-center gap-1 text-sm font-medium text-target-bridge">
+                      {t("explore")} <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          ))}
         </div>
       </main>
       <Footer />

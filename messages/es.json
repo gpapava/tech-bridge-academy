@@ -465,6 +465,8 @@
       "intro": "El núcleo operativo de Tech Bridge Academy: el espacio donde centros educativos y empresas se encuentran, comparten conocimiento y construyen una colaboración duradera.",
       "public": "Público",
       "members": "Miembros",
+      "groupConnect": "Conectar y colaborar",
+      "groupResources": "Recursos y guías",
       "explore": "Explorar",
       "areas": {
         "directory": {
@@ -475,10 +477,6 @@
           "title": "Repositorio de prácticas",
           "desc": "Una biblioteca seleccionada de modelos de colaboración centro–empresa, iniciativas de codiseño y buenas prácticas de toda Europa."
         },
-        "bestPractices": {
-          "title": "Guías de buenas prácticas",
-          "desc": "Recorridos interactivos y detallados de modelos de colaboración probados: lea la historia, extraiga las lecciones para su rol, compruebe su preparación y diseñe su propia iniciativa."
-        },
         "career": {
           "title": "Orientación profesional",
           "desc": "Vídeos, entrevistas y contenidos para estudiantes y familias que descubren oportunidades profesionales en ingeniería mecánica y fabricación."
@@ -488,7 +486,7 @@
           "desc": "Un servicio facilitado para que centros y empresas desarrollen conjuntamente programas formativos, módulos y marcos de competencias."
         },
         "eduCollab": {
-          "title": "Colaboración educativa",
+          "title": "Guías de colaboración",
           "desc": "Plantillas, kits de herramientas y recursos para el aprendizaje basado en retos, el trabajo por proyectos, los talleres en empresas y los proyectos de aprendizaje en el trabajo."
         },
         "networking": {
@@ -516,8 +514,6 @@
     },
     "bestPractices": {
       "meta": "Guías de buenas prácticas",
-      "badge": "Área Puente · Guías de buenas prácticas",
-      "intro": "Recorridos interactivos y detallados de modelos probados de colaboración centro–empresa de toda Europa. Lea la historia, extraiga las lecciones de su rol, compruebe su preparación y diseñe paso a paso su propia iniciativa.",
       "explore": "Explorar esta práctica",
       "back": "Volver a las guías de buenas prácticas",
       "label": "Buena práctica · {country}",
@@ -535,9 +531,9 @@
       "playVideo": "Reproducir vídeo"
     },
     "eduCollab": {
-      "meta": "Colaboración educativa",
-      "badge": "Área Puente · Colaboración educativa",
-      "title": "Recursos de colaboración educativa",
+      "meta": "Guías de colaboración",
+      "badge": "Área Puente · Guías de colaboración",
+      "title": "Guías y recursos para la colaboración",
       "intro": "Plantillas listas para usar, guías operativas, kits de herramientas y casos prácticos para el aprendizaje basado en retos, el trabajo por proyectos, los talleres en empresas y los programas de aprendizaje en el trabajo.",
       "types": {
         "All": "Todos",
@@ -552,8 +548,8 @@
       "empty": "Se están añadiendo recursos. Vuelva pronto.",
       "download": "Descargar",
       "open": "Abrir",
-      "back": "Volver a Colaboración educativa",
-      "detailMeta": "{name} – Colaboración educativa"
+      "back": "Volver a las guías de colaboración",
+      "detailMeta": "{name} – Guías de colaboración"
     },
     "coDesign": {
       "meta": "Servicio de codiseño",
@@ -641,9 +637,8 @@
       "shareTitle": "Comparta su buena práctica",
       "shareText": "¿Ha puesto en marcha una colaboración centro–empresa de éxito? Envíela al repositorio para compartirla con la red.",
       "shareButton": "Enviar un caso →",
-      "guidesTitle": "¿Busca algo más detallado?",
-      "guidesText": "Explore nuestras guías interactivas de buenas prácticas: recorridos paso a paso con lecciones para su rol y una herramienta para diseñar su propia iniciativa.",
-      "guidesButton": "Ver las guías de buenas prácticas →",
+      "tabGuides": "Buenas prácticas",
+      "tabMembers": "Compartidas por los miembros",
       "back": "Volver al repositorio",
       "views": "{count} visualizaciones",
       "downloads": "{count} descargas",

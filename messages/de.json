@@ -465,6 +465,8 @@
       "intro": "Das operative Herzstück der Tech Bridge Academy – der Raum, in dem Schulen und Unternehmen zueinanderfinden, Wissen teilen und dauerhafte Zusammenarbeit aufbauen.",
       "public": "Öffentlich",
       "members": "Mitglieder",
+      "groupConnect": "Vernetzen und zusammenarbeiten",
+      "groupResources": "Materialien und Leitfäden",
       "explore": "Entdecken",
       "areas": {
         "directory": {
@@ -475,10 +477,6 @@
           "title": "Praxis-Repositorium",
           "desc": "Eine kuratierte Sammlung erfolgreicher Kooperationsmodelle zwischen Schule und Wirtschaft, Co-Design-Initiativen und guter Praxis aus ganz Europa."
         },
-        "bestPractices": {
-          "title": "Leitfäden zur guten Praxis",
-          "desc": "Ausführliche, interaktive Rundgänge durch bewährte Kooperationsmodelle – lesen Sie die Geschichte, nehmen Sie die Lehren für Ihre Rolle mit, prüfen Sie Ihre Bereitschaft und entwerfen Sie Ihre eigene Initiative."
-        },
         "career": {
           "title": "Berufsorientierung",
           "desc": "Videos, Interviews und Inhalte für Lernende und Familien, die Karrieremöglichkeiten im Maschinenbau und in der Fertigung entdecken."
@@ -488,7 +486,7 @@
           "desc": "Ein begleiteter Service, in dem Schulen und Unternehmen gemeinsam Ausbildungsprogramme, Module und Kompetenzrahmen entwickeln."
         },
         "eduCollab": {
-          "title": "Bildungskooperation",
+          "title": "Leitfäden zur Zusammenarbeit",
           "desc": "Vorlagen, Toolkits und Materialien für herausforderungsbasiertes Lernen, Projektarbeit, Unternehmens-Workshops und arbeitsplatzbasierte Lernprojekte."
         },
         "networking": {
@@ -516,8 +514,6 @@
     },
     "bestPractices": {
       "meta": "Leitfäden zur guten Praxis",
-      "badge": "Brückenbereich · Leitfäden zur guten Praxis",
-      "intro": "Ausführliche, interaktive Rundgänge durch bewährte Kooperationsmodelle zwischen Schule und Wirtschaft aus ganz Europa. Lesen Sie die Geschichte, nehmen Sie die Lehren für Ihre Rolle mit, prüfen Sie Ihre Bereitschaft und entwerfen Sie Schritt für Schritt Ihre eigene Initiative.",
       "explore": "Diese Praxis entdecken",
       "back": "Zurück zu den Leitfäden zur guten Praxis",
       "label": "Gute Praxis · {country}",
@@ -535,9 +531,9 @@
       "playVideo": "Video abspielen"
     },
     "eduCollab": {
-      "meta": "Bildungskooperation",
-      "badge": "Brückenbereich · Bildungskooperation",
-      "title": "Materialien zur Bildungskooperation",
+      "meta": "Leitfäden zur Zusammenarbeit",
+      "badge": "Brückenbereich · Leitfäden zur Zusammenarbeit",
+      "title": "Leitfäden und Materialien zur Zusammenarbeit",
       "intro": "Sofort einsetzbare Vorlagen, praktische Leitfäden, Toolkits und Fallstudien für herausforderungsbasiertes Lernen, Projektarbeit, Unternehmens-Workshops und arbeitsplatzbasierte Lernprogramme.",
       "types": {
         "All": "Alle",
@@ -552,8 +548,8 @@
       "empty": "Es werden gerade Materialien hinzugefügt. Schauen Sie bald wieder vorbei.",
       "download": "Herunterladen",
       "open": "Öffnen",
-      "back": "Zurück zur Bildungskooperation",
-      "detailMeta": "{name} – Bildungskooperation"
+      "back": "Zurück zu den Leitfäden zur Zusammenarbeit",
+      "detailMeta": "{name} – Leitfäden zur Zusammenarbeit"
     },
     "coDesign": {
       "meta": "Co-Design-Service",
@@ -641,9 +637,8 @@
       "shareTitle": "Teilen Sie Ihre gute Praxis",
       "shareText": "Haben Sie eine erfolgreiche Kooperation zwischen Schule und Wirtschaft umgesetzt? Reichen Sie sie im Repositorium ein, um sie mit dem Netzwerk zu teilen.",
       "shareButton": "Fall einreichen →",
-      "guidesTitle": "Suchen Sie etwas Ausführlicheres?",
-      "guidesText": "Entdecken Sie unsere interaktiven Leitfäden zur guten Praxis – Schritt-für-Schritt-Rundgänge mit Lehren für Ihre Rolle und einem Werkzeug zum Entwerfen Ihrer eigenen Initiative.",
-      "guidesButton": "Leitfäden zur guten Praxis ansehen →",
+      "tabGuides": "Gute Praxis",
+      "tabMembers": "Von Mitgliedern geteilt",
       "back": "Zurück zum Repositorium",
       "views": "{count} Aufrufe",
       "downloads": "{count} Downloads",

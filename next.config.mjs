@@ -12,6 +12,10 @@ const nextConfig = {
       { protocol: "https", hostname: "images.unsplash.com" },
     ],
   },
+  // The guides list now lives in the repository page; keep shared links working.
+  async redirects() {
+    return [{ source: "/bridge/best-practices", destination: "/bridge/repository", permanent: false }];
+  },
   experimental: {
     serverComponentsExternalPackages: ["bcryptjs"],
   },

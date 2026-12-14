@@ -205,7 +205,7 @@ export default async function HomePage() {
             <KPICard title={t("kpi.schools")} value={stats.schools} icon={GraduationCap} iconColor="text-blue-600" iconBg="bg-blue-50" href="/bridge/profiles?orgType=SCHOOL" />
             <KPICard title={t("kpi.companies")} value={stats.companies} icon={Building2} iconColor="text-amber-600" iconBg="bg-amber-50" href="/bridge/profiles?orgType=COMPANY" />
             <KPICard title={t("kpi.matches")} value={stats.matches} icon={GitMerge} iconColor="text-emerald-600" iconBg="bg-emerald-50" href="/bridge" />
-            <KPICard title={t("kpi.practices")} value={stats.initiatives} icon={BookOpen} iconColor="text-purple-600" iconBg="bg-purple-50" href="/bridge/repository" />
+            <KPICard title={t("kpi.practices")} value={stats.initiatives} icon={BookOpen} iconColor="text-purple-600" iconBg="bg-purple-50" href="/bridge/repository?tab=members" />
           </div>
         </div>
       </section>

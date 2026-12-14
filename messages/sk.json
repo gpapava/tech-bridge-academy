@@ -465,6 +465,8 @@
       "intro": "Operačné jadro Tech Bridge Academy – priestor, kde sa školy a firmy nachádzajú, zdieľajú poznatky a budujú dlhodobú spoluprácu.",
       "public": "Verejné",
       "members": "Členovia",
+      "groupConnect": "Prepájanie a spolupráca",
+      "groupResources": "Zdroje a sprievodcovia",
       "explore": "Preskúmať",
       "areas": {
         "directory": {
@@ -475,10 +477,6 @@
           "title": "Úložisko praxe",
           "desc": "Kurátorská knižnica úspešných modelov spolupráce škôl a firiem, iniciatív spoločného navrhovania a osvedčených postupov z celej Európy."
         },
-        "bestPractices": {
-          "title": "Sprievodcovia osvedčenými postupmi",
-          "desc": "Podrobné interaktívne prehliadky osvedčených modelov spolupráce – prečítajte si príbeh, osvojte si poznatky pre svoju rolu, overte svoju pripravenosť a navrhnite vlastnú iniciatívu."
-        },
         "career": {
           "title": "Kariérne poradenstvo",
           "desc": "Videá, rozhovory a obsah pre študentov a rodiny, ktorí objavujú kariérne príležitosti v strojárstve a výrobe."
@@ -488,7 +486,7 @@
           "desc": "Moderovaná služba, v ktorej školy a firmy spoločne vytvárajú vzdelávacie programy, moduly a rámce kompetencií."
         },
         "eduCollab": {
-          "title": "Vzdelávacia spolupráca",
+          "title": "Sprievodcovia spoluprácou",
           "desc": "Šablóny, súpravy nástrojov a zdroje pre učenie založené na výzvach, projektovú prácu, firemné workshopy a projekty učenia sa prácou."
         },
         "networking": {
@@ -516,8 +514,6 @@
     },
     "bestPractices": {
       "meta": "Sprievodcovia osvedčenými postupmi",
-      "badge": "Oblasť Most · Sprievodcovia osvedčenými postupmi",
-      "intro": "Podrobné interaktívne prehliadky osvedčených modelov spolupráce škôl a firiem z celej Európy. Prečítajte si príbeh, osvojte si poznatky pre svoju rolu, overte svoju pripravenosť a krok za krokom navrhnite vlastnú iniciatívu.",
       "explore": "Preskúmať tento postup",
       "back": "Späť na sprievodcov osvedčenými postupmi",
       "label": "Osvedčený postup · {country}",
@@ -535,9 +531,9 @@
       "playVideo": "Prehrať video"
     },
     "eduCollab": {
-      "meta": "Vzdelávacia spolupráca",
-      "badge": "Oblasť Most · Vzdelávacia spolupráca",
-      "title": "Zdroje vzdelávacej spolupráce",
+      "meta": "Sprievodcovia spoluprácou",
+      "badge": "Oblasť Most · Sprievodcovia spoluprácou",
+      "title": "Sprievodcovia a zdroje pre spoluprácu",
       "intro": "Hotové šablóny, praktické príručky, súpravy nástrojov a prípadové štúdie pre učenie založené na výzvach, projektovú prácu, firemné workshopy a programy učenia sa prácou.",
       "types": {
         "All": "Všetko",
@@ -552,8 +548,8 @@
       "empty": "Zdroje sa pridávajú. Skúste to čoskoro znova.",
       "download": "Stiahnuť",
       "open": "Otvoriť",
-      "back": "Späť na Vzdelávaciu spoluprácu",
-      "detailMeta": "{name} – Vzdelávacia spolupráca"
+      "back": "Späť na sprievodcov spoluprácou",
+      "detailMeta": "{name} – Sprievodcovia spoluprácou"
     },
     "coDesign": {
       "meta": "Služba spoločného navrhovania",
@@ -641,9 +637,8 @@
       "shareTitle": "Zdieľajte svoj osvedčený postup",
       "shareText": "Zrealizovali ste úspešnú spoluprácu školy a firmy? Pošlite ju do úložiska a zdieľajte ju so sieťou.",
       "shareButton": "Odoslať prípad →",
-      "guidesTitle": "Hľadáte niečo podrobnejšie?",
-      "guidesText": "Preskúmajte našich interaktívnych sprievodcov osvedčenými postupmi – prehliadky krok za krokom s poznatkami pre vašu rolu a nástrojom na navrhnutie vlastnej iniciatívy.",
-      "guidesButton": "Zobraziť sprievodcov osvedčenými postupmi →",
+      "tabGuides": "Osvedčené postupy",
+      "tabMembers": "Od členov",
       "back": "Späť do úložiska",
       "views": "{count} zobrazení",
       "downloads": "{count} stiahnutí",

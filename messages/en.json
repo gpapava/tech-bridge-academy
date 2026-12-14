@@ -466,6 +466,8 @@
       "intro": "The operational core of Tech Bridge Academy — the space where schools and companies find each other, share knowledge, and build lasting collaboration.",
       "public": "Public",
       "members": "Members",
+      "groupConnect": "Connect and collaborate",
+      "groupResources": "Resources and guides",
       "explore": "Explore",
       "areas": {
         "directory": {
@@ -476,10 +478,6 @@
           "title": "Repository of Practices",
           "desc": "A curated library of successful school–enterprise collaboration models, co-design initiatives, and good practices from across Europe."
         },
-        "bestPractices": {
-          "title": "Best Practice Guides",
-          "desc": "In-depth, interactive walkthroughs of proven collaboration models — read the story, take the lessons for your role, check your readiness, and design your own initiative."
-        },
         "career": {
           "title": "Career Guidance",
           "desc": "Videos, interviews, and content for students and families discovering career opportunities in mechanical engineering and manufacturing."
@@ -489,7 +487,7 @@
           "desc": "A facilitated service for schools and companies to jointly develop training programmes, modules, and competency frameworks."
         },
         "eduCollab": {
-          "title": "Educational Collaboration",
+          "title": "Collaboration Guides",
           "desc": "Templates, toolkits, and resources for challenge-based learning, project work, company workshops, and work-based learning projects."
         },
         "networking": {
@@ -517,8 +515,6 @@
     },
     "bestPractices": {
       "meta": "Best Practice Guides",
-      "badge": "Bridge Area · Best Practice Guides",
-      "intro": "In-depth, interactive walkthroughs of proven school–enterprise collaboration models from across Europe. Read the story, take the lessons that apply to your role, check your readiness, and design your own initiative step by step.",
       "explore": "Explore this practice",
       "back": "Back to Best Practice Guides",
       "label": "Best practice · {country}",
@@ -536,9 +532,9 @@
       "playVideo": "Play video"
     },
     "eduCollab": {
-      "meta": "Educational Collaboration",
-      "badge": "Bridge Area · Educational Collaboration",
-      "title": "Educational Collaboration Resources",
+      "meta": "Collaboration Guides",
+      "badge": "Bridge Area · Collaboration Guides",
+      "title": "Collaboration Guides and Resources",
       "intro": "Ready-to-use templates, operational guides, toolkits, and case studies for challenge-based learning, project work, company workshops, and work-based learning programmes.",
       "types": {
         "All": "All",
@@ -553,8 +549,8 @@
       "empty": "Resources are being added. Check back soon.",
       "download": "Download",
       "open": "Open",
-      "back": "Back to Educational Collaboration",
-      "detailMeta": "{name} – Educational Collaboration"
+      "back": "Back to Collaboration Guides",
+      "detailMeta": "{name} – Collaboration Guides"
     },
     "coDesign": {
       "meta": "Co-Design Service",
@@ -642,9 +638,8 @@
       "shareTitle": "Share Your Good Practice",
       "shareText": "Have you implemented a successful school–enterprise collaboration? Submit it to the repository to share with the network.",
       "shareButton": "Submit a Case →",
-      "guidesTitle": "Looking for something more in-depth?",
-      "guidesText": "Explore our interactive Best Practice Guides — step-by-step walkthroughs with lessons for your role and a tool to design your own initiative.",
-      "guidesButton": "View Best Practice Guides →",
+      "tabGuides": "Best Practices",
+      "tabMembers": "Shared by members",
       "back": "Back to Repository",
       "views": "{count} views",
       "downloads": "{count} downloads",

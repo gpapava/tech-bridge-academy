@@ -76,7 +76,7 @@ export default function SubmitInitiativePage() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? t("failed"));
       toast.success(t("success"));
-      router.push("/bridge/repository");
+      router.push("/bridge/repository?tab=members");
     } catch (err: any) {
       toast.error(err.message);
     } finally {
@@ -89,7 +89,7 @@ export default function SubmitInitiativePage() {
       <Navbar />
       <main className="min-h-screen bg-slate-50">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <Link href="/bridge/repository" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
+          <Link href="/bridge/repository?tab=members" className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 mb-8 transition-colors">
             <ArrowLeft className="h-4 w-4" />
             {useTranslations("bridge.repo")("back")}
           </Link>
