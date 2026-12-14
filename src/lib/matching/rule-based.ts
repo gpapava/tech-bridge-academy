@@ -3,7 +3,7 @@
  * Used as primary engine or fallback when no AI API key is configured.
  *
  * Scoring dimensions (total max 100):
- *   - Complementary type bonus (school ↔ company)   20 pts
+ *   - Only school ↔ company pairs are matched        20 pts
  *   - Sector overlap (Jaccard)                       25 pts
  *   - Region overlap (Jaccard)                       20 pts
  *   - Tag overlap (Jaccard)                          15 pts
@@ -66,14 +66,11 @@ export function calculateMatchScore(
   let score = 0;
 
   // ── 1. Complementary type bonus (20 pts) ───────────────────────────────────
-  const isComplementary =
-    (profileA.orgType === "SCHOOL" && profileB.orgType === "COMPANY") ||
-    (profileA.orgType === "COMPANY" && profileB.orgType === "SCHOOL");
+  // Two schools, or two companies, are never a match.
+  if (profileA.orgType === profileB.orgType) return { score: 0, reasons };
 
-  if (isComplementary) {
-    score += 20;
-    reasons.push("Complementary organisation types (School ↔ Company/SME)");
-  }
+  score += 20;
+  reasons.push("Complementary organisation types (School ↔ Company/SME)");
 
   // ── 2. Sector overlap (25 pts) ─────────────────────────────────────────────
   const sectorSim = jaccardSimilarity(profileA.sectors, profileB.sectors);
@@ -122,7 +119,7 @@ export function calculateMatchScore(
   const finalScore = Math.min(score, 100);
 
   // ── Co-design suggestion ───────────────────────────────────────────────────
-  if (finalScore >= 60 && isComplementary && sectorScore >= 10) {
+  if (finalScore >= 60 && sectorScore >= 10) {
     reasons.push("⚡ High potential for curriculum co-design collaboration");
   }
 

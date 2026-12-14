@@ -1,12 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { findUserByEmail } from "@/lib/users";
 import bcrypt from "bcryptjs";
 import { z } from "zod";
 import { UserRole } from "@prisma/client";
 
 const registerSchema = z.object({
   name: z.string().min(2).max(100),
-  email: z.string().email().max(255),
+  email: z.string().trim().toLowerCase().email().max(255),
   password: z.string().min(8).max(100),
   role: z.enum(["SCHOOL", "COMPANY"]),
   gdprConsent: z.literal(true, {
@@ -27,7 +28,7 @@ export async function POST(req: NextRequest) {
 
   const { name, email, password, role, gdprConsent } = parsed.data;
 
-  const existing = await prisma.user.findUnique({ where: { email } });
+  const existing = await findUserByEmail(email);
   if (existing) {
     return NextResponse.json(
       { error: "An account with this email already exists." },

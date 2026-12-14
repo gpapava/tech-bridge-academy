@@ -1,8 +1,14 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { getSession } from "@/lib/auth";
 import { ValidationStatus } from "@prisma/client";
 
 export async function GET() {
+  const session = await getSession();
+  if (session?.user?.role !== "ADMIN") {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
+
   const [
     registeredCompanies,
     registeredSchools,

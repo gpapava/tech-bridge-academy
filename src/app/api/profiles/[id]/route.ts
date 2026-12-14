@@ -66,6 +66,20 @@ export async function PATCH(req: NextRequest, { params }: { params: { id: string
         visibilityStatus: body.visibilityStatus,
       },
     });
+    if (updated.validationStatus !== profile.validationStatus && updated.validationStatus !== ValidationStatus.PENDING) {
+      const approved = updated.validationStatus === ValidationStatus.APPROVED;
+      await prisma.notification.create({
+        data: {
+          userId: profile.userId,
+          title: approved ? "Profile Approved" : "Profile Not Approved",
+          message: approved
+            ? `${profile.name} has been validated and is now listed in the directory.`
+            : `${profile.name} was not approved. Please review your profile and save it again to resubmit.`,
+          type: "PROFILE_VALIDATED",
+          link: "/profile",
+        },
+      });
+    }
     // Awaited: a serverless function may be stopped as soon as it responds.
     if (updated.validationStatus === ValidationStatus.APPROVED) {
       await runProfileMatching(id).catch(console.error);
