@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getSession } from "@/lib/auth";
 import { ValidationStatus, VisibilityStatus, OrgType } from "@prisma/client";
-import { runProfileMatching } from "@/lib/matching";
 import { z } from "zod";
 
 const profileSchema = z.object({
@@ -174,9 +173,6 @@ export async function POST(req: NextRequest) {
       link: `/admin/profiles`,
     })),
   });
-
-  // Trigger matching in background (non-blocking)
-  runProfileMatching(profile.id).catch(console.error);
 
   return NextResponse.json({ data: profile }, { status: 201 });
 }

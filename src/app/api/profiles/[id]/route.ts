@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getSession } from "@/lib/auth";
 import { ValidationStatus, VisibilityStatus } from "@prisma/client";
+import { runProfileMatching } from "@/lib/matching";
 
 export async function GET(req: NextRequest, { params }: { params: { id: string } }) {
   const session = await getSession();
@@ -65,6 +66,10 @@ export async function PATCH(req: NextRequest, { params }: { params: { id: string
         visibilityStatus: body.visibilityStatus,
       },
     });
+    // Awaited: a serverless function may be stopped as soon as it responds.
+    if (updated.validationStatus === ValidationStatus.APPROVED) {
+      await runProfileMatching(id).catch(console.error);
+    }
     return NextResponse.json({ data: updated });
   }
 

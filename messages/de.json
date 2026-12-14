@@ -983,6 +983,11 @@
     }
   },
   "pages": {
+    "matchReport": {
+      "title": "Matching-Bericht",
+      "back": "Zurück zum Dashboard",
+      "score": "Übereinstimmung: {score}/100"
+    },
     "news": {
       "meta": "Neuigkeiten",
       "title": "Neuigkeiten & Aktuelles",
@@ -1046,6 +1051,7 @@
       "home": "Zur Startseite"
     },
     "dashboard": {
+      "viewReport": "Bericht ansehen",
       "meta": "Dashboard",
       "welcome": "Willkommen zurück, {name} 👋",
       "fallbackName": "zusammen",

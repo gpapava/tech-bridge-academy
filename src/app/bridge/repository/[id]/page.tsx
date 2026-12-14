@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
+import { getSession } from "@/lib/auth";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Badge } from "@/components/ui/Badge";
@@ -10,7 +11,10 @@ import { getTranslations } from "next-intl/server";
 import { MachineTranslationProvider, MachineTranslationButton, MachineTranslated } from "@/components/ui/MachineTranslation";
 
 export async function generateMetadata({ params }: { params: { id: string } }) {
-  const item = await prisma.repositoryInitiative.findUnique({ where: { id: params.id }, select: { title: true } });
+  const item = await prisma.repositoryInitiative.findFirst({
+    where: { id: params.id, publishStatus: "APPROVED" },
+    select: { title: true },
+  });
   const t = await getTranslations("bridge.repo");
   return { title: item?.title ?? t("meta") };
 }
@@ -23,6 +27,7 @@ export default async function RepositoryDetailPage({ params }: { params: { id: s
   });
 
   if (!item) notFound();
+  if (item.publishStatus !== "APPROVED" && (await getSession())?.user?.role !== "ADMIN") notFound();
 
   await prisma.repositoryInitiative.update({
     where: { id: params.id },

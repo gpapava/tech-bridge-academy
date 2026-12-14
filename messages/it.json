@@ -983,6 +983,11 @@
     }
   },
   "pages": {
+    "matchReport": {
+      "title": "Rapporto di abbinamento",
+      "back": "Torna alla dashboard",
+      "score": "Punteggio di abbinamento: {score}/100"
+    },
     "news": {
       "meta": "Notizie",
       "title": "Notizie e aggiornamenti",
@@ -1046,6 +1051,7 @@
       "home": "Vai alla home"
     },
     "dashboard": {
+      "viewReport": "Vedi il rapporto",
       "meta": "Dashboard",
       "welcome": "Bentornato, {name} 👋",
       "fallbackName": "utente",

@@ -44,6 +44,8 @@ export default async function DashboardPage() {
           where: {
             OR: [{ profileAId: profile.id }, { profileBId: profile.id }],
             status: { in: ["APPROVED", "SENT"] },
+            profileA: { validationStatus: ValidationStatus.APPROVED },
+            profileB: { validationStatus: ValidationStatus.APPROVED },
           },
           include: {
             profileA: { select: { id: true, name: true, orgType: true } },
@@ -184,6 +186,11 @@ export default async function DashboardPage() {
                               <MatchStatusBadge status={match.status} />
                             </div>
                           </div>
+                          {match.status === "SENT" && (
+                            <Link href={`/matches/${match.id}`} className="text-xs font-semibold text-brand-700 hover:text-brand-900 flex-shrink-0">
+                              {t("viewReport")}
+                            </Link>
+                          )}
                           <Link href={`/bridge/profiles/${partner.id}`} className="text-xs text-brand-600 hover:text-brand-800 flex-shrink-0">
                             {t("view")}
                           </Link>
@@ -245,6 +252,11 @@ export default async function DashboardPage() {
                       <div key={n.id} className="rounded-lg bg-brand-50 border border-brand-100 p-3">
                         <p className="text-xs font-semibold text-brand-800">{n.title}</p>
                         <p className="text-xs text-brand-600 mt-0.5 leading-relaxed">{n.message}</p>
+                        {n.link?.startsWith("/matches/") && (
+                          <Link href={n.link} className="mt-1 inline-block text-xs font-semibold text-brand-800 underline">
+                            {t("viewReport")}
+                          </Link>
+                        )}
                         <p className="text-[10px] text-brand-400 mt-1">{formatRelative(n.createdAt)}</p>
                       </div>
                     ))}

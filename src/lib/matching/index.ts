@@ -8,6 +8,13 @@ import { runBatchMatching, calculateMatchScore, type MatchableProfile } from "./
 import { generateMatchReport } from "./ai-service";
 import { ValidationStatus } from "@prisma/client";
 
+const pairWhere = (x: string, y: string) => ({
+  OR: [
+    { profileAId: x, profileBId: y },
+    { profileAId: y, profileBId: x },
+  ],
+});
+
 /**
  * Fetch all approved profiles and run batch matching.
  * Creates new Match records and generates reports for high-score matches.
@@ -47,17 +54,13 @@ export async function runFullMatching(threshold = 30): Promise<{
       opportunities: p.opportunities,
     }));
 
-    const results = runBatchMatching(matchableProfiles, threshold);
+    // Sorted ids, so a pair is always stored in the same order as in runProfileMatching.
+    const results = runBatchMatching(matchableProfiles.sort((x, y) => (x.id < y.id ? -1 : 1)), threshold);
 
     for (const result of results) {
       try {
-        const existing = await prisma.match.findUnique({
-          where: {
-            profileAId_profileBId: {
-              profileAId: result.profileAId,
-              profileBId: result.profileBId,
-            },
-          },
+        const existing = await prisma.match.findFirst({
+          where: pairWhere(result.profileAId, result.profileBId),
         });
 
         if (!existing) {
@@ -131,10 +134,10 @@ export async function runProfileMatching(profileId: string): Promise<void> {
     where: { id: profileId },
     select: {
       id: true, orgType: true, sectors: true, regions: true,
-      tags: true, needs: true, opportunities: true, name: true, description: true,
+      tags: true, needs: true, opportunities: true, name: true, description: true, validationStatus: true,
     },
   });
-  if (!profile) return;
+  if (!profile || profile.validationStatus !== ValidationStatus.APPROVED) return;
 
   const others = await prisma.organisationProfile.findMany({
     where: {
@@ -159,9 +162,7 @@ export async function runProfileMatching(profileId: string): Promise<void> {
     const [aId, bId] = [profile.id, other.id].sort();
 
     try {
-      const existing = await prisma.match.findUnique({
-        where: { profileAId_profileBId: { profileAId: aId, profileBId: bId } },
-      });
+      const existing = await prisma.match.findFirst({ where: pairWhere(aId, bId) });
 
       if (!existing) {
         const match = await prisma.match.create({

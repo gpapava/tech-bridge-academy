@@ -983,6 +983,11 @@
     }
   },
   "pages": {
+    "matchReport": {
+      "title": "Správa o zhode",
+      "back": "Späť na prehľad",
+      "score": "Skóre zhody: {score}/100"
+    },
     "news": {
       "meta": "Novinky",
       "title": "Novinky a aktuality",
@@ -1046,6 +1051,7 @@
       "home": "Domov"
     },
     "dashboard": {
+      "viewReport": "Zobraziť správu",
       "meta": "Nástenka",
       "welcome": "Vitajte späť, {name} 👋",
       "fallbackName": "priateľ",

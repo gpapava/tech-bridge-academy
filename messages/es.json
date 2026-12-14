@@ -983,6 +983,11 @@
     }
   },
   "pages": {
+    "matchReport": {
+      "title": "Informe de coincidencia",
+      "back": "Volver al panel",
+      "score": "Puntuación de coincidencia: {score}/100"
+    },
     "news": {
       "meta": "Noticias",
       "title": "Noticias y novedades",
@@ -1046,6 +1051,7 @@
       "home": "Ir al inicio"
     },
     "dashboard": {
+      "viewReport": "Ver informe",
       "meta": "Panel",
       "welcome": "Bienvenido de nuevo, {name} 👋",
       "fallbackName": "usuario",

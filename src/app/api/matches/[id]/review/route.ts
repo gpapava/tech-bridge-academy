@@ -16,13 +16,18 @@ export async function POST(req: NextRequest, { params }: { params: { id: string 
   const match = await prisma.match.findUnique({
     where: { id },
     include: {
-      profileA: { select: { id: true, name: true, userId: true } },
-      profileB: { select: { id: true, name: true, userId: true } },
+      profileA: { select: { id: true, name: true, userId: true, validationStatus: true } },
+      profileB: { select: { id: true, name: true, userId: true, validationStatus: true } },
       report: true,
     },
   });
 
   if (!match) return NextResponse.json({ error: "Not found" }, { status: 404 });
+
+  const bothValidated = [match.profileA, match.profileB].every((p) => p.validationStatus === "APPROVED");
+  if (action !== "reject" && !bothValidated) {
+    return NextResponse.json({ error: "Both organisations must be validated first" }, { status: 400 });
+  }
 
   if (action === "approve") {
     await prisma.match.update({
@@ -66,14 +71,14 @@ export async function POST(req: NextRequest, { params }: { params: { id: string 
           title: "Match Report Available",
           message: `A potential collaboration match has been identified and validated. View your match with ${match.profileB.name}.`,
           type: "MATCH",
-          link: "/dashboard",
+          link: `/matches/${id}`,
         },
         {
           userId: match.profileB.userId,
           title: "Match Report Available",
           message: `A potential collaboration match has been identified and validated. View your match with ${match.profileA.name}.`,
           type: "MATCH",
-          link: "/dashboard",
+          link: `/matches/${id}`,
         },
       ],
     });

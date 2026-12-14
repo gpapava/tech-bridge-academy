@@ -59,8 +59,17 @@ export const authOptions: NextAuthOptions = {
   },
 };
 
-export function getSession() {
-  return getServerSession(authOptions);
+// The login token stays valid for a while, so the account is re-checked on every request.
+export async function getSession() {
+  const session = await getServerSession(authOptions);
+  if (!session?.user?.id) return null;
+  const user = await prisma.user.findUnique({
+    where: { id: session.user.id },
+    select: { isActive: true, role: true },
+  });
+  if (!user?.isActive) return null;
+  session.user.role = user.role;
+  return session;
 }
 
 export async function requireAuth() {

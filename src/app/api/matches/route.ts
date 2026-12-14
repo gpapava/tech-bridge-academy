@@ -25,7 +25,9 @@ export async function GET(req: NextRequest) {
 
     where = {
       OR: [{ profileAId: profile.id }, { profileBId: profile.id }],
-      status: "APPROVED",
+      status: { in: ["APPROVED", "SENT"] },
+      profileA: { validationStatus: "APPROVED" },
+      profileB: { validationStatus: "APPROVED" },
     };
   } else {
     if (status) where.status = status;
@@ -47,7 +49,8 @@ export async function GET(req: NextRequest) {
   ]);
 
   return NextResponse.json({
-    data: matches,
+    // Organisations get the report only once it has been sent to them.
+    data: isAdmin ? matches : matches.map((m) => (m.status === "SENT" ? m : { ...m, report: null })),
     total,
     page,
     perPage,

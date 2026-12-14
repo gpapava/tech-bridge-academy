@@ -984,6 +984,11 @@
     }
   },
   "pages": {
+    "matchReport": {
+      "title": "Match report",
+      "back": "Back to dashboard",
+      "score": "Match score: {score}/100"
+    },
     "news": {
       "meta": "News",
       "title": "News & Updates",
@@ -1047,6 +1052,7 @@
       "home": "Go Home"
     },
     "dashboard": {
+      "viewReport": "View report",
       "meta": "Dashboard",
       "welcome": "Welcome back, {name} 👋",
       "fallbackName": "there",
