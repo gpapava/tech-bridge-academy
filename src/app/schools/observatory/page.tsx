@@ -2,7 +2,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { getSession } from "@/lib/auth";
 import { redirect } from "next/navigation";
-import { BarChart3, Globe, TrendingUp, BookOpen, ArrowRight } from "lucide-react";
+import { BarChart3, Globe, TrendingUp, BookOpen } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 
 import type { Metadata } from "next";
@@ -88,9 +88,6 @@ export default async function ObservatoryPage() {
                       <div className="flex flex-wrap gap-1.5 mb-4">
                         {[0, 1, 2].map((j) => <Badge key={j} variant="blue" className="text-xs">{t(`items.${item.n}.tags.${j}`)}</Badge>)}
                       </div>
-                      <button className="flex items-center gap-1.5 text-sm font-medium text-brand-600 hover:text-brand-800">
-                        {t("readMore")} <ArrowRight className="h-4 w-4" />
-                      </button>
                     </div>
                   ))}
                 </div>

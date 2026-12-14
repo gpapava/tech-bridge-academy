@@ -17,7 +17,7 @@
     "myProfile": "My Profile",
     "signOut": "Sign Out",
     "login": "Log in",
-    "register": "Register Free",
+    "register": "Register",
     "language": "Language"
   },
   "footer": {
@@ -146,7 +146,7 @@
     "cta": {
       "badge": "GDPR Compliant · Erasmus+ Funded",
       "title": "Join the Tech Bridge Academy Network",
-      "text": "Create your free organisation profile and start connecting with schools or companies in your sector. Registration is free for all Erasmus+ partner organisations and their networks."
+      "text": "Create your organisation profile and start connecting with schools or companies in your sector."
     }
   },
   "aboutPage": {
@@ -224,33 +224,9 @@
     "disclaimer": "The TECH BRIDGE VET project is funded by the European Union under the Erasmus+ Programme (KA220-VET – Cooperation Partnerships in Vocational Education and Training). The views and opinions expressed are those of the consortium and do not necessarily reflect those of the European Union or the European Education and Culture Executive Agency (EACEA). Neither the European Union nor the EACEA can be held responsible for them."
   },
   "partnersPage": {
-    "p1": {
-      "description": "A leading technical institute in Puglia with extensive experience in European VET projects and school-enterprise collaboration.",
-      "role": "Project coordination, WP3 digital platform lead, piloting in Southern Italy"
-    },
-    "p2": {
-      "description": "One of the largest VET centres in Lombardy, specialised in mechanical and metalworking training.",
-      "role": "WP2 needs analysis, WP4 piloting in Northern Italy, repository contribution"
-    },
-    "p3": {
-      "description": "Research partner contributing expertise in skills foresight, competency mapping, and VET quality assurance.",
-      "role": "Skills foresight methodology, WP2 lead, curriculum observatory framework"
-    },
-    "p4": {
-      "description": "Technical secondary school with strong industry links and a dual education track.",
-      "role": "WP4 piloting in Slovakia, bilingual content, dissemination in Central Europe"
-    },
-    "p5": {
-      "description": "Bavarian Chamber of Skilled Crafts — bringing expertise from the German dual apprenticeship system.",
-      "role": "Dual system expertise, master craftsman mentoring methodology, WP5 dissemination"
-    },
-    "p6": {
-      "description": "Educational consortium managing VET programmes across the Barcelona metropolitan area.",
-      "role": "Catalan VET network, Spanish language dissemination, WP5 exploitation"
-    },
     "metaTitle": "Partners",
     "title": "Project Partners",
-    "intro": "The TECH BRIDGE VET consortium brings together VET institutions, research organisations, industry chambers, and educational agencies from 5 European countries.",
+    "intro": "The TECH BRIDGE VET consortium brings together six partner organisations from 5 European countries.",
     "countries": {
       "it": "🇮🇹 Italy",
       "gr": "🇬🇷 Greece",
@@ -258,14 +234,6 @@
       "de": "🇩🇪 Germany",
       "es": "🇪🇸 Spain"
     },
-    "types": {
-      "lead": "Lead Beneficiary",
-      "associated": "Associated Partner",
-      "partner": "Partner"
-    },
-    "projectRole": "Project Role:",
-    "website": "Website",
-    "contact": "Contact",
     "fundedTitle": "Funded by the European Union",
     "fundedText": "The TECH BRIDGE VET project is funded under the Erasmus+ Programme, Key Action 2 — Cooperation Partnerships in Vocational Education and Training (KA220-VET). The European Commission's support for the production of this platform does not constitute an endorsement of the contents which reflects the views only of the authors."
   },
@@ -273,7 +241,7 @@
     "login": {
       "title": "Sign in to your account",
       "noAccount": "Don't have an account?",
-      "registerFree": "Register free",
+      "registerFree": "Register",
       "errorLinked": "Email already associated with another sign-in method.",
       "errorGeneric": "Sign-in failed. Please check your credentials.",
       "email": "Email address",
@@ -306,7 +274,7 @@
       "consentText": "I agree to the <privacy>Privacy Policy</privacy> and <gdpr>GDPR Notice</gdpr>. My data will be processed solely for platform purposes within the Erasmus+ TECH BRIDGE VET project.",
       "creating": "Creating account…",
       "create": "Create Account",
-      "footer": "Registration is free · Platform funded by the European Union",
+      "footer": "Platform funded by the European Union",
       "errMismatch": "Passwords do not match.",
       "errLength": "Password must be at least 8 characters.",
       "errType": "Please select your organisation type.",
@@ -643,7 +611,7 @@
         "signInTitle": "Sign in to submit a request",
         "signInText": "You need a registered organisation profile to request co-design support.",
         "signIn": "Sign In",
-        "register": "Register Free",
+        "register": "Register",
         "doneTitle": "Request Submitted!",
         "doneText": "Thank you for your interest. Our consortium team will review your request and contact you within 5 business days to discuss the next steps.",
         "back": "Back to Dashboard",
@@ -764,7 +732,7 @@
       "removed": "Post removed",
       "signInPrompt": "Sign in to post an announcement, request, or partnership offer.",
       "signIn": "Sign In",
-      "register": "Register Free",
+      "register": "Register",
       "newPost": "Post to the Networking Board",
       "fTitle": "Title",
       "fTitlePh": "e.g. Looking for a CNC machining partner in Lombardy",
@@ -795,7 +763,7 @@
       "lockedTitle": "Full Profile — Members Only",
       "lockedText": "Sign in or register to view this organisation's full offerings, needs, and contact details.",
       "signIn": "Sign In",
-      "register": "Register Free",
+      "register": "Register",
       "documents": "Documents & Materials",
       "sectors": "Sectors",
       "regions": "Regions",

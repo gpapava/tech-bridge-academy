@@ -16,7 +16,7 @@
     "myProfile": "Môj profil",
     "signOut": "Odhlásiť sa",
     "login": "Prihlásiť sa",
-    "register": "Registrácia zdarma",
+    "register": "Registrovať sa",
     "language": "Jazyk"
   },
   "footer": {
@@ -145,7 +145,7 @@
     "cta": {
       "badge": "V súlade s GDPR · Financované z Erasmus+",
       "title": "Pripojte sa k sieti Tech Bridge Academy",
-      "text": "Vytvorte si bezplatný profil organizácie a začnite nadväzovať kontakty so školami alebo firmami vo vašom odvetví. Registrácia je bezplatná pre všetky partnerské organizácie Erasmus+ a ich siete."
+      "text": "Vytvorte si profil organizácie a začnite nadväzovať kontakty so školami alebo firmami vo vašom odvetví."
     }
   },
   "aboutPage": {
@@ -223,33 +223,9 @@
     "disclaimer": "Projekt TECH BRIDGE VET je financovaný Európskou úniou v rámci programu Erasmus+ (KA220-VET – Partnerstvá pre spoluprácu v odbornom vzdelávaní a príprave). Vyjadrené názory patria konzorciu a nemusia nevyhnutne odrážať názory Európskej únie alebo Európskej výkonnej agentúry pre vzdelávanie a kultúru (EACEA). Európska únia ani EACEA za ne nenesú zodpovednosť."
   },
   "partnersPage": {
-    "p1": {
-      "description": "Popredný technický inštitút v Apúlii so bohatými skúsenosťami s európskymi projektmi OVP a spoluprácou škôl a podnikov.",
-      "role": "Koordinácia projektu, vedenie WP3 (digitálna platforma), pilotné overovanie na juhu Talianska"
-    },
-    "p2": {
-      "description": "Jedno z najväčších centier OVP v Lombardsku, špecializované na strojárske a kovospracujúce vzdelávanie.",
-      "role": "Analýza potrieb (WP2), pilotné overovanie v severnom Taliansku (WP4), príspevok do úložiska"
-    },
-    "p3": {
-      "description": "Výskumný partner, ktorý prináša odborné znalosti v oblasti prognózovania zručností, mapovania kompetencií a zabezpečenia kvality OVP.",
-      "role": "Metodika prognózovania zručností, vedenie WP2, rámec observatória učebných osnov"
-    },
-    "p4": {
-      "description": "Technická stredná škola so silnými väzbami na priemysel a duálnym vzdelávaním.",
-      "role": "Pilotné overovanie na Slovensku (WP4), dvojjazyčný obsah, šírenie v strednej Európe"
-    },
-    "p5": {
-      "description": "Remeselná komora Bavorska, ktorá prináša skúsenosti z nemeckého systému duálneho učňovstva.",
-      "role": "Odbornosť v oblasti duálneho systému, metodika mentoringu majstrov remesla, šírenie (WP5)"
-    },
-    "p6": {
-      "description": "Vzdelávacie konzorcium spravujúce programy OVP v metropolitnej oblasti Barcelony.",
-      "role": "Katalánska sieť OVP, šírenie v španielčine, zhodnotenie (WP5)"
-    },
     "metaTitle": "Partneri",
     "title": "Partneri projektu",
-    "intro": "Konzorcium TECH BRIDGE VET združuje inštitúcie OVP, výskumné organizácie, komory a vzdelávacie agentúry z 5 európskych krajín.",
+    "intro": "Konzorcium TECH BRIDGE VET združuje šesť partnerských organizácií z 5 európskych krajín.",
     "countries": {
       "it": "🇮🇹 Taliansko",
       "gr": "🇬🇷 Grécko",
@@ -257,14 +233,6 @@
       "de": "🇩🇪 Nemecko",
       "es": "🇪🇸 Španielsko"
     },
-    "types": {
-      "lead": "Hlavný príjemca",
-      "associated": "Pridružený partner",
-      "partner": "Partner"
-    },
-    "projectRole": "Úloha v projekte:",
-    "website": "Webová stránka",
-    "contact": "Kontakt",
     "fundedTitle": "Financované Európskou úniou",
     "fundedText": "Projekt TECH BRIDGE VET je financovaný z programu Erasmus+, kľúčová akcia 2 — Partnerstvá pre spoluprácu v odbornom vzdelávaní a príprave (KA220-VET). Podpora Európskej komisie na vytvorenie tejto platformy neznamená schválenie obsahu, ktorý odráža len názory autorov."
   },
@@ -272,7 +240,7 @@
     "login": {
       "title": "Prihláste sa do svojho účtu",
       "noAccount": "Nemáte účet?",
-      "registerFree": "Registrovať sa zdarma",
+      "registerFree": "Registrovať sa",
       "errorLinked": "E-mail je už priradený k inému spôsobu prihlásenia.",
       "errorGeneric": "Prihlásenie zlyhalo. Skontrolujte svoje prihlasovacie údaje.",
       "email": "E-mailová adresa",
@@ -305,7 +273,7 @@
       "consentText": "Súhlasím so <privacy>Zásadami ochrany osobných údajov</privacy> a <gdpr>Vyhlásením GDPR</gdpr>. Moje údaje budú spracúvané výlučne na účely platformy v rámci projektu Erasmus+ TECH BRIDGE VET.",
       "creating": "Vytváranie účtu…",
       "create": "Vytvoriť účet",
-      "footer": "Registrácia je bezplatná · Platforma financovaná Európskou úniou",
+      "footer": "Platforma financovaná Európskou úniou",
       "errMismatch": "Heslá sa nezhodujú.",
       "errLength": "Heslo musí mať aspoň 8 znakov.",
       "errType": "Vyberte typ svojej organizácie.",
@@ -642,7 +610,7 @@
         "signInTitle": "Prihláste sa a odošlite žiadosť",
         "signInText": "Na vyžiadanie podpory pri spoločnom navrhovaní potrebujete zaregistrovaný profil organizácie.",
         "signIn": "Prihlásiť sa",
-        "register": "Registrovať zdarma",
+        "register": "Registrovať sa",
         "doneTitle": "Žiadosť bola odoslaná!",
         "doneText": "Ďakujeme za váš záujem. Tím nášho konzorcia posúdi vašu žiadosť a do 5 pracovných dní vás bude kontaktovať, aby ste prediskutovali ďalšie kroky.",
         "back": "Späť na nástenku",
@@ -763,7 +731,7 @@
       "removed": "Príspevok bol odstránený",
       "signInPrompt": "Prihláste sa a zverejnite oznam, požiadavku alebo ponuku partnerstva.",
       "signIn": "Prihlásiť sa",
-      "register": "Registrovať zdarma",
+      "register": "Registrovať sa",
       "newPost": "Pridať príspevok na nástenku",
       "fTitle": "Názov",
       "fTitlePh": "napr. Hľadáme partnera pre CNC obrábanie v Lombardsku",
@@ -794,7 +762,7 @@
       "lockedTitle": "Úplný profil – iba pre členov",
       "lockedText": "Prihláste sa alebo sa zaregistrujte a zobrazte si úplnú ponuku, potreby a kontaktné údaje tejto organizácie.",
       "signIn": "Prihlásiť sa",
-      "register": "Registrovať zdarma",
+      "register": "Registrovať sa",
       "documents": "Dokumenty a materiály",
       "sectors": "Odvetvia",
       "regions": "Regióny",

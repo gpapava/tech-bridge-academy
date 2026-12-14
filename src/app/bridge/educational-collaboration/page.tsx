@@ -30,7 +30,9 @@ export default async function EducationalCollaborationPage() {
     orderBy: [{ category: "asc" }, { createdAt: "desc" }],
   });
 
-  const categories = [...new Set(resources.map((r) => r.category))];
+  // A card with nothing to open is a dead end, so only list resources that have a file or link.
+  const openable = resources.filter((r) => r.fileUrl || r.externalUrl);
+  const categories = [...new Set(openable.map((r) => r.category))];
 
   return (
     <>
@@ -52,15 +54,6 @@ export default async function EducationalCollaborationPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          {/* Format Quick Filters */}
-          <div className="flex flex-wrap gap-2 mb-10">
-            {["All", "Template", "Guide", "Toolkit", "Video", "Webinar"].map((type) => (
-              <button key={type} className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-600 hover:border-brand-300 hover:bg-brand-50 transition-colors">
-                {typeLabel(type)}
-              </button>
-            ))}
-          </div>
-
           {/* Interactive guides */}
           <section className="mb-14">
             <h2 className="text-xl font-bold text-slate-900 mb-6 border-b border-slate-100 pb-3">{t("interactive")}</h2>
@@ -81,17 +74,11 @@ export default async function EducationalCollaborationPage() {
             </div>
           </section>
 
-          {resources.length === 0 ? (
-            <div className="text-center py-24 text-slate-400">
-              <GraduationCap className="h-12 w-12 mx-auto mb-4 text-slate-200" />
-              {t("empty")}
-            </div>
-          ) : (
-            categories.map((cat) => (
+          {categories.map((cat) => (
               <section key={cat} className="mb-14">
                 <h2 className="text-xl font-bold text-slate-900 mb-6 border-b border-slate-100 pb-3">{cat}</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-                  {resources.filter((r) => r.category === cat).map((resource) => {
+                  {openable.filter((r) => r.category === cat).map((resource) => {
                     const Icon = RESOURCE_TYPE_ICONS[resource.resourceType] ?? FileText;
                     return (
                       <div key={resource.id} className="card p-5">
@@ -123,8 +110,7 @@ export default async function EducationalCollaborationPage() {
                   })}
                 </div>
               </section>
-            ))
-          )}
+          ))}
         </div>
       </main>
       <Footer />

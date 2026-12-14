@@ -16,7 +16,7 @@
     "myProfile": "Il mio profilo",
     "signOut": "Esci",
     "login": "Accedi",
-    "register": "Registrati gratis",
+    "register": "Registrati",
     "language": "Lingua"
   },
   "footer": {
@@ -145,7 +145,7 @@
     "cta": {
       "badge": "Conforme al GDPR · Finanziato da Erasmus+",
       "title": "Entra nella rete Tech Bridge Academy",
-      "text": "Crea il profilo gratuito della tua organizzazione e inizia a entrare in contatto con scuole o aziende del tuo settore. La registrazione è gratuita per tutte le organizzazioni partner Erasmus+ e le loro reti."
+      "text": "Crea il profilo della tua organizzazione e inizia a entrare in contatto con scuole o aziende del tuo settore."
     }
   },
   "aboutPage": {
@@ -223,33 +223,9 @@
     "disclaimer": "Il progetto TECH BRIDGE VET è finanziato dall'Unione europea nell'ambito del programma Erasmus+ (KA220-VET – Partenariati di cooperazione nell'istruzione e formazione professionale). Le opinioni espresse appartengono al consorzio e non riflettono necessariamente quelle dell'Unione europea o dell'Agenzia esecutiva europea per l'istruzione e la cultura (EACEA). Né l'Unione europea né l'EACEA possono esserne ritenute responsabili."
   },
   "partnersPage": {
-    "p1": {
-      "description": "Un istituto tecnico di punta in Puglia con ampia esperienza in progetti europei di IFP e nella collaborazione tra scuola e impresa.",
-      "role": "Coordinamento del progetto, responsabile del WP3 (piattaforma digitale), sperimentazione nell'Italia meridionale"
-    },
-    "p2": {
-      "description": "Uno dei più grandi centri di IFP della Lombardia, specializzato nella formazione meccanica e metalmeccanica.",
-      "role": "Analisi dei fabbisogni (WP2), sperimentazione nell'Italia settentrionale (WP4), contributo al repository"
-    },
-    "p3": {
-      "description": "Partner di ricerca che apporta competenze in previsione delle competenze, mappatura delle competenze e garanzia della qualità dell'IFP.",
-      "role": "Metodologia di previsione delle competenze, responsabile del WP2, quadro dell'osservatorio dei curricula"
-    },
-    "p4": {
-      "description": "Scuola secondaria tecnica con forti legami con l'industria e un percorso di formazione duale.",
-      "role": "Sperimentazione in Slovacchia (WP4), contenuti bilingui, diffusione nell'Europa centrale"
-    },
-    "p5": {
-      "description": "Camera artigianale della Baviera, che porta l'esperienza del sistema tedesco di apprendistato duale.",
-      "role": "Competenza sul sistema duale, metodologia di mentoring dei maestri artigiani, diffusione (WP5)"
-    },
-    "p6": {
-      "description": "Consorzio educativo che gestisce i programmi di IFP nell'area metropolitana di Barcellona.",
-      "role": "Rete catalana di IFP, diffusione in lingua spagnola, valorizzazione (WP5)"
-    },
     "metaTitle": "Partner",
     "title": "Partner del progetto",
-    "intro": "Il consorzio TECH BRIDGE VET riunisce istituzioni di IFP, organizzazioni di ricerca, camere di categoria e agenzie educative di 5 paesi europei.",
+    "intro": "Il consorzio TECH BRIDGE VET riunisce sei organizzazioni partner di 5 paesi europei.",
     "countries": {
       "it": "🇮🇹 Italia",
       "gr": "🇬🇷 Grecia",
@@ -257,14 +233,6 @@
       "de": "🇩🇪 Germania",
       "es": "🇪🇸 Spagna"
     },
-    "types": {
-      "lead": "Beneficiario capofila",
-      "associated": "Partner associato",
-      "partner": "Partner"
-    },
-    "projectRole": "Ruolo nel progetto:",
-    "website": "Sito web",
-    "contact": "Contatti",
     "fundedTitle": "Finanziato dall'Unione europea",
     "fundedText": "Il progetto TECH BRIDGE VET è finanziato nell'ambito del programma Erasmus+, Azione chiave 2 — Partenariati di cooperazione nell'istruzione e formazione professionale (KA220-VET). Il sostegno della Commissione europea alla produzione di questa piattaforma non costituisce un'approvazione dei contenuti, che riflettono esclusivamente il punto di vista degli autori."
   },
@@ -272,7 +240,7 @@
     "login": {
       "title": "Accedi al tuo account",
       "noAccount": "Non hai un account?",
-      "registerFree": "Registrati gratis",
+      "registerFree": "Registrati",
       "errorLinked": "Email già associata a un altro metodo di accesso.",
       "errorGeneric": "Accesso non riuscito. Controlla le tue credenziali.",
       "email": "Indirizzo email",
@@ -305,7 +273,7 @@
       "consentText": "Accetto l'<privacy>Informativa sulla privacy</privacy> e l'<gdpr>Informativa GDPR</gdpr>. I miei dati saranno trattati esclusivamente per le finalità della piattaforma nell'ambito del progetto Erasmus+ TECH BRIDGE VET.",
       "creating": "Creazione dell'account…",
       "create": "Crea account",
-      "footer": "La registrazione è gratuita · Piattaforma finanziata dall'Unione europea",
+      "footer": "Piattaforma finanziata dall'Unione europea",
       "errMismatch": "Le password non coincidono.",
       "errLength": "La password deve contenere almeno 8 caratteri.",
       "errType": "Seleziona il tipo di organizzazione.",
@@ -642,7 +610,7 @@
         "signInTitle": "Accedi per inviare una richiesta",
         "signInText": "Per richiedere supporto alla co-progettazione è necessario un profilo di organizzazione registrato.",
         "signIn": "Accedi",
-        "register": "Registrati gratis",
+        "register": "Registrati",
         "doneTitle": "Richiesta inviata!",
         "doneText": "Grazie per l'interesse. Il team del consorzio esaminerà la tua richiesta e ti contatterà entro 5 giorni lavorativi per discutere i prossimi passi.",
         "back": "Torna alla dashboard",
@@ -763,7 +731,7 @@
       "removed": "Post rimosso",
       "signInPrompt": "Accedi per pubblicare un annuncio, una richiesta o un'offerta di partenariato.",
       "signIn": "Accedi",
-      "register": "Registrati gratis",
+      "register": "Registrati",
       "newPost": "Pubblica sulla bacheca",
       "fTitle": "Titolo",
       "fTitlePh": "es. Cerchiamo un partner per lavorazioni CNC in Lombardia",
@@ -794,7 +762,7 @@
       "lockedTitle": "Profilo completo: solo per i membri",
       "lockedText": "Accedi o registrati per vedere l'offerta, le esigenze e i contatti completi di questa organizzazione.",
       "signIn": "Accedi",
-      "register": "Registrati gratis",
+      "register": "Registrati",
       "documents": "Documenti e materiali",
       "sectors": "Settori",
       "regions": "Regioni",

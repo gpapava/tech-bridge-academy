@@ -7,7 +7,7 @@ import { BookOpen, Calendar, Users } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { StaffResourceList } from "@/components/schools/StaffResourceList";
 import Link from "next/link";
-import { eduWidgets } from "@/data/edu-widgets";
+import { getEduWidget } from "@/data/edu-widgets";
 import { getLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -29,6 +29,13 @@ export default async function StaffDevelopmentPage() {
     where: { isPublished: true, OR: [{ targetRole: null }, { targetRole: "SCHOOL" }] },
     orderBy: { createdAt: "desc" },
   });
+
+  // A card with nothing to open is a dead end, so only list resources that have a file or link.
+  const openable = resources.filter((r) => r.fileUrl || r.externalUrl);
+
+  const guides = ["schools-partnership-guide", "language-of-competences", "teacher-self-assessment-wbl", "challenge"]
+    .flatMap((slug) => getEduWidget(slug) ?? []);
+  const te = await getTranslations("bridge.eduCollab");
 
   const events = await prisma.event.findMany({
     where: {
@@ -64,14 +71,22 @@ export default async function StaffDevelopmentPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Resources */}
             <div className="lg:col-span-2">
-              {resources.length === 0 ? (
-                <div className="text-center py-16 text-slate-400">
-                  <BookOpen className="h-10 w-10 mx-auto mb-3 text-slate-200" />
-                  {t("empty")}
-                </div>
-              ) : (
-                <StaffResourceList resources={resources} />
-              )}
+              <h2 className="text-xl font-bold text-slate-900 mb-5">{t("guides")}</h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
+                {guides.map((w) => (
+                  <Link key={w.slug} href={`/bridge/educational-collaboration/${w.slug}`} className="card-hover block p-5 group">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-50 flex-shrink-0">
+                        <BookOpen className="h-5 w-5 text-blue-600" />
+                      </div>
+                      <Badge variant="slate">{te(`types.${w.resourceType}`)}</Badge>
+                    </div>
+                    <h3 className="font-semibold text-slate-900 mb-2 leading-snug group-hover:text-brand-700">{w.title}</h3>
+                    <p className="text-sm text-slate-500 leading-relaxed line-clamp-3">{w.description}</p>
+                  </Link>
+                ))}
+              </div>
+              {openable.length > 0 && <StaffResourceList resources={openable} />}
             </div>
 
             {/* Sidebar */}
@@ -96,24 +111,6 @@ export default async function StaffDevelopmentPage() {
                     ))}
                   </div>
                 )}
-              </div>
-
-              <div className="card p-5 mb-5">
-                <h3 className="font-semibold text-slate-900 mb-3 flex items-center gap-2">
-                  <BookOpen className="h-5 w-5 text-brand-600" />
-                  {t("guides")}
-                </h3>
-                <ul className="space-y-2">
-                  {eduWidgets
-                    .filter((w) => ["schools-partnership-guide", "language-of-competences", "teacher-self-assessment-wbl"].includes(w.slug))
-                    .map((w) => (
-                      <li key={w.slug}>
-                        <Link href={`/bridge/educational-collaboration/${w.slug}`} className="text-sm text-brand-600 hover:text-brand-800">
-                          {w.title}
-                        </Link>
-                      </li>
-                    ))}
-                </ul>
               </div>
 
               <div className="card p-5 bg-blue-50 border-blue-100">
