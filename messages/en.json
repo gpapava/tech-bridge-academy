@@ -235,7 +235,15 @@
       "es": "🇪🇸 Spain"
     },
     "fundedTitle": "Funded by the European Union",
-    "fundedText": "The TECH BRIDGE VET project is funded under the Erasmus+ Programme, Key Action 2 — Cooperation Partnerships in Vocational Education and Training (KA220-VET). The European Commission's support for the production of this platform does not constitute an endorsement of the contents which reflects the views only of the authors."
+    "fundedText": "The TECH BRIDGE VET project is funded under the Erasmus+ Programme, Key Action 2 — Cooperation Partnerships in Vocational Education and Training (KA220-VET). The European Commission's support for the production of this platform does not constitute an endorsement of the contents which reflects the views only of the authors.",
+    "descriptions": {
+      "ecole": "Training body formed by seven industrial associations in Lombardy, part of the national industrial association system. It promotes and coordinates vocational training, career guidance and job services, and is accredited by Lombardy Region.",
+      "zanardelli": "Vocational training centre of the Province of Brescia, active in vocational education and training since the 1970s. It offers IeFP and IFTS programmes as well as corporate training.",
+      "aketh": "Non-profit continuing VET centre founded in 2004 in Trikala, Greece, and accredited by the Greek national organisation for the certification of qualifications and vocational guidance.",
+      "evbb": "Non-profit European network of more than 600 vocational schools, universities and private organisations, promoting vocational education and training and leading international cooperation projects.",
+      "newport": "One of the largest private and independent business-oriented education providers in Slovakia, offering higher education and vocational training, including mechatronics, CNC programming and mechanical engineering. Project coordinator.",
+      "imh": "Educational campus specialising in advanced and digital manufacturing, offering university education, vocational training and continuing education. A pioneer of dual training in Spain since 1996."
+    }
   },
   "auth": {
     "login": {

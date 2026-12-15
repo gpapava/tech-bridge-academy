@@ -234,7 +234,15 @@
       "es": "🇪🇸 Španielsko"
     },
     "fundedTitle": "Financované Európskou úniou",
-    "fundedText": "Projekt TECH BRIDGE VET je financovaný z programu Erasmus+, kľúčová akcia 2 — Partnerstvá pre spoluprácu v odbornom vzdelávaní a príprave (KA220-VET). Podpora Európskej komisie na vytvorenie tejto platformy neznamená schválenie obsahu, ktorý odráža len názory autorov."
+    "fundedText": "Projekt TECH BRIDGE VET je financovaný z programu Erasmus+, kľúčová akcia 2 — Partnerstvá pre spoluprácu v odbornom vzdelávaní a príprave (KA220-VET). Podpora Európskej komisie na vytvorenie tejto platformy neznamená schválenie obsahu, ktorý odráža len názory autorov.",
+    "descriptions": {
+      "ecole": "Vzdelávacia organizácia tvorená siedmimi priemyselnými združeniami v Lombardsku, súčasť národného systému priemyselných združení. Presadzuje a koordinuje odborné vzdelávanie, kariérové poradenstvo a služby zamestnanosti a je akreditovaná regiónom Lombardsko.",
+      "zanardelli": "Centrum odborného vzdelávania provincie Brescia, činné v odbornom vzdelávaní a príprave od 70. rokov 20. storočia. Ponúka programy IeFP a IFTS, ako aj firemné vzdelávanie.",
+      "aketh": "Nezisková organizácia pre ďalšie odborné vzdelávanie, založená v roku 2004 v Trikale v Grécku a akreditovaná gréckou národnou organizáciou pre certifikáciu kvalifikácií a odborné poradenstvo.",
+      "evbb": "Nezisková európska sieť s viac ako 600 odbornými školami, univerzitami a súkromnými organizáciami, ktorá podporuje odborné vzdelávanie a prípravu a vedie medzinárodné projekty spolupráce.",
+      "newport": "Jeden z najväčších súkromných a nezávislých poskytovateľov vzdelávania zameraného na podnikanie na Slovensku, ponúka vysokoškolské štúdium a odborné vzdelávanie vrátane mechatroniky, programovania CNC a strojárstva. Koordinátor projektu.",
+      "imh": "Vzdelávací kampus špecializovaný na pokročilú a digitálnu výrobu, ponúka univerzitné vzdelávanie, odborné vzdelávanie a ďalšie vzdelávanie. Priekopník duálneho vzdelávania v Španielsku od roku 1996."
+    }
   },
   "auth": {
     "login": {

@@ -9,12 +9,12 @@ export async function generateMetadata() {
 }
 
 const partners = [
-  { country: "it", name: "ECOLE" },
-  { country: "it", name: "CFP Zanardelli" },
-  { country: "gr", name: "AKETH" },
-  { country: "de", name: "EVBB" },
-  { country: "sk", name: "Newport Group" },
-  { country: "es", name: "IMH Campus" },
+  { key: "ecole", country: "it", name: "ECOLE" },
+  { key: "zanardelli", country: "it", name: "CFP Zanardelli" },
+  { key: "aketh", country: "gr", name: "AKETH" },
+  { key: "evbb", country: "de", name: "EVBB" },
+  { key: "newport", country: "sk", name: "Newport Group" },
+  { key: "imh", country: "es", name: "IMH Campus" },
 ];
 
 export default function PartnersPage() {
@@ -47,6 +47,7 @@ export default function PartnersPage() {
               <div key={partner.name} className="card p-6">
                 <span className="text-sm text-slate-400">{t(`countries.${partner.country}`)}</span>
                 <h3 className="font-bold text-slate-900 mt-0.5">{partner.name}</h3>
+                <p className="text-sm text-slate-600 mt-3 leading-relaxed">{t(`descriptions.${partner.key}`)}</p>
               </div>
             ))}
           </div>

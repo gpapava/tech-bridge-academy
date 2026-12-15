@@ -234,7 +234,15 @@
       "es": "🇪🇸 Spanien"
     },
     "fundedTitle": "Gefördert von der Europäischen Union",
-    "fundedText": "Das Projekt TECH BRIDGE VET wird im Rahmen des Programms Erasmus+, Leitaktion 2 — Kooperationspartnerschaften in der Berufsbildung (KA220-VET) gefördert. Die Unterstützung der Europäischen Kommission für die Erstellung dieser Plattform stellt keine Billigung des Inhalts dar, der ausschließlich die Ansichten der Verfasser widerspiegelt."
+    "fundedText": "Das Projekt TECH BRIDGE VET wird im Rahmen des Programms Erasmus+, Leitaktion 2 — Kooperationspartnerschaften in der Berufsbildung (KA220-VET) gefördert. Die Unterstützung der Europäischen Kommission für die Erstellung dieser Plattform stellt keine Billigung des Inhalts dar, der ausschließlich die Ansichten der Verfasser widerspiegelt.",
+    "descriptions": {
+      "ecole": "Bildungsträger, gebildet von sieben Industrieverbänden der Lombardei und Teil des nationalen Systems der Industrieverbände. Er fördert und koordiniert berufliche Bildung, Berufsorientierung und Arbeitsvermittlung und ist von der Region Lombardei akkreditiert.",
+      "zanardelli": "Berufsbildungszentrum der Provinz Brescia, seit den 1970er Jahren in der Berufsbildung tätig. Es bietet IeFP- und IFTS-Programme sowie betriebliche Weiterbildung an.",
+      "aketh": "Gemeinnütziges Zentrum für berufliche Weiterbildung, 2004 in Trikala (Griechenland) gegründet und von der griechischen nationalen Organisation für die Zertifizierung von Qualifikationen und Berufsberatung akkreditiert.",
+      "evbb": "Gemeinnütziges europäisches Netzwerk mit mehr als 600 Berufsschulen, Universitäten und privaten Organisationen, das die berufliche Bildung fördert und internationale Kooperationsprojekte leitet.",
+      "newport": "Einer der größten privaten und unabhängigen, wirtschaftsorientierten Bildungsanbieter in der Slowakei mit Angeboten in Hochschulbildung und beruflicher Bildung, darunter Mechatronik, CNC-Programmierung und Maschinenbau. Projektkoordinator.",
+      "imh": "Bildungscampus mit Schwerpunkt auf fortschrittlicher und digitaler Fertigung, der Hochschulbildung, berufliche Bildung und Weiterbildung anbietet. Seit 1996 Pionier der dualen Ausbildung in Spanien."
+    }
   },
   "auth": {
     "login": {

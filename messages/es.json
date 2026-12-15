@@ -234,7 +234,15 @@
       "es": "🇪🇸 España"
     },
     "fundedTitle": "Financiado por la Unión Europea",
-    "fundedText": "El proyecto TECH BRIDGE VET está financiado por el programa Erasmus+, Acción Clave 2 — Asociaciones de cooperación en la educación y formación profesionales (KA220-VET). El apoyo de la Comisión Europea a la producción de esta plataforma no constituye una aprobación de sus contenidos, que reflejan únicamente las opiniones de los autores."
+    "fundedText": "El proyecto TECH BRIDGE VET está financiado por el programa Erasmus+, Acción Clave 2 — Asociaciones de cooperación en la educación y formación profesionales (KA220-VET). El apoyo de la Comisión Europea a la producción de esta plataforma no constituye una aprobación de sus contenidos, que reflejan únicamente las opiniones de los autores.",
+    "descriptions": {
+      "ecole": "Organismo de formación constituido por siete asociaciones industriales de Lombardía, parte del sistema nacional de asociaciones industriales. Promueve y coordina la formación profesional, la orientación profesional y los servicios de empleo, y está acreditado por la Región de Lombardía.",
+      "zanardelli": "Centro de formación profesional de la Provincia de Brescia, activo en la educación y formación profesional desde la década de 1970. Ofrece programas IeFP e IFTS, así como formación para empresas.",
+      "aketh": "Centro sin ánimo de lucro de formación profesional continua, fundado en 2004 en Trikala (Grecia) y acreditado por el organismo nacional griego para la certificación de cualificaciones y la orientación profesional.",
+      "evbb": "Red europea sin ánimo de lucro de más de 600 centros de formación profesional, universidades y organizaciones privadas, que promueve la educación y formación profesionales y lidera proyectos de cooperación internacional.",
+      "newport": "Uno de los mayores proveedores de educación privados e independientes orientados a la empresa en Eslovaquia, con oferta de educación superior y formación profesional, incluidas mecatrónica, programación CNC e ingeniería mecánica. Coordinador del proyecto.",
+      "imh": "Campus educativo especializado en fabricación avanzada y digital, que ofrece educación universitaria, formación profesional y formación continua. Pionero de la formación dual en España desde 1996."
+    }
   },
   "auth": {
     "login": {
